@@ -1,0 +1,22 @@
+{
+  "name": "لوحة مفاتيح بديلة للابتوب",
+  "brand": "Generic",
+  "currency": "EGP",
+  "description": "لوحة مفاتيح بديلة للابتوب من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Generic"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    }
+  ],
+  "order": 54,
+  "legacyId": 54,
+  "inStock": true,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

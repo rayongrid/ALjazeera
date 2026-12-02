@@ -1,0 +1,27 @@
+{
+  "name": "SSD داخلي 256 جيجابايت SATA",
+  "brand": "Kingston",
+  "currency": "EGP",
+  "description": "SSD داخلي 256 جيجابايت SATA من Kingston. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Kingston"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "السعة",
+      "value": "256 جيجابايت"
+    }
+  ],
+  "order": 40,
+  "legacyId": 40,
+  "inStock": true,
+  "priceMode": [
+    "whatsapp"
+  ],
+  "badge": "جديد"
+}

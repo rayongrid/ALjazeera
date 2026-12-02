@@ -1,0 +1,26 @@
+{
+  "name": "قرص صلب خارجي 2 تيرابايت",
+  "brand": "Seagate",
+  "currency": "EGP",
+  "description": "قرص صلب خارجي 2 تيرابايت من Seagate. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Seagate"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "السعة",
+      "value": "2 تيرابايت"
+    }
+  ],
+  "order": 42,
+  "legacyId": 42,
+  "inStock": false,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

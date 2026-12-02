@@ -1,0 +1,4713 @@
+{
+  "generatedAt": "2026-12-02T19:15:22.285Z",
+  "categories": [
+    {
+      "slug": "mouse",
+      "name": "ماوس",
+      "order": 1,
+      "icon": "ti-mouse",
+      "color": "#2F6FDB",
+      "tint": "#E8F0FB",
+      "keywords": "ماوس ماوسات فاره mouse مؤشر فأرة",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "mouse/redragon-mouse-1",
+          "slug": "redragon-mouse-1",
+          "category": "mouse",
+          "categoryName": "ماوس",
+          "name": "ماوس ألعاب Cobra",
+          "brand": "Redragon",
+          "price": 790,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "ماوس ألعاب Cobra من Redragon. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Redragon"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاستخدام",
+              "value": "ألعاب"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 7,
+          "image": null,
+          "images": [],
+          "order": 7,
+          "updatedAt": null
+        },
+        {
+          "id": "mouse/lenovo-mouse-1",
+          "slug": "lenovo-mouse-1",
+          "category": "mouse",
+          "categoryName": "ماوس",
+          "name": "ماوس لاسلكي 300",
+          "brand": "Lenovo",
+          "price": 340,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "ماوس لاسلكي 300 من Lenovo. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Lenovo"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "لاسلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": false,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 6,
+          "image": null,
+          "images": [],
+          "order": 6,
+          "updatedAt": null
+        },
+        {
+          "id": "mouse/logitech-mouse-2",
+          "slug": "logitech-mouse-2",
+          "category": "mouse",
+          "categoryName": "ماوس",
+          "name": "ماوس بلوتوث M240 صامت",
+          "brand": "Logitech",
+          "price": 620,
+          "oldPrice": 700,
+          "currency": "EGP",
+          "badge": null,
+          "description": "ماوس بلوتوث M240 صامت من Logitech. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Logitech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "بلوتوث"
+            },
+            {
+              "label": "الأزرار",
+              "value": "نقرات صامتة"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 5,
+          "image": null,
+          "images": [],
+          "order": 5,
+          "updatedAt": null
+        },
+        {
+          "id": "mouse/dell-mouse-1",
+          "slug": "dell-mouse-1",
+          "category": "mouse",
+          "categoryName": "ماوس",
+          "name": "ماوس لاسلكي WM126",
+          "brand": "Dell",
+          "price": 380,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "ماوس لاسلكي WM126 من Dell. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Dell"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "لاسلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 4,
+          "image": null,
+          "images": [],
+          "order": 4,
+          "updatedAt": null
+        },
+        {
+          "id": "mouse/a4tech-mouse-1",
+          "slug": "a4tech-mouse-1",
+          "category": "mouse",
+          "categoryName": "ماوس",
+          "name": "ماوس ألعاب بإضاءة RGB",
+          "brand": "A4Tech",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "ماوس ألعاب بإضاءة RGB من A4Tech. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "A4Tech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاستخدام",
+              "value": "ألعاب"
+            },
+            {
+              "label": "الإضاءة",
+              "value": "RGB"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 3,
+          "image": null,
+          "images": [],
+          "order": 3,
+          "updatedAt": null
+        },
+        {
+          "id": "mouse/hp-mouse-1",
+          "slug": "hp-mouse-1",
+          "category": "mouse",
+          "categoryName": "ماوس",
+          "name": "ماوس سلكي X500",
+          "brand": "HP",
+          "price": 180,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "ماوس سلكي X500 من HP. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "HP"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "سلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 2,
+          "image": null,
+          "images": [],
+          "order": 2,
+          "updatedAt": null
+        },
+        {
+          "id": "mouse/logitech-mouse-1",
+          "slug": "logitech-mouse-1",
+          "category": "mouse",
+          "categoryName": "ماوس",
+          "name": "ماوس لاسلكي M171",
+          "brand": "Logitech",
+          "price": 450,
+          "oldPrice": 520,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "ماوس لاسلكي M171 من Logitech. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Logitech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "لاسلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 1,
+          "image": null,
+          "images": [],
+          "order": 1,
+          "updatedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "kb",
+      "name": "كيبورد",
+      "order": 2,
+      "icon": "ti-keyboard",
+      "color": "#0E9F8E",
+      "tint": "#E3F6F3",
+      "keywords": "كيبورد كيبوارد لوحة مفاتيح keyboard كتابه لوحة مفاتيح",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "kb/lenovo-kb-1",
+          "slug": "lenovo-kb-1",
+          "category": "kb",
+          "categoryName": "كيبورد",
+          "name": "كيبورد لاسلكي 510",
+          "brand": "Lenovo",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "كيبورد لاسلكي 510 من Lenovo. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Lenovo"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "لاسلكي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": false,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 14,
+          "image": null,
+          "images": [],
+          "order": 14,
+          "updatedAt": null
+        },
+        {
+          "id": "kb/logitech-kb-2",
+          "slug": "logitech-kb-2",
+          "category": "kb",
+          "categoryName": "كيبورد",
+          "name": "كيبورد بلوتوث K380",
+          "brand": "Logitech",
+          "price": 1100,
+          "oldPrice": 1250,
+          "currency": "EGP",
+          "badge": null,
+          "description": "كيبورد بلوتوث K380 من Logitech. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Logitech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "بلوتوث"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 13,
+          "image": null,
+          "images": [],
+          "order": 13,
+          "updatedAt": null
+        },
+        {
+          "id": "kb/dell-kb-1",
+          "slug": "dell-kb-1",
+          "category": "kb",
+          "categoryName": "كيبورد",
+          "name": "كيبورد سلكي KB216",
+          "brand": "Dell",
+          "price": 290,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "كيبورد سلكي KB216 من Dell. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Dell"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "سلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 12,
+          "image": null,
+          "images": [],
+          "order": 12,
+          "updatedAt": null
+        },
+        {
+          "id": "kb/a4tech-kb-1",
+          "slug": "a4tech-kb-1",
+          "category": "kb",
+          "categoryName": "كيبورد",
+          "name": "مجموعة كيبورد وماوس",
+          "brand": "A4Tech",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "مجموعة كيبورد وماوس من A4Tech. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "A4Tech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 11,
+          "image": null,
+          "images": [],
+          "order": 11,
+          "updatedAt": null
+        },
+        {
+          "id": "kb/redragon-kb-1",
+          "slug": "redragon-kb-1",
+          "category": "kb",
+          "categoryName": "كيبورد",
+          "name": "كيبورد ميكانيكي Kumara",
+          "brand": "Redragon",
+          "price": 1350,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "كيبورد ميكانيكي Kumara من Redragon. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Redragon"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "نوع المفاتيح",
+              "value": "ميكانيكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 10,
+          "image": null,
+          "images": [],
+          "order": 10,
+          "updatedAt": null
+        },
+        {
+          "id": "kb/hp-kb-1",
+          "slug": "hp-kb-1",
+          "category": "kb",
+          "categoryName": "كيبورد",
+          "name": "كيبورد سلكي K1500",
+          "brand": "HP",
+          "price": 260,
+          "oldPrice": 300,
+          "currency": "EGP",
+          "badge": null,
+          "description": "كيبورد سلكي K1500 من HP. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "HP"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "سلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 9,
+          "image": null,
+          "images": [],
+          "order": 9,
+          "updatedAt": null
+        },
+        {
+          "id": "kb/logitech-kb-1",
+          "slug": "logitech-kb-1",
+          "category": "kb",
+          "categoryName": "كيبورد",
+          "name": "كيبورد لاسلكي K270",
+          "brand": "Logitech",
+          "price": 650,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "كيبورد لاسلكي K270 من Logitech. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Logitech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "لاسلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 8,
+          "image": null,
+          "images": [],
+          "order": 8,
+          "updatedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "cable",
+      "name": "شواحن وكابلات",
+      "order": 3,
+      "icon": "ti-plug",
+      "color": "#E58A1F",
+      "tint": "#FFF1DD",
+      "keywords": "شاحن شواحن كابل كيبل وصله charger cable adapter شاحن كيبل",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "cable/baseus-cable-2",
+          "slug": "baseus-cable-2",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "كابل شحن سريع 100 واط",
+          "brand": "Baseus",
+          "price": 260,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "كابل شحن سريع 100 واط من Baseus. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Baseus"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "القدرة",
+              "value": "100 واط"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 22,
+          "image": null,
+          "images": [],
+          "order": 22,
+          "updatedAt": null
+        },
+        {
+          "id": "cable/dell-cable-1",
+          "slug": "dell-cable-1",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "شاحن لابتوب 90 واط",
+          "brand": "Dell",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "شاحن لابتوب 90 واط من Dell. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Dell"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "القدرة",
+              "value": "90 واط"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 21,
+          "image": null,
+          "images": [],
+          "order": 21,
+          "updatedAt": null
+        },
+        {
+          "id": "cable/hp-cable-1",
+          "slug": "hp-cable-1",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "شاحن لابتوب 65 واط",
+          "brand": "HP",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "شاحن لابتوب 65 واط من HP. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "HP"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "القدرة",
+              "value": "65 واط"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 20,
+          "image": null,
+          "images": [],
+          "order": 20,
+          "updatedAt": null
+        },
+        {
+          "id": "cable/ugreen-cable-2",
+          "slug": "ugreen-cable-2",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "محول USB-C إلى HDMI",
+          "brand": "Ugreen",
+          "price": 320,
+          "oldPrice": 390,
+          "currency": "EGP",
+          "badge": null,
+          "description": "محول USB-C إلى HDMI من Ugreen. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Ugreen"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "المنفذ",
+              "value": "USB-C / HDMI"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 19,
+          "image": null,
+          "images": [],
+          "order": 19,
+          "updatedAt": null
+        },
+        {
+          "id": "cable/ugreen-cable-1",
+          "slug": "ugreen-cable-1",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "وصلة HDMI 4K 2 متر",
+          "brand": "Ugreen",
+          "price": 180,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "وصلة HDMI 4K 2 متر من Ugreen. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Ugreen"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "المنفذ",
+              "value": "HDMI"
+            },
+            {
+              "label": "الدقة",
+              "value": "4K"
+            },
+            {
+              "label": "الطول",
+              "value": "2 متر"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 18,
+          "image": null,
+          "images": [],
+          "order": 18,
+          "updatedAt": null
+        },
+        {
+          "id": "cable/baseus-cable-1",
+          "slug": "baseus-cable-1",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "شاحن لابتوب متعدد المنافذ",
+          "brand": "Baseus",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "شاحن لابتوب متعدد المنافذ من Baseus. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Baseus"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 17,
+          "image": null,
+          "images": [],
+          "order": 17,
+          "updatedAt": null
+        },
+        {
+          "id": "cable/anker-cable-2",
+          "slug": "anker-cable-2",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "كابل USB-C مجدول 1.8 متر",
+          "brand": "Anker",
+          "price": 220,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "كابل USB-C مجدول 1.8 متر من Anker. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Anker"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "المنفذ",
+              "value": "USB-C"
+            },
+            {
+              "label": "الطول",
+              "value": "1.8 متر"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 16,
+          "image": null,
+          "images": [],
+          "order": 16,
+          "updatedAt": null
+        },
+        {
+          "id": "cable/anker-cable-1",
+          "slug": "anker-cable-1",
+          "category": "cable",
+          "categoryName": "شواحن وكابلات",
+          "name": "شاحن سريع 65 واط USB-C",
+          "brand": "Anker",
+          "price": 950,
+          "oldPrice": 1100,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "شاحن سريع 65 واط USB-C من Anker. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Anker"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "القدرة",
+              "value": "65 واط"
+            },
+            {
+              "label": "المنفذ",
+              "value": "USB-C"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 15,
+          "image": null,
+          "images": [],
+          "order": 15,
+          "updatedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "head",
+      "name": "سماعات",
+      "order": 4,
+      "icon": "ti-headphones",
+      "color": "#7A5AF0",
+      "tint": "#EEE9FD",
+      "keywords": "سماعه سماعات هيدفون هيدسيت headphone headset earphone هيدفون",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "head/a4tech-head-1",
+          "slug": "a4tech-head-1",
+          "category": "head",
+          "categoryName": "سماعات",
+          "name": "سماعة مكتبية مع ميكروفون",
+          "brand": "A4Tech",
+          "price": 290,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "سماعة مكتبية مع ميكروفون من A4Tech. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "A4Tech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاستخدام",
+              "value": "مكتبي"
+            },
+            {
+              "label": "الميكروفون",
+              "value": "مدمج"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 29,
+          "image": null,
+          "images": [],
+          "order": 29,
+          "updatedAt": null
+        },
+        {
+          "id": "head/jbl-head-2",
+          "slug": "jbl-head-2",
+          "category": "head",
+          "categoryName": "سماعات",
+          "name": "سماعة أذن لاسلكية",
+          "brand": "JBL",
+          "price": 980,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "سماعة أذن لاسلكية من JBL. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "JBL"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "لاسلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": false,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 28,
+          "image": null,
+          "images": [],
+          "order": 28,
+          "updatedAt": null
+        },
+        {
+          "id": "head/anker-head-1",
+          "slug": "anker-head-1",
+          "category": "head",
+          "categoryName": "سماعات",
+          "name": "سماعة بلوتوث Soundcore",
+          "brand": "Anker",
+          "price": 1250,
+          "oldPrice": 1500,
+          "currency": "EGP",
+          "badge": null,
+          "description": "سماعة بلوتوث Soundcore من Anker. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Anker"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "بلوتوث"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 27,
+          "image": null,
+          "images": [],
+          "order": 27,
+          "updatedAt": null
+        },
+        {
+          "id": "head/hp-head-1",
+          "slug": "hp-head-1",
+          "category": "head",
+          "categoryName": "سماعات",
+          "name": "سماعة رأس USB مع ميكروفون",
+          "brand": "HP",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "سماعة رأس USB مع ميكروفون من HP. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "HP"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الميكروفون",
+              "value": "مدمج"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 26,
+          "image": null,
+          "images": [],
+          "order": 26,
+          "updatedAt": null
+        },
+        {
+          "id": "head/redragon-head-1",
+          "slug": "redragon-head-1",
+          "category": "head",
+          "categoryName": "سماعات",
+          "name": "سماعة ألعاب Zeus",
+          "brand": "Redragon",
+          "price": 1450,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "سماعة ألعاب Zeus من Redragon. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Redragon"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاستخدام",
+              "value": "ألعاب"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 25,
+          "image": null,
+          "images": [],
+          "order": 25,
+          "updatedAt": null
+        },
+        {
+          "id": "head/logitech-head-1",
+          "slug": "logitech-head-1",
+          "category": "head",
+          "categoryName": "سماعات",
+          "name": "سماعة ألعاب مع ميكروفون H111",
+          "brand": "Logitech",
+          "price": 580,
+          "oldPrice": 650,
+          "currency": "EGP",
+          "badge": null,
+          "description": "سماعة ألعاب مع ميكروفون H111 من Logitech. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Logitech"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاستخدام",
+              "value": "ألعاب"
+            },
+            {
+              "label": "الميكروفون",
+              "value": "مدمج"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 24,
+          "image": null,
+          "images": [],
+          "order": 24,
+          "updatedAt": null
+        },
+        {
+          "id": "head/jbl-head-1",
+          "slug": "jbl-head-1",
+          "category": "head",
+          "categoryName": "سماعات",
+          "name": "سماعة سلكية Tune 110",
+          "brand": "JBL",
+          "price": 450,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "سماعة سلكية Tune 110 من JBL. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "JBL"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "الاتصال",
+              "value": "سلكي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 23,
+          "image": null,
+          "images": [],
+          "order": 23,
+          "updatedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "bag",
+      "name": "حقائب لابتوب",
+      "order": 5,
+      "icon": "ti-briefcase",
+      "color": "#D6537A",
+      "tint": "#FDE9EF",
+      "keywords": "حقيبه شنطه جنطه bag backpack laptop شنطة شنط",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "bag/dell-bag-2",
+          "slug": "dell-bag-2",
+          "category": "bag",
+          "categoryName": "حقائب لابتوب",
+          "name": "حقيبة كتف لابتوب",
+          "brand": "Dell",
+          "price": 520,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "حقيبة كتف لابتوب من Dell. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Dell"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": false,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 35,
+          "image": null,
+          "images": [],
+          "order": 35,
+          "updatedAt": null
+        },
+        {
+          "id": "bag/hp-bag-2",
+          "slug": "hp-bag-2",
+          "category": "bag",
+          "categoryName": "حقائب لابتوب",
+          "name": "غلاف حماية للابتوب 13 بوصة",
+          "brand": "HP",
+          "price": 180,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "غلاف حماية للابتوب 13 بوصة من HP. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "HP"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "المقاس",
+              "value": "13 بوصة"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 34,
+          "image": null,
+          "images": [],
+          "order": 34,
+          "updatedAt": null
+        },
+        {
+          "id": "bag/targus-bag-1",
+          "slug": "targus-bag-1",
+          "category": "bag",
+          "categoryName": "حقائب لابتوب",
+          "name": "حقيبة ظهر مقاومة للماء",
+          "brand": "Targus",
+          "price": 890,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "حقيبة ظهر مقاومة للماء من Targus. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Targus"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "المقاومة",
+              "value": "مقاوم للماء"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 33,
+          "image": null,
+          "images": [],
+          "order": 33,
+          "updatedAt": null
+        },
+        {
+          "id": "bag/lenovo-bag-1",
+          "slug": "lenovo-bag-1",
+          "category": "bag",
+          "categoryName": "حقائب لابتوب",
+          "name": "حقيبة لابتوب 14 بوصة",
+          "brand": "Lenovo",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "حقيبة لابتوب 14 بوصة من Lenovo. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Lenovo"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "المقاس",
+              "value": "14 بوصة"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 32,
+          "image": null,
+          "images": [],
+          "order": 32,
+          "updatedAt": null
+        },
+        {
+          "id": "bag/dell-bag-1",
+          "slug": "dell-bag-1",
+          "category": "bag",
+          "categoryName": "حقائب لابتوب",
+          "name": "حقيبة ظهر لابتوب Pro",
+          "brand": "Dell",
+          "price": 650,
+          "oldPrice": 750,
+          "currency": "EGP",
+          "badge": null,
+          "description": "حقيبة ظهر لابتوب Pro من Dell. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Dell"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 31,
+          "image": null,
+          "images": [],
+          "order": 31,
+          "updatedAt": null
+        },
+        {
+          "id": "bag/hp-bag-1",
+          "slug": "hp-bag-1",
+          "category": "bag",
+          "categoryName": "حقائب لابتوب",
+          "name": "حقيبة لابتوب 15.6 بوصة",
+          "brand": "HP",
+          "price": 420,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "حقيبة لابتوب 15.6 بوصة من HP. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "HP"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "المقاس",
+              "value": "15.6 بوصة"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 30,
+          "image": null,
+          "images": [],
+          "order": 30,
+          "updatedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "hdd",
+      "name": "وحدات التخزين",
+      "order": 6,
+      "icon": "ti-device-sd-card",
+      "color": "#2A9D5C",
+      "tint": "#E4F5EB",
+      "keywords": "هارد فلاشه فلاش ميموري تخزين storage flash هارد فلاشة ميموري",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "hdd/wd-hdd-2",
+          "slug": "wd-hdd-2",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "قرص صلب داخلي للابتوب 1 تيرابايت",
+          "brand": "WD",
+          "price": 1350,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "قرص صلب داخلي للابتوب 1 تيرابايت من WD. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "WD"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "1 تيرابايت"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 43,
+          "image": null,
+          "images": [],
+          "order": 43,
+          "updatedAt": null
+        },
+        {
+          "id": "hdd/seagate-hdd-1",
+          "slug": "seagate-hdd-1",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "قرص صلب خارجي 2 تيرابايت",
+          "brand": "Seagate",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "قرص صلب خارجي 2 تيرابايت من Seagate. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Seagate"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "2 تيرابايت"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": false,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 42,
+          "image": null,
+          "images": [],
+          "order": 42,
+          "updatedAt": null
+        },
+        {
+          "id": "hdd/sandisk-hdd-2",
+          "slug": "sandisk-hdd-2",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "بطاقة ذاكرة 64 جيجابايت",
+          "brand": "SanDisk",
+          "price": 210,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "بطاقة ذاكرة 64 جيجابايت من SanDisk. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "SanDisk"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "64 جيجابايت"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 41,
+          "image": null,
+          "images": [],
+          "order": 41,
+          "updatedAt": null
+        },
+        {
+          "id": "hdd/kingston-hdd-2",
+          "slug": "kingston-hdd-2",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "SSD داخلي 256 جيجابايت SATA",
+          "brand": "Kingston",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "SSD داخلي 256 جيجابايت SATA من Kingston. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Kingston"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "256 جيجابايت"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 40,
+          "image": null,
+          "images": [],
+          "order": 40,
+          "updatedAt": null
+        },
+        {
+          "id": "hdd/samsung-hdd-1",
+          "slug": "samsung-hdd-1",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "SSD داخلي 500 جيجابايت",
+          "brand": "Samsung",
+          "price": 1650,
+          "oldPrice": 1800,
+          "currency": "EGP",
+          "badge": null,
+          "description": "SSD داخلي 500 جيجابايت من Samsung. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Samsung"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "500 جيجابايت"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 39,
+          "image": null,
+          "images": [],
+          "order": 39,
+          "updatedAt": null
+        },
+        {
+          "id": "hdd/wd-hdd-1",
+          "slug": "wd-hdd-1",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "قرص صلب خارجي 1 تيرابايت",
+          "brand": "WD",
+          "price": 1850,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "قرص صلب خارجي 1 تيرابايت من WD. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "WD"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "1 تيرابايت"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 38,
+          "image": null,
+          "images": [],
+          "order": 38,
+          "updatedAt": null
+        },
+        {
+          "id": "hdd/kingston-hdd-1",
+          "slug": "kingston-hdd-1",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "ذاكرة فلاش 128 جيجابايت",
+          "brand": "Kingston",
+          "price": 380,
+          "oldPrice": 430,
+          "currency": "EGP",
+          "badge": null,
+          "description": "ذاكرة فلاش 128 جيجابايت من Kingston. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Kingston"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "128 جيجابايت"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 37,
+          "image": null,
+          "images": [],
+          "order": 37,
+          "updatedAt": null
+        },
+        {
+          "id": "hdd/sandisk-hdd-1",
+          "slug": "sandisk-hdd-1",
+          "category": "hdd",
+          "categoryName": "وحدات التخزين",
+          "name": "ذاكرة فلاش 64 جيجابايت USB 3.0",
+          "brand": "SanDisk",
+          "price": 240,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "ذاكرة فلاش 64 جيجابايت USB 3.0 من SanDisk. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "SanDisk"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "64 جيجابايت"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 36,
+          "image": null,
+          "images": [],
+          "order": 36,
+          "updatedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "cool",
+      "name": "حوامل وتبريد",
+      "order": 7,
+      "icon": "ti-wind",
+      "color": "#1C93C9",
+      "tint": "#E1F2FA",
+      "keywords": "ستاند حامل تبريد كولر مروحه stand cooler cooling ستاند ستاندات",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "cool/arctic-cool-1",
+          "slug": "arctic-cool-1",
+          "category": "cool",
+          "categoryName": "حوامل وتبريد",
+          "name": "معجون حراري للمعالج",
+          "brand": "Arctic",
+          "price": 120,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "معجون حراري للمعالج من Arctic. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Arctic"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 49,
+          "image": null,
+          "images": [],
+          "order": 49,
+          "updatedAt": null
+        },
+        {
+          "id": "cool/havit-cool-2",
+          "slug": "havit-cool-2",
+          "category": "cool",
+          "categoryName": "حوامل وتبريد",
+          "name": "مروحة تبريد USB",
+          "brand": "Havit",
+          "price": 290,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "مروحة تبريد USB من Havit. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Havit"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": false,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 48,
+          "image": null,
+          "images": [],
+          "order": 48,
+          "updatedAt": null
+        },
+        {
+          "id": "cool/baseus-cool-1",
+          "slug": "baseus-cool-1",
+          "category": "cool",
+          "categoryName": "حوامل وتبريد",
+          "name": "حامل لابتوب مرتفع",
+          "brand": "Baseus",
+          "price": 350,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "حامل لابتوب مرتفع من Baseus. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Baseus"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 47,
+          "image": null,
+          "images": [],
+          "order": 47,
+          "updatedAt": null
+        },
+        {
+          "id": "cool/cooler-master-cool-2",
+          "slug": "cooler-master-cool-2",
+          "category": "cool",
+          "categoryName": "حوامل وتبريد",
+          "name": "حامل ألومنيوم قابل للطي",
+          "brand": "Cooler Master",
+          "price": 480,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "حامل ألومنيوم قابل للطي من Cooler Master. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Cooler Master"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 46,
+          "image": null,
+          "images": [],
+          "order": 46,
+          "updatedAt": null
+        },
+        {
+          "id": "cool/havit-cool-1",
+          "slug": "havit-cool-1",
+          "category": "cool",
+          "categoryName": "حوامل وتبريد",
+          "name": "حامل تبريد بمروحتين",
+          "brand": "Havit",
+          "price": 520,
+          "oldPrice": 600,
+          "currency": "EGP",
+          "badge": null,
+          "description": "حامل تبريد بمروحتين من Havit. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Havit"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 45,
+          "image": null,
+          "images": [],
+          "order": 45,
+          "updatedAt": null
+        },
+        {
+          "id": "cool/cooler-master-cool-1",
+          "slug": "cooler-master-cool-1",
+          "category": "cool",
+          "categoryName": "حوامل وتبريد",
+          "name": "حامل تبريد لابتوب",
+          "brand": "Cooler Master",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "حامل تبريد لابتوب من Cooler Master. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Cooler Master"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 44,
+          "image": null,
+          "images": [],
+          "order": 44,
+          "updatedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "parts",
+      "name": "قطع غيار",
+      "order": 8,
+      "icon": "ti-cpu",
+      "color": "#5B6B88",
+      "tint": "#E9EDF4",
+      "keywords": "قطع غيار صيانه spare parts بديل رامات",
+      "whatsapp": null,
+      "products": [
+        {
+          "id": "parts/generic-parts-6",
+          "slug": "generic-parts-6",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "كاميرا ويب 1080p",
+          "brand": "Generic",
+          "price": 690,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "كاميرا ويب 1080p من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Generic"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 57,
+          "image": null,
+          "images": [],
+          "order": 57,
+          "updatedAt": null
+        },
+        {
+          "id": "parts/generic-parts-5",
+          "slug": "generic-parts-5",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "مروحة معالج لابتوب",
+          "brand": "Generic",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "مروحة معالج لابتوب من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Generic"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 56,
+          "image": null,
+          "images": [],
+          "order": 56,
+          "updatedAt": null
+        },
+        {
+          "id": "parts/generic-parts-4",
+          "slug": "generic-parts-4",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "شاشة لابتوب بديلة",
+          "brand": "Generic",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "شاشة لابتوب بديلة من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Generic"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 55,
+          "image": null,
+          "images": [],
+          "order": 55,
+          "updatedAt": null
+        },
+        {
+          "id": "parts/generic-parts-3",
+          "slug": "generic-parts-3",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "لوحة مفاتيح بديلة للابتوب",
+          "brand": "Generic",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "لوحة مفاتيح بديلة للابتوب من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Generic"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 54,
+          "image": null,
+          "images": [],
+          "order": 54,
+          "updatedAt": null
+        },
+        {
+          "id": "parts/kingston-parts-2",
+          "slug": "kingston-parts-2",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "ذاكرة RAM نوع DDR4 سعة 16 جيجابايت",
+          "brand": "Kingston",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": "جديد",
+          "description": "ذاكرة RAM نوع DDR4 سعة 16 جيجابايت من Kingston. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Kingston"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "16 جيجابايت"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 53,
+          "image": null,
+          "images": [],
+          "order": 53,
+          "updatedAt": null
+        },
+        {
+          "id": "parts/kingston-parts-1",
+          "slug": "kingston-parts-1",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "ذاكرة RAM نوع DDR4 سعة 8 جيجابايت للابتوب",
+          "brand": "Kingston",
+          "price": 850,
+          "oldPrice": 950,
+          "currency": "EGP",
+          "badge": "الأكثر مبيعاً",
+          "description": "ذاكرة RAM نوع DDR4 سعة 8 جيجابايت للابتوب من Kingston. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Kingston"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            },
+            {
+              "label": "السعة",
+              "value": "8 جيجابايت"
+            }
+          ],
+          "priceMode": [
+            "price"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 52,
+          "image": null,
+          "images": [],
+          "order": 52,
+          "updatedAt": null
+        },
+        {
+          "id": "parts/generic-parts-2",
+          "slug": "generic-parts-2",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "بطارية لابتوب Dell",
+          "brand": "Generic",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "بطارية لابتوب Dell من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Generic"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 51,
+          "image": null,
+          "images": [],
+          "order": 51,
+          "updatedAt": null
+        },
+        {
+          "id": "parts/generic-parts-1",
+          "slug": "generic-parts-1",
+          "category": "parts",
+          "categoryName": "قطع غيار",
+          "name": "بطارية لابتوب HP",
+          "brand": "Generic",
+          "price": null,
+          "oldPrice": null,
+          "currency": "EGP",
+          "badge": null,
+          "description": "بطارية لابتوب HP من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+          "specs": [
+            {
+              "label": "الماركة",
+              "value": "Generic"
+            },
+            {
+              "label": "الحالة",
+              "value": "أصلي"
+            }
+          ],
+          "priceMode": [
+            "whatsapp"
+          ],
+          "priceText": null,
+          "whatsapp": null,
+          "categoryWhatsapp": null,
+          "inStock": true,
+          "stock": null,
+          "keywords": "",
+          "legacyId": 50,
+          "image": null,
+          "images": [],
+          "order": 50,
+          "updatedAt": null
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "mouse/redragon-mouse-1",
+      "slug": "redragon-mouse-1",
+      "category": "mouse",
+      "categoryName": "ماوس",
+      "name": "ماوس ألعاب Cobra",
+      "brand": "Redragon",
+      "price": 790,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "ماوس ألعاب Cobra من Redragon. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Redragon"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاستخدام",
+          "value": "ألعاب"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 7,
+      "image": null,
+      "images": [],
+      "order": 7,
+      "updatedAt": null
+    },
+    {
+      "id": "mouse/lenovo-mouse-1",
+      "slug": "lenovo-mouse-1",
+      "category": "mouse",
+      "categoryName": "ماوس",
+      "name": "ماوس لاسلكي 300",
+      "brand": "Lenovo",
+      "price": 340,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "ماوس لاسلكي 300 من Lenovo. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Lenovo"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "لاسلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": false,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 6,
+      "image": null,
+      "images": [],
+      "order": 6,
+      "updatedAt": null
+    },
+    {
+      "id": "mouse/logitech-mouse-2",
+      "slug": "logitech-mouse-2",
+      "category": "mouse",
+      "categoryName": "ماوس",
+      "name": "ماوس بلوتوث M240 صامت",
+      "brand": "Logitech",
+      "price": 620,
+      "oldPrice": 700,
+      "currency": "EGP",
+      "badge": null,
+      "description": "ماوس بلوتوث M240 صامت من Logitech. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Logitech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "بلوتوث"
+        },
+        {
+          "label": "الأزرار",
+          "value": "نقرات صامتة"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 5,
+      "image": null,
+      "images": [],
+      "order": 5,
+      "updatedAt": null
+    },
+    {
+      "id": "mouse/dell-mouse-1",
+      "slug": "dell-mouse-1",
+      "category": "mouse",
+      "categoryName": "ماوس",
+      "name": "ماوس لاسلكي WM126",
+      "brand": "Dell",
+      "price": 380,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "ماوس لاسلكي WM126 من Dell. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Dell"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "لاسلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 4,
+      "image": null,
+      "images": [],
+      "order": 4,
+      "updatedAt": null
+    },
+    {
+      "id": "mouse/a4tech-mouse-1",
+      "slug": "a4tech-mouse-1",
+      "category": "mouse",
+      "categoryName": "ماوس",
+      "name": "ماوس ألعاب بإضاءة RGB",
+      "brand": "A4Tech",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "ماوس ألعاب بإضاءة RGB من A4Tech. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "A4Tech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاستخدام",
+          "value": "ألعاب"
+        },
+        {
+          "label": "الإضاءة",
+          "value": "RGB"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 3,
+      "image": null,
+      "images": [],
+      "order": 3,
+      "updatedAt": null
+    },
+    {
+      "id": "mouse/hp-mouse-1",
+      "slug": "hp-mouse-1",
+      "category": "mouse",
+      "categoryName": "ماوس",
+      "name": "ماوس سلكي X500",
+      "brand": "HP",
+      "price": 180,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "ماوس سلكي X500 من HP. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "HP"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "سلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 2,
+      "image": null,
+      "images": [],
+      "order": 2,
+      "updatedAt": null
+    },
+    {
+      "id": "mouse/logitech-mouse-1",
+      "slug": "logitech-mouse-1",
+      "category": "mouse",
+      "categoryName": "ماوس",
+      "name": "ماوس لاسلكي M171",
+      "brand": "Logitech",
+      "price": 450,
+      "oldPrice": 520,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "ماوس لاسلكي M171 من Logitech. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Logitech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "لاسلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 1,
+      "image": null,
+      "images": [],
+      "order": 1,
+      "updatedAt": null
+    },
+    {
+      "id": "kb/lenovo-kb-1",
+      "slug": "lenovo-kb-1",
+      "category": "kb",
+      "categoryName": "كيبورد",
+      "name": "كيبورد لاسلكي 510",
+      "brand": "Lenovo",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "كيبورد لاسلكي 510 من Lenovo. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Lenovo"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "لاسلكي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": false,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 14,
+      "image": null,
+      "images": [],
+      "order": 14,
+      "updatedAt": null
+    },
+    {
+      "id": "kb/logitech-kb-2",
+      "slug": "logitech-kb-2",
+      "category": "kb",
+      "categoryName": "كيبورد",
+      "name": "كيبورد بلوتوث K380",
+      "brand": "Logitech",
+      "price": 1100,
+      "oldPrice": 1250,
+      "currency": "EGP",
+      "badge": null,
+      "description": "كيبورد بلوتوث K380 من Logitech. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Logitech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "بلوتوث"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 13,
+      "image": null,
+      "images": [],
+      "order": 13,
+      "updatedAt": null
+    },
+    {
+      "id": "kb/dell-kb-1",
+      "slug": "dell-kb-1",
+      "category": "kb",
+      "categoryName": "كيبورد",
+      "name": "كيبورد سلكي KB216",
+      "brand": "Dell",
+      "price": 290,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "كيبورد سلكي KB216 من Dell. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Dell"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "سلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 12,
+      "image": null,
+      "images": [],
+      "order": 12,
+      "updatedAt": null
+    },
+    {
+      "id": "kb/a4tech-kb-1",
+      "slug": "a4tech-kb-1",
+      "category": "kb",
+      "categoryName": "كيبورد",
+      "name": "مجموعة كيبورد وماوس",
+      "brand": "A4Tech",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "مجموعة كيبورد وماوس من A4Tech. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "A4Tech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 11,
+      "image": null,
+      "images": [],
+      "order": 11,
+      "updatedAt": null
+    },
+    {
+      "id": "kb/redragon-kb-1",
+      "slug": "redragon-kb-1",
+      "category": "kb",
+      "categoryName": "كيبورد",
+      "name": "كيبورد ميكانيكي Kumara",
+      "brand": "Redragon",
+      "price": 1350,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "كيبورد ميكانيكي Kumara من Redragon. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Redragon"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "نوع المفاتيح",
+          "value": "ميكانيكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 10,
+      "image": null,
+      "images": [],
+      "order": 10,
+      "updatedAt": null
+    },
+    {
+      "id": "kb/hp-kb-1",
+      "slug": "hp-kb-1",
+      "category": "kb",
+      "categoryName": "كيبورد",
+      "name": "كيبورد سلكي K1500",
+      "brand": "HP",
+      "price": 260,
+      "oldPrice": 300,
+      "currency": "EGP",
+      "badge": null,
+      "description": "كيبورد سلكي K1500 من HP. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "HP"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "سلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 9,
+      "image": null,
+      "images": [],
+      "order": 9,
+      "updatedAt": null
+    },
+    {
+      "id": "kb/logitech-kb-1",
+      "slug": "logitech-kb-1",
+      "category": "kb",
+      "categoryName": "كيبورد",
+      "name": "كيبورد لاسلكي K270",
+      "brand": "Logitech",
+      "price": 650,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "كيبورد لاسلكي K270 من Logitech. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Logitech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "لاسلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 8,
+      "image": null,
+      "images": [],
+      "order": 8,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/baseus-cable-2",
+      "slug": "baseus-cable-2",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "كابل شحن سريع 100 واط",
+      "brand": "Baseus",
+      "price": 260,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "كابل شحن سريع 100 واط من Baseus. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Baseus"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "القدرة",
+          "value": "100 واط"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 22,
+      "image": null,
+      "images": [],
+      "order": 22,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/dell-cable-1",
+      "slug": "dell-cable-1",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "شاحن لابتوب 90 واط",
+      "brand": "Dell",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "شاحن لابتوب 90 واط من Dell. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Dell"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "القدرة",
+          "value": "90 واط"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 21,
+      "image": null,
+      "images": [],
+      "order": 21,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/hp-cable-1",
+      "slug": "hp-cable-1",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "شاحن لابتوب 65 واط",
+      "brand": "HP",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "شاحن لابتوب 65 واط من HP. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "HP"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "القدرة",
+          "value": "65 واط"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 20,
+      "image": null,
+      "images": [],
+      "order": 20,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/ugreen-cable-2",
+      "slug": "ugreen-cable-2",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "محول USB-C إلى HDMI",
+      "brand": "Ugreen",
+      "price": 320,
+      "oldPrice": 390,
+      "currency": "EGP",
+      "badge": null,
+      "description": "محول USB-C إلى HDMI من Ugreen. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Ugreen"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "المنفذ",
+          "value": "USB-C / HDMI"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 19,
+      "image": null,
+      "images": [],
+      "order": 19,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/ugreen-cable-1",
+      "slug": "ugreen-cable-1",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "وصلة HDMI 4K 2 متر",
+      "brand": "Ugreen",
+      "price": 180,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "وصلة HDMI 4K 2 متر من Ugreen. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Ugreen"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "المنفذ",
+          "value": "HDMI"
+        },
+        {
+          "label": "الدقة",
+          "value": "4K"
+        },
+        {
+          "label": "الطول",
+          "value": "2 متر"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 18,
+      "image": null,
+      "images": [],
+      "order": 18,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/baseus-cable-1",
+      "slug": "baseus-cable-1",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "شاحن لابتوب متعدد المنافذ",
+      "brand": "Baseus",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "شاحن لابتوب متعدد المنافذ من Baseus. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Baseus"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 17,
+      "image": null,
+      "images": [],
+      "order": 17,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/anker-cable-2",
+      "slug": "anker-cable-2",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "كابل USB-C مجدول 1.8 متر",
+      "brand": "Anker",
+      "price": 220,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "كابل USB-C مجدول 1.8 متر من Anker. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Anker"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "المنفذ",
+          "value": "USB-C"
+        },
+        {
+          "label": "الطول",
+          "value": "1.8 متر"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 16,
+      "image": null,
+      "images": [],
+      "order": 16,
+      "updatedAt": null
+    },
+    {
+      "id": "cable/anker-cable-1",
+      "slug": "anker-cable-1",
+      "category": "cable",
+      "categoryName": "شواحن وكابلات",
+      "name": "شاحن سريع 65 واط USB-C",
+      "brand": "Anker",
+      "price": 950,
+      "oldPrice": 1100,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "شاحن سريع 65 واط USB-C من Anker. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Anker"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "القدرة",
+          "value": "65 واط"
+        },
+        {
+          "label": "المنفذ",
+          "value": "USB-C"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 15,
+      "image": null,
+      "images": [],
+      "order": 15,
+      "updatedAt": null
+    },
+    {
+      "id": "head/a4tech-head-1",
+      "slug": "a4tech-head-1",
+      "category": "head",
+      "categoryName": "سماعات",
+      "name": "سماعة مكتبية مع ميكروفون",
+      "brand": "A4Tech",
+      "price": 290,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "سماعة مكتبية مع ميكروفون من A4Tech. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "A4Tech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاستخدام",
+          "value": "مكتبي"
+        },
+        {
+          "label": "الميكروفون",
+          "value": "مدمج"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 29,
+      "image": null,
+      "images": [],
+      "order": 29,
+      "updatedAt": null
+    },
+    {
+      "id": "head/jbl-head-2",
+      "slug": "jbl-head-2",
+      "category": "head",
+      "categoryName": "سماعات",
+      "name": "سماعة أذن لاسلكية",
+      "brand": "JBL",
+      "price": 980,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "سماعة أذن لاسلكية من JBL. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "JBL"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "لاسلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": false,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 28,
+      "image": null,
+      "images": [],
+      "order": 28,
+      "updatedAt": null
+    },
+    {
+      "id": "head/anker-head-1",
+      "slug": "anker-head-1",
+      "category": "head",
+      "categoryName": "سماعات",
+      "name": "سماعة بلوتوث Soundcore",
+      "brand": "Anker",
+      "price": 1250,
+      "oldPrice": 1500,
+      "currency": "EGP",
+      "badge": null,
+      "description": "سماعة بلوتوث Soundcore من Anker. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Anker"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "بلوتوث"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 27,
+      "image": null,
+      "images": [],
+      "order": 27,
+      "updatedAt": null
+    },
+    {
+      "id": "head/hp-head-1",
+      "slug": "hp-head-1",
+      "category": "head",
+      "categoryName": "سماعات",
+      "name": "سماعة رأس USB مع ميكروفون",
+      "brand": "HP",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "سماعة رأس USB مع ميكروفون من HP. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "HP"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الميكروفون",
+          "value": "مدمج"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 26,
+      "image": null,
+      "images": [],
+      "order": 26,
+      "updatedAt": null
+    },
+    {
+      "id": "head/redragon-head-1",
+      "slug": "redragon-head-1",
+      "category": "head",
+      "categoryName": "سماعات",
+      "name": "سماعة ألعاب Zeus",
+      "brand": "Redragon",
+      "price": 1450,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "سماعة ألعاب Zeus من Redragon. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Redragon"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاستخدام",
+          "value": "ألعاب"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 25,
+      "image": null,
+      "images": [],
+      "order": 25,
+      "updatedAt": null
+    },
+    {
+      "id": "head/logitech-head-1",
+      "slug": "logitech-head-1",
+      "category": "head",
+      "categoryName": "سماعات",
+      "name": "سماعة ألعاب مع ميكروفون H111",
+      "brand": "Logitech",
+      "price": 580,
+      "oldPrice": 650,
+      "currency": "EGP",
+      "badge": null,
+      "description": "سماعة ألعاب مع ميكروفون H111 من Logitech. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Logitech"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاستخدام",
+          "value": "ألعاب"
+        },
+        {
+          "label": "الميكروفون",
+          "value": "مدمج"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 24,
+      "image": null,
+      "images": [],
+      "order": 24,
+      "updatedAt": null
+    },
+    {
+      "id": "head/jbl-head-1",
+      "slug": "jbl-head-1",
+      "category": "head",
+      "categoryName": "سماعات",
+      "name": "سماعة سلكية Tune 110",
+      "brand": "JBL",
+      "price": 450,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "سماعة سلكية Tune 110 من JBL. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "JBL"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "الاتصال",
+          "value": "سلكي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 23,
+      "image": null,
+      "images": [],
+      "order": 23,
+      "updatedAt": null
+    },
+    {
+      "id": "bag/dell-bag-2",
+      "slug": "dell-bag-2",
+      "category": "bag",
+      "categoryName": "حقائب لابتوب",
+      "name": "حقيبة كتف لابتوب",
+      "brand": "Dell",
+      "price": 520,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "حقيبة كتف لابتوب من Dell. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Dell"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": false,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 35,
+      "image": null,
+      "images": [],
+      "order": 35,
+      "updatedAt": null
+    },
+    {
+      "id": "bag/hp-bag-2",
+      "slug": "hp-bag-2",
+      "category": "bag",
+      "categoryName": "حقائب لابتوب",
+      "name": "غلاف حماية للابتوب 13 بوصة",
+      "brand": "HP",
+      "price": 180,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "غلاف حماية للابتوب 13 بوصة من HP. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "HP"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "المقاس",
+          "value": "13 بوصة"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 34,
+      "image": null,
+      "images": [],
+      "order": 34,
+      "updatedAt": null
+    },
+    {
+      "id": "bag/targus-bag-1",
+      "slug": "targus-bag-1",
+      "category": "bag",
+      "categoryName": "حقائب لابتوب",
+      "name": "حقيبة ظهر مقاومة للماء",
+      "brand": "Targus",
+      "price": 890,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "حقيبة ظهر مقاومة للماء من Targus. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Targus"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "المقاومة",
+          "value": "مقاوم للماء"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 33,
+      "image": null,
+      "images": [],
+      "order": 33,
+      "updatedAt": null
+    },
+    {
+      "id": "bag/lenovo-bag-1",
+      "slug": "lenovo-bag-1",
+      "category": "bag",
+      "categoryName": "حقائب لابتوب",
+      "name": "حقيبة لابتوب 14 بوصة",
+      "brand": "Lenovo",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "حقيبة لابتوب 14 بوصة من Lenovo. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Lenovo"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "المقاس",
+          "value": "14 بوصة"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 32,
+      "image": null,
+      "images": [],
+      "order": 32,
+      "updatedAt": null
+    },
+    {
+      "id": "bag/dell-bag-1",
+      "slug": "dell-bag-1",
+      "category": "bag",
+      "categoryName": "حقائب لابتوب",
+      "name": "حقيبة ظهر لابتوب Pro",
+      "brand": "Dell",
+      "price": 650,
+      "oldPrice": 750,
+      "currency": "EGP",
+      "badge": null,
+      "description": "حقيبة ظهر لابتوب Pro من Dell. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Dell"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 31,
+      "image": null,
+      "images": [],
+      "order": 31,
+      "updatedAt": null
+    },
+    {
+      "id": "bag/hp-bag-1",
+      "slug": "hp-bag-1",
+      "category": "bag",
+      "categoryName": "حقائب لابتوب",
+      "name": "حقيبة لابتوب 15.6 بوصة",
+      "brand": "HP",
+      "price": 420,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "حقيبة لابتوب 15.6 بوصة من HP. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "HP"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "المقاس",
+          "value": "15.6 بوصة"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 30,
+      "image": null,
+      "images": [],
+      "order": 30,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/wd-hdd-2",
+      "slug": "wd-hdd-2",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "قرص صلب داخلي للابتوب 1 تيرابايت",
+      "brand": "WD",
+      "price": 1350,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "قرص صلب داخلي للابتوب 1 تيرابايت من WD. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "WD"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "1 تيرابايت"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 43,
+      "image": null,
+      "images": [],
+      "order": 43,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/seagate-hdd-1",
+      "slug": "seagate-hdd-1",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "قرص صلب خارجي 2 تيرابايت",
+      "brand": "Seagate",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "قرص صلب خارجي 2 تيرابايت من Seagate. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Seagate"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "2 تيرابايت"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": false,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 42,
+      "image": null,
+      "images": [],
+      "order": 42,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/sandisk-hdd-2",
+      "slug": "sandisk-hdd-2",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "بطاقة ذاكرة 64 جيجابايت",
+      "brand": "SanDisk",
+      "price": 210,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "بطاقة ذاكرة 64 جيجابايت من SanDisk. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "SanDisk"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "64 جيجابايت"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 41,
+      "image": null,
+      "images": [],
+      "order": 41,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/kingston-hdd-2",
+      "slug": "kingston-hdd-2",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "SSD داخلي 256 جيجابايت SATA",
+      "brand": "Kingston",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "SSD داخلي 256 جيجابايت SATA من Kingston. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Kingston"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "256 جيجابايت"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 40,
+      "image": null,
+      "images": [],
+      "order": 40,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/samsung-hdd-1",
+      "slug": "samsung-hdd-1",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "SSD داخلي 500 جيجابايت",
+      "brand": "Samsung",
+      "price": 1650,
+      "oldPrice": 1800,
+      "currency": "EGP",
+      "badge": null,
+      "description": "SSD داخلي 500 جيجابايت من Samsung. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Samsung"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "500 جيجابايت"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 39,
+      "image": null,
+      "images": [],
+      "order": 39,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/wd-hdd-1",
+      "slug": "wd-hdd-1",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "قرص صلب خارجي 1 تيرابايت",
+      "brand": "WD",
+      "price": 1850,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "قرص صلب خارجي 1 تيرابايت من WD. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "WD"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "1 تيرابايت"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 38,
+      "image": null,
+      "images": [],
+      "order": 38,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/kingston-hdd-1",
+      "slug": "kingston-hdd-1",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "ذاكرة فلاش 128 جيجابايت",
+      "brand": "Kingston",
+      "price": 380,
+      "oldPrice": 430,
+      "currency": "EGP",
+      "badge": null,
+      "description": "ذاكرة فلاش 128 جيجابايت من Kingston. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Kingston"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "128 جيجابايت"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 37,
+      "image": null,
+      "images": [],
+      "order": 37,
+      "updatedAt": null
+    },
+    {
+      "id": "hdd/sandisk-hdd-1",
+      "slug": "sandisk-hdd-1",
+      "category": "hdd",
+      "categoryName": "وحدات التخزين",
+      "name": "ذاكرة فلاش 64 جيجابايت USB 3.0",
+      "brand": "SanDisk",
+      "price": 240,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "ذاكرة فلاش 64 جيجابايت USB 3.0 من SanDisk. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "SanDisk"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "64 جيجابايت"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 36,
+      "image": null,
+      "images": [],
+      "order": 36,
+      "updatedAt": null
+    },
+    {
+      "id": "cool/arctic-cool-1",
+      "slug": "arctic-cool-1",
+      "category": "cool",
+      "categoryName": "حوامل وتبريد",
+      "name": "معجون حراري للمعالج",
+      "brand": "Arctic",
+      "price": 120,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "معجون حراري للمعالج من Arctic. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Arctic"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 49,
+      "image": null,
+      "images": [],
+      "order": 49,
+      "updatedAt": null
+    },
+    {
+      "id": "cool/havit-cool-2",
+      "slug": "havit-cool-2",
+      "category": "cool",
+      "categoryName": "حوامل وتبريد",
+      "name": "مروحة تبريد USB",
+      "brand": "Havit",
+      "price": 290,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "مروحة تبريد USB من Havit. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Havit"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": false,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 48,
+      "image": null,
+      "images": [],
+      "order": 48,
+      "updatedAt": null
+    },
+    {
+      "id": "cool/baseus-cool-1",
+      "slug": "baseus-cool-1",
+      "category": "cool",
+      "categoryName": "حوامل وتبريد",
+      "name": "حامل لابتوب مرتفع",
+      "brand": "Baseus",
+      "price": 350,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "حامل لابتوب مرتفع من Baseus. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Baseus"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 47,
+      "image": null,
+      "images": [],
+      "order": 47,
+      "updatedAt": null
+    },
+    {
+      "id": "cool/cooler-master-cool-2",
+      "slug": "cooler-master-cool-2",
+      "category": "cool",
+      "categoryName": "حوامل وتبريد",
+      "name": "حامل ألومنيوم قابل للطي",
+      "brand": "Cooler Master",
+      "price": 480,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "حامل ألومنيوم قابل للطي من Cooler Master. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Cooler Master"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 46,
+      "image": null,
+      "images": [],
+      "order": 46,
+      "updatedAt": null
+    },
+    {
+      "id": "cool/havit-cool-1",
+      "slug": "havit-cool-1",
+      "category": "cool",
+      "categoryName": "حوامل وتبريد",
+      "name": "حامل تبريد بمروحتين",
+      "brand": "Havit",
+      "price": 520,
+      "oldPrice": 600,
+      "currency": "EGP",
+      "badge": null,
+      "description": "حامل تبريد بمروحتين من Havit. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Havit"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 45,
+      "image": null,
+      "images": [],
+      "order": 45,
+      "updatedAt": null
+    },
+    {
+      "id": "cool/cooler-master-cool-1",
+      "slug": "cooler-master-cool-1",
+      "category": "cool",
+      "categoryName": "حوامل وتبريد",
+      "name": "حامل تبريد لابتوب",
+      "brand": "Cooler Master",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "حامل تبريد لابتوب من Cooler Master. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Cooler Master"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 44,
+      "image": null,
+      "images": [],
+      "order": 44,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/generic-parts-6",
+      "slug": "generic-parts-6",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "كاميرا ويب 1080p",
+      "brand": "Generic",
+      "price": 690,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "كاميرا ويب 1080p من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Generic"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 57,
+      "image": null,
+      "images": [],
+      "order": 57,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/generic-parts-5",
+      "slug": "generic-parts-5",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "مروحة معالج لابتوب",
+      "brand": "Generic",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "مروحة معالج لابتوب من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Generic"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 56,
+      "image": null,
+      "images": [],
+      "order": 56,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/generic-parts-4",
+      "slug": "generic-parts-4",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "شاشة لابتوب بديلة",
+      "brand": "Generic",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "شاشة لابتوب بديلة من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Generic"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 55,
+      "image": null,
+      "images": [],
+      "order": 55,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/generic-parts-3",
+      "slug": "generic-parts-3",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "لوحة مفاتيح بديلة للابتوب",
+      "brand": "Generic",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "لوحة مفاتيح بديلة للابتوب من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Generic"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 54,
+      "image": null,
+      "images": [],
+      "order": 54,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/kingston-parts-2",
+      "slug": "kingston-parts-2",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "ذاكرة RAM نوع DDR4 سعة 16 جيجابايت",
+      "brand": "Kingston",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": "جديد",
+      "description": "ذاكرة RAM نوع DDR4 سعة 16 جيجابايت من Kingston. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Kingston"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "16 جيجابايت"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 53,
+      "image": null,
+      "images": [],
+      "order": 53,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/kingston-parts-1",
+      "slug": "kingston-parts-1",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "ذاكرة RAM نوع DDR4 سعة 8 جيجابايت للابتوب",
+      "brand": "Kingston",
+      "price": 850,
+      "oldPrice": 950,
+      "currency": "EGP",
+      "badge": "الأكثر مبيعاً",
+      "description": "ذاكرة RAM نوع DDR4 سعة 8 جيجابايت للابتوب من Kingston. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Kingston"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        },
+        {
+          "label": "السعة",
+          "value": "8 جيجابايت"
+        }
+      ],
+      "priceMode": [
+        "price"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 52,
+      "image": null,
+      "images": [],
+      "order": 52,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/generic-parts-2",
+      "slug": "generic-parts-2",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "بطارية لابتوب Dell",
+      "brand": "Generic",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "بطارية لابتوب Dell من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Generic"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 51,
+      "image": null,
+      "images": [],
+      "order": 51,
+      "updatedAt": null
+    },
+    {
+      "id": "parts/generic-parts-1",
+      "slug": "generic-parts-1",
+      "category": "parts",
+      "categoryName": "قطع غيار",
+      "name": "بطارية لابتوب HP",
+      "brand": "Generic",
+      "price": null,
+      "oldPrice": null,
+      "currency": "EGP",
+      "badge": null,
+      "description": "بطارية لابتوب HP من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+      "specs": [
+        {
+          "label": "الماركة",
+          "value": "Generic"
+        },
+        {
+          "label": "الحالة",
+          "value": "أصلي"
+        }
+      ],
+      "priceMode": [
+        "whatsapp"
+      ],
+      "priceText": null,
+      "whatsapp": null,
+      "categoryWhatsapp": null,
+      "inStock": true,
+      "stock": null,
+      "keywords": "",
+      "legacyId": 50,
+      "image": null,
+      "images": [],
+      "order": 50,
+      "updatedAt": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "سماعة ألعاب Zeus",
+  "brand": "Redragon",
+  "currency": "EGP",
+  "description": "سماعة ألعاب Zeus من Redragon. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Redragon"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "الاستخدام",
+      "value": "ألعاب"
+    }
+  ],
+  "order": 25,
+  "legacyId": 25,
+  "inStock": true,
+  "price": 1450,
+  "priceMode": [
+    "price"
+  ],
+  "badge": "جديد"
+}

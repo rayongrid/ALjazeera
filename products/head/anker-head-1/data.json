@@ -1,0 +1,28 @@
+{
+  "name": "سماعة بلوتوث Soundcore",
+  "brand": "Anker",
+  "currency": "EGP",
+  "description": "سماعة بلوتوث Soundcore من Anker. سماعة تقدّم صوتًا واضحًا للمكالمات والمشاهدة والألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Anker"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "الاتصال",
+      "value": "بلوتوث"
+    }
+  ],
+  "order": 27,
+  "legacyId": 27,
+  "inStock": true,
+  "price": 1250,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 1500
+}

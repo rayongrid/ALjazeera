@@ -1,0 +1,28 @@
+{
+  "name": "كيبورد بلوتوث K380",
+  "brand": "Logitech",
+  "currency": "EGP",
+  "description": "كيبورد بلوتوث K380 من Logitech. لوحة مفاتيح تمنحك كتابة مريحة ودقيقة للمكتب أو البيت أو الألعاب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Logitech"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "الاتصال",
+      "value": "بلوتوث"
+    }
+  ],
+  "order": 13,
+  "legacyId": 13,
+  "inStock": true,
+  "price": 1100,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 1250
+}

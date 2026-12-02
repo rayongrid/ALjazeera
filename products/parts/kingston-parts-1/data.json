@@ -1,0 +1,29 @@
+{
+  "name": "ذاكرة RAM نوع DDR4 سعة 8 جيجابايت للابتوب",
+  "brand": "Kingston",
+  "currency": "EGP",
+  "description": "ذاكرة RAM نوع DDR4 سعة 8 جيجابايت للابتوب من Kingston. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Kingston"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "السعة",
+      "value": "8 جيجابايت"
+    }
+  ],
+  "order": 52,
+  "legacyId": 52,
+  "inStock": true,
+  "price": 850,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 950,
+  "badge": "الأكثر مبيعاً"
+}

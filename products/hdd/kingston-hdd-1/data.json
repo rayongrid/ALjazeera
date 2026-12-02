@@ -1,0 +1,28 @@
+{
+  "name": "ذاكرة فلاش 128 جيجابايت",
+  "brand": "Kingston",
+  "currency": "EGP",
+  "description": "ذاكرة فلاش 128 جيجابايت من Kingston. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Kingston"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "السعة",
+      "value": "128 جيجابايت"
+    }
+  ],
+  "order": 37,
+  "legacyId": 37,
+  "inStock": true,
+  "price": 380,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 430
+}

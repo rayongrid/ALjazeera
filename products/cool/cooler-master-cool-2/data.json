@@ -1,0 +1,24 @@
+{
+  "name": "حامل ألومنيوم قابل للطي",
+  "brand": "Cooler Master",
+  "currency": "EGP",
+  "description": "حامل ألومنيوم قابل للطي من Cooler Master. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Cooler Master"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    }
+  ],
+  "order": 46,
+  "legacyId": 46,
+  "inStock": true,
+  "price": 480,
+  "priceMode": [
+    "price"
+  ],
+  "badge": "الأكثر مبيعاً"
+}

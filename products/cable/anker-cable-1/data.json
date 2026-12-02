@@ -1,0 +1,33 @@
+{
+  "name": "شاحن سريع 65 واط USB-C",
+  "brand": "Anker",
+  "currency": "EGP",
+  "description": "شاحن سريع 65 واط USB-C من Anker. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Anker"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "القدرة",
+      "value": "65 واط"
+    },
+    {
+      "label": "المنفذ",
+      "value": "USB-C"
+    }
+  ],
+  "order": 15,
+  "legacyId": 15,
+  "inStock": true,
+  "price": 950,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 1100,
+  "badge": "الأكثر مبيعاً"
+}

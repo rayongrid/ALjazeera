@@ -1,0 +1,27 @@
+{
+  "name": "ذاكرة RAM نوع DDR4 سعة 16 جيجابايت",
+  "brand": "Kingston",
+  "currency": "EGP",
+  "description": "ذاكرة RAM نوع DDR4 سعة 16 جيجابايت من Kingston. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Kingston"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "السعة",
+      "value": "16 جيجابايت"
+    }
+  ],
+  "order": 53,
+  "legacyId": 53,
+  "inStock": true,
+  "priceMode": [
+    "whatsapp"
+  ],
+  "badge": "جديد"
+}

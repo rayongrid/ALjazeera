@@ -1,0 +1,35 @@
+{
+  "name": "وصلة HDMI 4K 2 متر",
+  "brand": "Ugreen",
+  "currency": "EGP",
+  "description": "وصلة HDMI 4K 2 متر من Ugreen. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Ugreen"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "المنفذ",
+      "value": "HDMI"
+    },
+    {
+      "label": "الدقة",
+      "value": "4K"
+    },
+    {
+      "label": "الطول",
+      "value": "2 متر"
+    }
+  ],
+  "order": 18,
+  "legacyId": 18,
+  "inStock": true,
+  "price": 180,
+  "priceMode": [
+    "price"
+  ]
+}

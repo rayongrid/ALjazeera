@@ -1,0 +1,22 @@
+{
+  "name": "بطارية لابتوب HP",
+  "brand": "Generic",
+  "currency": "EGP",
+  "description": "بطارية لابتوب HP من Generic. قطعة غيار أصلية لصيانة جهازك أو ترقيته. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Generic"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    }
+  ],
+  "order": 50,
+  "legacyId": 50,
+  "inStock": true,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

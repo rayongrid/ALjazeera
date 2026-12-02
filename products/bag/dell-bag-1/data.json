@@ -1,0 +1,24 @@
+{
+  "name": "حقيبة ظهر لابتوب Pro",
+  "brand": "Dell",
+  "currency": "EGP",
+  "description": "حقيبة ظهر لابتوب Pro من Dell. حماية وتنظيم لجهازك وإكسسواراته أثناء التنقل اليومي. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Dell"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    }
+  ],
+  "order": 31,
+  "legacyId": 31,
+  "inStock": true,
+  "price": 650,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 750
+}

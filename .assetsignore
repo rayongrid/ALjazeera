@@ -1,0 +1,14 @@
+node_modules/
+.git/
+.wrangler/
+scripts/
+tests/
+.github/
+supabase/
+.telegram/
+package.json
+package-lock.json
+README.md
+ENV_SETUP.md
+CHANGELOG.md
+data/env.example.json

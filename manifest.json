@@ -1,0 +1,47 @@
+{
+  "name": "ALjazeera — إكسسوارات كمبيوتر وصيانة",
+  "short_name": "ALjazeera",
+  "description": "إكسسوارات كمبيوتر ولابتوب أصلية وصيانة — اطلب عبر واتساب",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F8FD",
+  "theme_color": "#0F2A4A",
+  "icons": [
+    {
+      "src": "/assets/img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "المتجر",
+      "url": "/store/"
+    },
+    {
+      "name": "الصيانة",
+      "url": "/service/"
+    },
+    {
+      "name": "السلة",
+      "url": "/cart/"
+    }
+  ]
+}

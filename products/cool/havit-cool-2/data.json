@@ -1,0 +1,23 @@
+{
+  "name": "مروحة تبريد USB",
+  "brand": "Havit",
+  "currency": "EGP",
+  "description": "مروحة تبريد USB من Havit. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Havit"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    }
+  ],
+  "order": 48,
+  "legacyId": 48,
+  "inStock": false,
+  "price": 290,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "حامل تبريد لابتوب",
+  "brand": "Cooler Master",
+  "currency": "EGP",
+  "description": "حامل تبريد لابتوب من Cooler Master. إكسسوار يحسّن وضع الجهاز وتهويته لراحة أطول أثناء الاستخدام. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Cooler Master"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    }
+  ],
+  "order": 44,
+  "legacyId": 44,
+  "inStock": true,
+  "priceMode": [
+    "whatsapp"
+  ],
+  "badge": "جديد"
+}

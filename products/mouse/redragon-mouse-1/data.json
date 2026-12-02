@@ -1,0 +1,28 @@
+{
+  "name": "ماوس ألعاب Cobra",
+  "brand": "Redragon",
+  "currency": "EGP",
+  "description": "ماوس ألعاب Cobra من Redragon. ماوس مصمم لراحة اليد في العمل والدراسة والاستخدام اليومي مع الكمبيوتر واللابتوب. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Redragon"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "الاستخدام",
+      "value": "ألعاب"
+    }
+  ],
+  "order": 7,
+  "legacyId": 7,
+  "inStock": true,
+  "price": 790,
+  "priceMode": [
+    "price"
+  ],
+  "badge": "جديد"
+}

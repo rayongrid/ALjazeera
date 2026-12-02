@@ -1,0 +1,68 @@
+{
+  "siteUrl": "https://aljazeera.example.workers.dev",
+  "siteName": "ALjazeera",
+  "tagline": "إكسسوارات كمبيوتر ولابتوب أصلية وصيانة",
+  "whatsapp": "201060200718",
+  "whatsappMessage": "السلام عليكم، أرغب في الاستفسار عن",
+  "phone": "01060200718",
+  "address": "",
+  "mapLink": "",
+  "socials": {
+    "whatsapp": "https://wa.me/201060200718",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "tiktok": "",
+    "email": ""
+  },
+  "hours": {
+    "_ملاحظة": "ساعات العمل بتتحكم في شارة (مفتوح الآن / مغلق الآن). open/close بصيغة HH:MM، ولو close أصغر من open معناها بعد منتصف الليل (زي 11:00 → 01:00). days: أيام العمل (0=الأحد ... 6=السبت). اتركها فاضية = كل الأيام.",
+    "open": "11:00",
+    "close": "01:00",
+    "timezone": "Africa/Cairo",
+    "days": []
+  },
+  "announcement": {
+    "_ملاحظة": "شريط إعلان أعلى الموقع. enabled=true لإظهاره. id: غيّره لما تغيّر النص عشان يظهر تاني لمن قفله.",
+    "enabled": false,
+    "id": "a1",
+    "text": "",
+    "link": ""
+  },
+  "delivery": {
+    "_ملاحظة": "price = سعر التوصيل، freeFrom = الشحن مجاني لو إجمالي الطلب وصل للرقم ده (0 = معطّل)، pickup = السماح بالاستلام من المحل.",
+    "price": 0,
+    "freeFrom": 0,
+    "pickup": true,
+    "note": "سعر ومدة التوصيل النهائيان بيتأكدوا معاك على واتساب."
+  },
+  "coupons": [],
+  "services": [
+    { "label": "الجهاز بطيء", "icon": "ti-gauge" },
+    { "label": "الشاشة مكسورة أو تالفة", "icon": "ti-device-desktop" },
+    { "label": "لا يشحن", "icon": "ti-battery-off" },
+    { "label": "ارتفاع الحرارة وضجيج المروحة", "icon": "ti-temperature" },
+    { "label": "لا يعمل عند التشغيل", "icon": "ti-power" },
+    { "label": "تهيئة وتثبيت ويندوز", "icon": "ti-refresh" },
+    { "label": "لوحة مفاتيح أو ماوس تالف", "icon": "ti-keyboard" },
+    { "label": "فيروسات وإعلانات", "icon": "ti-bug" },
+    { "label": "تعرّض لسكب سائل", "icon": "ti-droplet" }
+  ],
+  "brandAliases": {},
+  "featuredProducts": [],
+  "logo": "",
+  "maintenance": {
+    "_ملاحظة": "بيتحكم فيهم من زرار الترس (⚙️) في برنامج الأدمن. disableCheckout=true بيوقف إرسال الطلبات ويظهر message. siteDown=true بيظهر صفحة صيانة بدل الموقع كله.",
+    "disableCheckout": false,
+    "siteDown": false,
+    "message": "الطلبات متوقفة مؤقتًا. تواصل معنا مباشرة على واتساب."
+  },
+  "analytics": {
+    "_ملاحظة": "توكن Cloudflare Web Analytics (data-cf-beacon). سيبه فاضي لإيقاف التتبع.",
+    "cloudflareToken": ""
+  },
+  "adminApp": {
+    "_ملاحظة": "محجوز لبرنامج الأدمن لو احتجنا متغيرات جديدة مستقبلًا.",
+    "version": ""
+  }
+}

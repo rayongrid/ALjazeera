@@ -1,0 +1,28 @@
+{
+  "name": "SSD داخلي 500 جيجابايت",
+  "brand": "Samsung",
+  "currency": "EGP",
+  "description": "SSD داخلي 500 جيجابايت من Samsung. وحدة تخزين لحفظ ملفاتك ونقلها بسرعة وأمان. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Samsung"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "السعة",
+      "value": "500 جيجابايت"
+    }
+  ],
+  "order": 39,
+  "legacyId": 39,
+  "inStock": true,
+  "price": 1650,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 1800
+}

@@ -1,0 +1,31 @@
+{
+  "name": "كابل USB-C مجدول 1.8 متر",
+  "brand": "Anker",
+  "currency": "EGP",
+  "description": "كابل USB-C مجدول 1.8 متر من Anker. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Anker"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "المنفذ",
+      "value": "USB-C"
+    },
+    {
+      "label": "الطول",
+      "value": "1.8 متر"
+    }
+  ],
+  "order": 16,
+  "legacyId": 16,
+  "inStock": true,
+  "price": 220,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,44 @@
+name: Build & Deploy
+# كل ما برنامج الأدمن يعمل Publish (commit على main) الـ workflow ده بيبني الموقع وينشره.
+# لازم تفعّل GitHub Pages: Settings → Pages → Source = "GitHub Actions"
+# (لو بتستضيف على Cloudflare Workers/Pages مباشرة من الريبو، تجاهل الـ deploy هنا واستخدم أمر البناء: npm run build)
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['.telegram/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Generate env.json from secrets
+        run: node scripts/generate-env.js
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          TELEGRAM_SITE_BOT_TOKEN: ${{ secrets.TELEGRAM_SITE_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_IDS: ${{ secrets.TELEGRAM_ADMIN_CHAT_IDS }}
+      - run: node scripts/build-index.js
+      - run: node scripts/build-pages.js
+      - run: node scripts/check.js
+      - name: Remove non-public files
+        run: rm -rf scripts tests supabase .github .telegram package.json README.md ENV_SETUP.md CHANGELOG.md data/env.example.json
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

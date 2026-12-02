@@ -1,0 +1,28 @@
+{
+  "name": "محول USB-C إلى HDMI",
+  "brand": "Ugreen",
+  "currency": "EGP",
+  "description": "محول USB-C إلى HDMI من Ugreen. حل شحن وتوصيل موثوق لأجهزتك، بجودة أصلية تحمي الجهاز وتدوم. التوفر والسعر النهائي يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Ugreen"
+    },
+    {
+      "label": "الحالة",
+      "value": "أصلي"
+    },
+    {
+      "label": "المنفذ",
+      "value": "USB-C / HDMI"
+    }
+  ],
+  "order": 19,
+  "legacyId": 19,
+  "inStock": true,
+  "price": 320,
+  "priceMode": [
+    "price"
+  ],
+  "oldPrice": 390
+}
