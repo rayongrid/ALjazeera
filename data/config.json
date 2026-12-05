@@ -38,15 +38,42 @@
   },
   "coupons": [],
   "services": [
-    { "label": "الجهاز بطيء", "icon": "ti-gauge" },
-    { "label": "الشاشة مكسورة أو تالفة", "icon": "ti-device-desktop" },
-    { "label": "لا يشحن", "icon": "ti-battery-off" },
-    { "label": "ارتفاع الحرارة وضجيج المروحة", "icon": "ti-temperature" },
-    { "label": "لا يعمل عند التشغيل", "icon": "ti-power" },
-    { "label": "تهيئة وتثبيت ويندوز", "icon": "ti-refresh" },
-    { "label": "لوحة مفاتيح أو ماوس تالف", "icon": "ti-keyboard" },
-    { "label": "فيروسات وإعلانات", "icon": "ti-bug" },
-    { "label": "تعرّض لسكب سائل", "icon": "ti-droplet" }
+    {
+      "label": "الجهاز بطيء",
+      "icon": "ti-gauge"
+    },
+    {
+      "label": "الشاشة مكسورة أو تالفة",
+      "icon": "ti-device-desktop"
+    },
+    {
+      "label": "لا يشحن",
+      "icon": "ti-battery-off"
+    },
+    {
+      "label": "ارتفاع الحرارة وضجيج المروحة",
+      "icon": "ti-temperature"
+    },
+    {
+      "label": "لا يعمل عند التشغيل",
+      "icon": "ti-power"
+    },
+    {
+      "label": "تهيئة وتثبيت ويندوز",
+      "icon": "ti-refresh"
+    },
+    {
+      "label": "لوحة مفاتيح أو ماوس تالف",
+      "icon": "ti-keyboard"
+    },
+    {
+      "label": "فيروسات وإعلانات",
+      "icon": "ti-bug"
+    },
+    {
+      "label": "تعرّض لسكب سائل",
+      "icon": "ti-droplet"
+    }
   ],
   "brandAliases": {},
   "featuredProducts": [],
@@ -54,7 +81,7 @@
   "maintenance": {
     "_ملاحظة": "بيتحكم فيهم من زرار الترس (⚙️) في برنامج الأدمن. disableCheckout=true بيوقف إرسال الطلبات ويظهر message. siteDown=true بيظهر صفحة صيانة بدل الموقع كله.",
     "disableCheckout": false,
-    "siteDown": false,
+    "siteDown": true,
     "message": "الطلبات متوقفة مؤقتًا. تواصل معنا مباشرة على واتساب."
   },
   "analytics": {
