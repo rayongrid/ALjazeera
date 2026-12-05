@@ -3,5 +3,3 @@ Allow: /
 Disallow: /cart/
 Disallow: /orders/
 Disallow: /favorites/
-
-Sitemap: https://aljazeera.example.workers.dev/sitemap.xml

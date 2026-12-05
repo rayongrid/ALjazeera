@@ -10,6 +10,7 @@ assets/js/config.js        تحميل config.json / env.json / products.json
 assets/js/search.js        بحث عربي ذكي (تصحيح أخطاء، مرادفات، "هل تقصد؟")
 assets/js/app.js           النواة: البطاقات، المتجر، المنتج، التنقل، ساعات العمل، المقارنة
 assets/js/cart.js          السلة، الكوبونات، التوصيل، إرسال الطلب، طلباتي، الصيانة
+assets/js/layout.js        محرك التخطيط لكل جهاز (يقرأ data/layout.json — بيتعدّل من ALjazeera Studio)
 assets/js/extras.js        تيليجرام، Supabase (اختياري)، تخصيص شكل المنتج، التحليلات، PWA
 products/<cat>/<slug>/     data.json + صور (1.jpg 2.jpg …) ، و category.json لكل تصنيف
 themes/products/           تخصيص شكل منتجات (من الأدمن)
@@ -37,11 +38,14 @@ npm test           # اختبار شامل (محتاج: npm i --no-save jsdom)
 - **badge**: `جديد` أو `الأكثر مبيعاً` بتدخل في أقسام الرئيسية؛ أي نص تاني بيظهر كشارة عادية.
 - مفيش صورة؟ بيظهر أيقونة التصنيف بلون التصنيف تلقائيًا.
 
+## صفحة لكل منتج + sitemap (تلقائي)
+`npm run build` (وتلقائيًا مع كل نشر) بيولّد `product/<تصنيف>/<منتج>/index.html` لكل منتج و`store/<تصنيف>/` لكل تصنيف + `sitemap.xml` + `robots.txt`. المنتج الجديد من تطبيق الموبايل أو Studio بياخد صفحته أول ما الـ workflow يخلّص.
+
 ## النشر
 1. ارفع المشروع على GitHub (فرع `main`).
 2. **GitHub Pages**: Settings → Pages → Source = *GitHub Actions*. الـ workflow `deploy.yaml` بيبني وينشر مع كل Push.
    أو **Cloudflare Workers/Pages**: اربط الريبو وأمر البناء `npm run build` (فيه `wrangler.jsonc` جاهز مع SPA fallback).
-3. حدّث `siteUrl` في `data/config.json` (مهم لـ sitemap ومعاينة المشاركة).
+3. حدّث `siteUrl` في `data/config.json` أو ضيف GitHub Variable باسم `SITE_URL` (مهم لـ sitemap ومعاينة المشاركة).
 4. المفاتيح الاختيارية (Supabase / تليجرام): راجع `ENV_SETUP.md`.
 
 ## المميزات

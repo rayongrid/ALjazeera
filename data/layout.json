@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "devices": {
+    "phone": {
+      "rules": [],
+      "blocks": []
+    },
+    "tablet": {
+      "rules": [],
+      "blocks": []
+    },
+    "desktop": {
+      "rules": [],
+      "blocks": []
+    }
+  }
+}

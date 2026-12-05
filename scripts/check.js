@@ -20,6 +20,36 @@ else {
   });
 }
 
+// data/layout.json (المحرر المرئي) — اختياري
+const lj = path.join(ROOT, "data", "layout.json");
+if (fs.existsSync(lj)) {
+  let L = null; try { L = readJson(lj); } catch (e) { err("data/layout.json: JSON غلط — " + e.message); }
+  if (L) {
+    const T = ["button", "banner", "heading", "text", "image", "spacer"], ids = new Set();
+    for (const dv of Object.keys(L.devices || {})) {
+      if (!["phone", "tablet", "desktop"].includes(dv)) err(`layout.json: جهاز غير معروف ${dv}`);
+      const d = L.devices[dv] || {};
+      (d.rules || []).forEach((r, i) => { if (!r.k && !r.s) err(`layout.json ${dv}.rules[${i}] بدون k أو s`); });
+      (d.blocks || []).forEach((b, i) => {
+        if (!T.includes(b.t)) err(`layout.json ${dv}.blocks[${i}]: نوع غير معروف ${b.t}`);
+        if (!b.id || ids.has(dv + b.id)) err(`layout.json ${dv}.blocks[${i}]: id ناقص أو مكرر`); ids.add(dv + b.id);
+        if (!b.a || !b.a.k) err(`layout.json ${dv}.blocks[${i}]: anchor ناقص`);
+        if (b.t === "image" && b.src && !fs.existsSync(path.join(ROOT, b.src.replace(/^\//, "")))) warn(`layout.json ${dv}: الصورة ${b.src} مش موجودة`);
+      });
+    }
+  }
+}
+
+// sitemap: روابط مطلقة + بيغطي كل منتج وتصنيف
+const smf = path.join(ROOT, "sitemap.xml");
+if (fs.existsSync(smf) && fs.existsSync(path.join(ROOT, "data", "products.json"))) {
+  const xml = fs.readFileSync(smf, "utf8"), locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), P = readJson(path.join(ROOT, "data", "products.json"));
+  if (locs.some((l) => !/^https?:\/\//.test(l))) err("sitemap.xml فيه روابط مش مطلقة");
+  if (new Set(locs).size !== locs.length) err("sitemap.xml فيه روابط مكررة");
+  const miss = P.products.filter((p) => !locs.some((l) => l.endsWith("/product/" + p.id.split("/").map(encodeURIComponent).join("/") + "/")));
+  if (miss.length) err(`sitemap.xml ناقص ${miss.length} منتج (مثلًا ${miss[0].id}) — شغّل npm run build`);
+} else if (!fs.existsSync(smf)) warn("مفيش sitemap.xml — حدّد siteUrl حقيقي في data/config.json أو متغير SITE_URL");
+
 const dir = path.join(ROOT, "products");
 const ids = new Set(), slugs = new Set();
 let n = 0;
@@ -54,7 +84,7 @@ else {
   d.products.forEach((p) => { if (!fs.existsSync(path.join(ROOT, "product", p.id, "index.html"))) err(`صفحة المنتج ناقصة: product/${p.id}/ — شغّل npm run build`); });
   d.categories.forEach((c) => { if (!fs.existsSync(path.join(ROOT, "store", c.slug, "index.html"))) err(`صفحة التصنيف ناقصة: store/${c.slug}/`); });
 }
-["index.html", "404.html", "sitemap.xml", "robots.txt", "manifest.json", "sw.js", "assets/css/style.css", "assets/js/app.js", "assets/js/cart.js", "assets/js/extras.js", "assets/js/config.js", "assets/js/search.js"].forEach((f) => { if (!fs.existsSync(path.join(ROOT, f))) err("ملف ناقص: " + f); });
+["index.html", "404.html", "robots.txt", "manifest.json", "sw.js", "assets/css/style.css", "assets/js/app.js", "assets/js/cart.js", "assets/js/extras.js", "assets/js/layout.js", "assets/js/config.js", "assets/js/search.js"].forEach((f) => { if (!fs.existsSync(path.join(ROOT, f))) err("ملف ناقص: " + f); });
 
 console.log(errors ? `\n✖ فشل الفحص: ${errors} خطأ، ${warns} تحذير` : `\n✔ الفحص تمام — ${n} منتج${warns ? "، " + warns + " تحذير" : ""}`);
 process.exit(errors ? 1 : 0);

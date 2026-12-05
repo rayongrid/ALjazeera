@@ -29,8 +29,12 @@ jobs:
           TELEGRAM_SITE_BOT_TOKEN: ${{ secrets.TELEGRAM_SITE_BOT_TOKEN }}
           TELEGRAM_ADMIN_CHAT_IDS: ${{ secrets.TELEGRAM_ADMIN_CHAT_IDS }}
       - run: node scripts/build-index.js
-      - run: node scripts/build-pages.js
+      - run: node scripts/build-pages.js   # بيولّد صفحة لكل منتج + sitemap.xml تلقائيًا مع كل نشر
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}   # رابط موقعك (Settings → Variables). لو فاضي بيستخدم siteUrl من config.json
       - run: node scripts/check.js
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
       - name: Remove non-public files
         run: rm -rf scripts tests supabase .github .telegram package.json README.md ENV_SETUP.md CHANGELOG.md data/env.example.json
       - uses: actions/upload-pages-artifact@v3

@@ -12,10 +12,12 @@ const { fs, path, ROOT, readJson, esc, encodePath, truncate, siteUrl } = require
 const config = readJson(path.join(ROOT, "data", "config.json"), {});
 const data = readJson(path.join(ROOT, "data", "products.json"));
 const SHELL_FILE = path.join(ROOT, "index.html");
-const BASE = siteUrl(config);
+// SITE_URL (متغير بيئة، مثلًا من GitHub Actions/Cloudflare) له أولوية على config.siteUrl
+const BASE = String(process.env.SITE_URL || siteUrl(config) || "").trim().replace(/\/+$/, "");
+const BASE_OK = /^https?:\/\/[^\s/]+\.[^\s/]+/.test(BASE) && !/example/i.test(BASE);
 const NAME = config.siteName || "ALjazeera";
 const TAGLINE = config.tagline || "إكسسوارات كمبيوتر ولابتوب أصلية وصيانة";
-const abs = (p) => (BASE ? BASE + p : p);
+const abs = (p) => (BASE_OK ? BASE + p : p); // لو الرابط الأساسي مش حقيقي نخلّي الروابط نسبية بدل ما نكتب دومين غلط
 const WA = String(config.whatsapp || "").replace(/\D/g, "");
 const money = (n, cur) => Number(n).toLocaleString("en-US") + " " + (cur === "EGP" || !cur ? "ج.م" : cur);
 
@@ -43,12 +45,12 @@ function openingHours() {
 function homeLd() {
   const store = { "@context": "https://schema.org", "@type": "ComputerStore", name: NAME, description: TAGLINE, areaServed: "EG" };
   if (config.phone) store.telephone = "+2" + String(config.phone).replace(/\D/g, "").replace(/^2/, "");
-  if (BASE) { store.url = BASE + "/"; store.image = abs("/assets/img/og-image.jpg"); }
+  if (BASE_OK) { store.url = BASE + "/"; store.image = abs("/assets/img/og-image.jpg"); }
   const oh = openingHours(); if (oh) store.openingHoursSpecification = oh;
   const same = Object.values(config.socials || {}).filter((v) => /^https?:/.test(v || ""));
   if (same.length) store.sameAs = same;
   const site = { "@context": "https://schema.org", "@type": "WebSite", name: NAME, url: abs("/") };
-  if (BASE) site.potentialAction = { "@type": "SearchAction", target: BASE + "/store/?q={search_term_string}", "query-input": "required name=search_term_string" };
+  if (BASE_OK) site.potentialAction = { "@type": "SearchAction", target: BASE + "/store/?q={search_term_string}", "query-input": "required name=search_term_string" };
   return [store, site];
 }
 
@@ -125,20 +127,26 @@ function render(route) {
 function write(rel, html) {
   const file = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html, "utf8");
+  fs.writeFileSync(file + ".tmp", html, "utf8");
+  fs.renameSync(file + ".tmp", file);
 }
 
 // نظّف الصفحات المولّدة القديمة (منتجات اتمسحت)
 for (const d of ["product", "store"]) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
 
 const sitemapUrls = [];
-const add = (loc, pri, extra) => sitemapUrls.push({ loc, pri, extra: extra || "" });
+const day = (iso) => { const d = new Date(iso); return isNaN(d) ? new Date().toISOString().slice(0, 10) : d.toISOString().slice(0, 10); };
+const newest = (arr) => day(arr.reduce((m, x) => (x && x > m ? x : m), "1970-01-01"));
+const CATALOG_DATE = newest(data.products.map((p) => p.updatedAt || ""));
+const cfgDate = day(fs.statSync(path.join(ROOT, "data", "config.json")).mtime);
+const add = (loc, pri, extra, freq, last) => sitemapUrls.push({ loc, pri, extra: extra || "", freq: freq || "weekly", last: last || CATALOG_DATE });
 
 // الرئيسية = index.html نفسه، بس بنحدّث الـ meta بتاعته
 const homeRoute = { title: `${NAME} | ${TAGLINE}`, desc: `متجر ${NAME}: ${TAGLINE}. اطلب عبر واتساب بدون تسجيل.`, url: abs("/"), image: abs("/assets/img/og-image.jpg"), ld: homeLd() };
-fs.writeFileSync(SHELL_FILE, render(homeRoute), "utf8");
+fs.writeFileSync(SHELL_FILE + ".tmp", render(homeRoute), "utf8");
+fs.renameSync(SHELL_FILE + ".tmp", SHELL_FILE);
 shell = fs.readFileSync(SHELL_FILE, "utf8");
-add(abs("/"), "1.0");
+add(abs("/"), "1.0", "", "daily");
 
 const pages = [
   { path: "store", title: `المتجر | ${NAME}`, desc: `تصفح كل منتجات ${NAME}: ماوس، كيبورد، شواحن، سماعات، حقائب، تخزين وقطع غيار أصلية.`, pri: "0.9" },
@@ -152,7 +160,7 @@ const pages = [
 for (const pg of pages) {
   const url = abs("/" + pg.path + "/");
   write(pg.path + "/index.html", render({ title: pg.title, desc: pg.desc, url, image: abs("/assets/img/og-image.jpg") }));
-  if (pg.pri) add(url, pg.pri);
+  if (pg.pri) add(url, pg.pri, "", pg.path === "store" ? "daily" : "monthly", pg.path === "store" ? CATALOG_DATE : cfgDate);
 }
 
 let productCount = 0;
@@ -163,7 +171,7 @@ for (const cat of data.categories) {
     desc: `تسوّق ${cat.name} أصلية من ${NAME} — ${cat.products.length} منتج. اطلب عبر واتساب.`,
     url, image: abs("/assets/img/og-image.jpg"), ld: categoryLd(cat),
   }));
-  add(url, "0.8");
+  add(url, "0.8", "", "weekly", newest(cat.products.map((x) => x.updatedAt || "")));
 
   for (const p of cat.products) {
     const purl = abs("/product/" + encodePath(p.id) + "/");
@@ -175,7 +183,7 @@ for (const cat of data.categories) {
     write(`product/${p.id}/index.html`, render({
       title: `${p.name} | ${NAME}`, desc, url: purl, image: ogImage(p), type: "product", ld: productLd(p, cat), noscript,
     }));
-    add(purl, "0.7", p.images.filter((i) => !/\.svg$/i.test(i)).slice(0, 5).map((i) => `<image:image><image:loc>${esc(abs("/" + encodePath(i)))}</image:loc></image:image>`).join(""));
+    add(purl, "0.7", p.images.filter((i) => !/\.svg$/i.test(i)).slice(0, 5).map((i) => `<image:image><image:loc>${esc(abs("/" + encodePath(i)))}</image:loc><image:title>${esc(p.name)}</image:title></image:image>`).join(""), "weekly", day(p.updatedAt));
     productCount++;
   }
 }
@@ -183,11 +191,16 @@ for (const cat of data.categories) {
 // 404 + offline: نفس الشل (404.html بيخلّي JS يعرض صفحة "مش موجود" ويرجّع للرئيسية)
 write("404.html", render({ title: `الصفحة غير موجودة | ${NAME}`, desc: "الصفحة المطلوبة غير موجودة.", url: abs("/"), image: abs("/assets/img/og-image.jpg") }).replace("<head>", '<head>\n<meta name="robots" content="noindex">'));
 
-const today = new Date().toISOString().slice(0, 10);
-write("sitemap.xml",
-  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
-  sitemapUrls.map((u) => `  <url><loc>${esc(u.loc)}</loc><lastmod>${today}</lastmod><priority>${u.pri}</priority>${u.extra}</url>`).join("\n") + "\n</urlset>\n");
+// sitemap لازم يكون روابط مطلقة (https://…): لو الرابط الأساسي مش متحدد نتخطاه بدل ما نولّد ملف غلط
+if (BASE_OK) {
+  write("sitemap.xml",
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
+    sitemapUrls.map((u) => `  <url><loc>${esc(u.loc)}</loc><lastmod>${u.last}</lastmod><changefreq>${u.freq}</changefreq><priority>${u.pri}</priority>${u.extra}</url>`).join("\n") + "\n</urlset>\n");
+} else {
+  fs.rmSync(path.join(ROOT, "sitemap.xml"), { force: true });
+  console.warn("⚠ sitemap.xml اتخطّى: حدّد siteUrl حقيقي (https://موقعك) في data/config.json أو متغير SITE_URL");
+}
 write("robots.txt",
-  `User-agent: *\nAllow: /\nDisallow: /cart/\nDisallow: /orders/\nDisallow: /favorites/\n${BASE ? `\nSitemap: ${BASE}/sitemap.xml\n` : ""}`);
+  `User-agent: *\nAllow: /\nDisallow: /cart/\nDisallow: /orders/\nDisallow: /favorites/\n${BASE_OK ? `\nSitemap: ${BASE}/sitemap.xml\n` : ""}`);
 
-console.log(`✔ صفحات: ${pages.length} + ${data.categories.length} تصنيف + ${productCount} منتج + 404 + sitemap.xml + robots.txt`);
+console.log(`✔ صفحات: ${pages.length} + ${data.categories.length} تصنيف + ${productCount} منتج + 404 + ${BASE_OK ? "sitemap.xml (" + sitemapUrls.length + " رابط)" : "(بدون sitemap)"} + robots.txt`);

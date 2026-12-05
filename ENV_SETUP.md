@@ -17,3 +17,8 @@
 
 ## Cloudflare Web Analytics
 حط التوكن في `data/config.json → analytics.cloudflareToken` (أو من الأدمن) والإحصائيات هتظهر في شاشة «إحصائيات الموقع».
+
+## رابط الموقع و sitemap
+حدّد رابط موقعك الحقيقي (https://…) في `data/config.json → siteUrl` (أو من "بيانات الموقع" في برنامج الأدمن/Studio)، أو كـ GitHub Variable باسم `SITE_URL`.
+من غير رابط حقيقي بيتخطّى البناء ملف `sitemap.xml` (بدل ما يولّد روابط غلط). كل نشر بيولّد صفحة لكل منتج + الـ sitemap تلقائيًا.
+> الموقع مصمّم للاستضافة على جذر الدومين (Cloudflare Workers/Pages أو دومين خاص). استضافة GitHub Pages "مشروع فرعي" (`user.github.io/repo/`) هتكسر المسارات.

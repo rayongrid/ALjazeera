@@ -7,10 +7,16 @@
 // ============================================================
 (function () {
   'use strict';
-  function getJson(url, opts) {
+  // تحميل JSON مع محاولات إعادة (3 مرات بفاصل متزايد) للأخطاء المؤقتة: انقطاع الشبكة أو 5xx
+  function getJson(url, opts, tries) {
+    tries = tries || 3;
     return fetch(url, opts || {}).then(function (r) {
-      if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + url);
+      if (r.status >= 500 && tries > 1) throw new Error('retry');
+      if (!r.ok) { var e = new Error('HTTP ' + r.status + ' ' + url); e.final = true; throw e; }
       return r.json();
+    }).catch(function (e) {
+      if (e && e.final || tries <= 1) throw e;
+      return new Promise(function (res) { setTimeout(res, 700 * (4 - tries)); }).then(function () { return getJson(url, opts, tries - 1); });
     });
   }
   window.ALJ_CONFIG_READY = getJson('/data/config.json', { cache: 'no-store' })

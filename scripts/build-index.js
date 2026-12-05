@@ -95,7 +95,7 @@ function build() {
         image: imgs.length ? imgs[0] : null, // null = أيقونة التصنيف بدل صورة
         images: imgs,
         order: Number.isFinite(Number(data.order)) ? Number(data.order) : 0,
-        updatedAt: data.updatedAt || null,
+        updatedAt: data.updatedAt || fs.statSync(dataPath).mtime.toISOString(), // لـ lastmod في sitemap
       });
     }
 
@@ -119,11 +119,9 @@ function build() {
   const all = categories.flatMap((c) => c.products);
 
   fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
-  fs.writeFileSync(
-    OUT_FILE,
-    JSON.stringify({ generatedAt: new Date().toISOString(), categories, products: all }, null, 2),
-    "utf8"
-  );
+  // كتابة ذرّية (ملف مؤقت ثم rename) عشان أي قارئ (المعاينة/المتصفح) ما يشوفش ملف نصف مكتوب
+  fs.writeFileSync(OUT_FILE + ".tmp", JSON.stringify({ generatedAt: new Date().toISOString(), categories, products: all }, null, 2), "utf8");
+  fs.renameSync(OUT_FILE + ".tmp", OUT_FILE);
   console.log(`✔ data/products.json — ${all.length} منتج في ${categories.length} تصنيف` + (hiddenProducts ? ` (${hiddenProducts} مخفي)` : ""));
 }
 

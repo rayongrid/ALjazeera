@@ -1,3 +1,7 @@
+/* قاعدة ثابتة للمشروع (ما تتشالش): كل الأنيميشن والحركات في الموقع إجبارية.
+ - ممنوع تعطيلها أو تقصيرها لأي سبب: لا prefers-reduced-motion، ولا إعدادات المستخدم، ولا زر تخطّي للانترو، ولا animation:none على أي عنصر متحرّك.
+ - الاستثناء الوحيد المسموح: إيقاف حركة العنصر وهو خارج الشاشة تمامًا (مش ظاهر للمستخدم) لتوفير الأداء، وبترجع تلقائيًا أول ما يظهر.
+ - أي ميزة جديدة فيها حركة لازم تتبع نفس القاعدة. */
 /* ============================================================
    ALjazeera storefront — النواة: البيانات، الحالة المحلية، البطاقات، المتجر، الرئيسية
    (من غير حسابات: السلة/المفضلة/المشاهدات كلها في localStorage على جهاز الزائر)
@@ -446,6 +450,7 @@ function route() {
     if (v == "product") prod(pid(r.id));
     var cn = $("#cano"); if (cn && /^https?:/.test(location.origin)) cn.href = u;
     cmpUI(); scrollTo(0, 0); hh(); if (route.n) $("#top").focus({ preventScroll: true }); route.n = 1;
+    window.dispatchEvent(new Event("alj:route"));
   };
   if (route.f && window.requestAnimationFrame) requestAnimationFrame(rest); else { route.f = 1; rest(); }
 }
@@ -507,12 +512,16 @@ function applyConfig() {
 var introDone = false, dataDone = false;
 function tryRails() { if (introDone && dataDone && !tryRails.d) { tryRails.d = 1; rails(); } }
 function endIntro() { var i = $("#intro"); i && i.remove(); document.documentElement.classList.add("seen"); introDone = true; tryRails(); }
-$("#intro").onclick = endIntro;
 var introEnd = false; setTimeout(function () { introDone = true; tryRails(); }, 2200); setTimeout(function () { introEnd = true; if (dataDone) endIntro(); }, 3300); setTimeout(endIntro, 9000);
+var errShown = 0;
+function gerr(e) { console.error(e); if (errShown++ < 2) toast("حصل خطأ غير متوقع. حدّث الصفحة لو المشكلة استمرت."); }
+window.addEventListener("error", function (e) { if (e.target && e.target !== window) return; gerr(e.error || e.message); });
+window.addEventListener("unhandledrejection", function (e) { gerr(e.reason); });
 function fail(e) {
   console.error("تعذر تحميل المنتجات", e);
+  var off = navigator.onLine === false; addEventListener("online", function () { location.reload(); });
   var num = digits((window.ALJ_CONFIG || {}).whatsapp);
-  $("#top").innerHTML = '<div class="wrap doc nf"><i class="ti ti-wifi-off"></i><h1 class="t">تعذر تحميل المنتجات</h1><p class="sub">تأكد من اتصال الإنترنت ثم حاول مرة أخرى. لو شغّلت الموقع من ملف مباشرة، افتحه عن طريق سيرفر (npm run serve).</p><div class="cacts" style="justify-content:center;margin:14px 0 0"><button class="btn b1" type="button" onclick="location.reload()">إعادة المحاولة</button>' + (num ? '<a class="btn b2" href="https://wa.me/' + num + '" target="_blank" rel="noopener">واتساب</a>' : "") + "</div></div>";
+  $("#top").innerHTML = '<div class="wrap doc nf"><i class="ti ti-wifi-off"></i><h1 class="t">' + (off ? "مفيش اتصال بالإنترنت" : "تعذر تحميل المنتجات") + '</h1><p class="sub">' + (off ? "هنحمّل الموقع تلقائيًا أول ما الاتصال يرجع، أو دوس إعادة المحاولة." : "حاولنا أكتر من مرة. تأكد من الاتصال وجرّب تاني. لو شغّلت الموقع من ملف مباشرة، افتحه عن طريق سيرفر (npm run serve).") + '</p><div class="cacts" style="justify-content:center;margin:14px 0 0"><button class="btn b1" type="button" onclick="location.reload()">إعادة المحاولة</button>' + (num ? '<a class="btn b2" href="https://wa.me/' + num + '" target="_blank" rel="noopener">واتساب</a>' : "") + "</div></div>";
   endIntro();
 }
 ALJ.start = function () {
@@ -543,8 +552,8 @@ else{var bd=function(){[].forEach.call(E,build)};addEventListener("resize",bd);a
 
 addEventListener("scroll", function () { var m = document.documentElement.scrollHeight - innerHeight; $("#prog").style.transform = "scaleX(" + (m > 0 ? Math.min(1, scrollY / m) : 0) + ")"; $("#up").classList.toggle("show", scrollY > 700); }, { passive: true });
 $("#up").onclick = function () { scrollTo({ top: 0, behavior: "smooth" }); };
-addEventListener("keydown", function (e) { var t = document.activeElement.tagName; if (e.key == "/" && !/INPUT|TEXTAREA|SELECT/.test(t)) { e.preventDefault(); $("#q").focus(); } if (e.key == "Escape") { if (!$("#mdl").hidden) closeModal(); if ($("#intro")) endIntro(); document.body.classList.remove("fo"); sgHide(); } });
-document.addEventListener("visibilitychange", function () { document.body.classList.toggle("tabhid", document.hidden); if (!document.hidden) openNow(); });
+addEventListener("keydown", function (e) { var t = document.activeElement.tagName; if (e.key == "/" && !/INPUT|TEXTAREA|SELECT/.test(t)) { e.preventDefault(); $("#q").focus(); } if (e.key == "Escape") { if (!$("#mdl").hidden) closeModal(); document.body.classList.remove("fo"); sgHide(); } });
+document.addEventListener("visibilitychange", function () { if (!document.hidden) openNow(); });
 (function(){
 var SEL=".card,.tl,.btn,#nav a,.ci,.fault,.wst,.fx a",V=[[1,0],[1,1],[0,1],[-1,1],[-1,0],[-1,-1],[0,-1],[1,-1]],R=function(a,b){return a+Math.random()*(b-a)};
 function trace(w,h){var e=(Math.random()*4)|0,x,y,S;
