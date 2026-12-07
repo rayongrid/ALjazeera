@@ -1,7 +1,7 @@
 node_modules/
 .wrangler/
 data/env.json
-# ملفات بتتولّد تلقائيًا بـ npm run build (في الـ deploy وفي برنامج الأدمن) — مش بتتحط في الريبو
+# ملفات تُولَّد تلقائيًا بـ npm run build (عند النشر وفي برنامج الإدارة) — لا تُرفع إلى المستودع
 data/products.json
 product/
 store/
@@ -16,3 +16,4 @@ sitemap.xml
 robots.txt
 .tmp
 *.tmp
+data/status.json

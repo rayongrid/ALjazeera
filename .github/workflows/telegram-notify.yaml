@@ -1,9 +1,7 @@
-name: Telegram — new products
-# بيبعت للقناة كل منتج جديد اتضاف (اختياري). Secrets: TELEGRAM_CHANNEL_BOT_TOKEN, TELEGRAM_CHANNEL_ID
+name: تيليجرام — إعلان المنتجات الجديدة (يدوي فقط)
+# معطَّل تلقائيًا حاليًا: النشر على تيليجرام لا يعمل إلا بتشغيله يدويًا من تبويب Actions.
+# الأسرار المطلوبة: TELEGRAM_CHANNEL_BOT_TOKEN و TELEGRAM_CHANNEL_ID
 on:
-  push:
-    branches: [main]
-    paths: ['products/**']
   workflow_dispatch:
 permissions:
   contents: write

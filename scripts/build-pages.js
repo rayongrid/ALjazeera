@@ -5,19 +5,19 @@
  *   + 404.html + offline.html + sitemap.xml + robots.txt
  * الفايدة: معاينة صحيحة على واتساب/فيسبوك (صورة + اسم + سعر)، وSEO أحسن، ويشتغل أي رابط مباشر
  * على أي استضافة ملفات حتى من غير إعادة توجيه (SPA fallback).
- * الصفحة نفسها بتشتغل بالـ JavaScript زي الأول — الـ meta بس هي اللي بتتغير.
+ * تعمل الصفحة نفسها بـ JavaScript كما كانت — الذي يتغير هو وسوم meta فقط.
  */
 const { fs, path, ROOT, readJson, esc, encodePath, truncate, siteUrl } = require("./lib/common");
 
 const config = readJson(path.join(ROOT, "data", "config.json"), {});
 const data = readJson(path.join(ROOT, "data", "products.json"));
 const SHELL_FILE = path.join(ROOT, "index.html");
-// SITE_URL (متغير بيئة، مثلًا من GitHub Actions/Cloudflare) له أولوية على config.siteUrl
+// SITE_URL (متغير بيئة، مثلًا من GitHub Actions أو Cloudflare) له الأولوية على config.siteUrl
 const BASE = String(process.env.SITE_URL || siteUrl(config) || "").trim().replace(/\/+$/, "");
 const BASE_OK = /^https?:\/\/[^\s/]+\.[^\s/]+/.test(BASE) && !/example/i.test(BASE);
 const NAME = config.siteName || "ALjazeera";
 const TAGLINE = config.tagline || "إكسسوارات كمبيوتر ولابتوب أصلية وصيانة";
-const abs = (p) => (BASE_OK ? BASE + p : p); // لو الرابط الأساسي مش حقيقي نخلّي الروابط نسبية بدل ما نكتب دومين غلط
+const abs = (p) => (BASE_OK ? BASE + p : p); // إن لم يكن الرابط الأساسي حقيقيًا نجعل الروابط نسبية بدل كتابة نطاق خاطئ
 const WA = String(config.whatsapp || "").replace(/\D/g, "");
 const money = (n, cur) => Number(n).toLocaleString("en-US") + " " + (cur === "EGP" || !cur ? "ج.م" : cur);
 
@@ -131,7 +131,7 @@ function write(rel, html) {
   fs.renameSync(file + ".tmp", file);
 }
 
-// نظّف الصفحات المولّدة القديمة (منتجات اتمسحت)
+// تنظيف الصفحات المولَّدة القديمة (لمنتجات حُذفت)
 for (const d of ["product", "store"]) fs.rmSync(path.join(ROOT, d), { recursive: true, force: true });
 
 const sitemapUrls = [];
@@ -141,7 +141,7 @@ const CATALOG_DATE = newest(data.products.map((p) => p.updatedAt || ""));
 const cfgDate = day(fs.statSync(path.join(ROOT, "data", "config.json")).mtime);
 const add = (loc, pri, extra, freq, last) => sitemapUrls.push({ loc, pri, extra: extra || "", freq: freq || "weekly", last: last || CATALOG_DATE });
 
-// الرئيسية = index.html نفسه، بس بنحدّث الـ meta بتاعته
+// الرئيسية = index.html نفسه، مع تحديث وسوم meta فيه
 const homeRoute = { title: `${NAME} | ${TAGLINE}`, desc: `متجر ${NAME}: ${TAGLINE}. اطلب عبر واتساب بدون تسجيل.`, url: abs("/"), image: abs("/assets/img/og-image.jpg"), ld: homeLd() };
 fs.writeFileSync(SHELL_FILE + ".tmp", render(homeRoute), "utf8");
 fs.renameSync(SHELL_FILE + ".tmp", SHELL_FILE);
@@ -188,17 +188,17 @@ for (const cat of data.categories) {
   }
 }
 
-// 404 + offline: نفس الشل (404.html بيخلّي JS يعرض صفحة "مش موجود" ويرجّع للرئيسية)
+// 404: نفس القالب (يعرض JavaScript صفحة «غير موجود» ويعيد للرئيسية)
 write("404.html", render({ title: `الصفحة غير موجودة | ${NAME}`, desc: "الصفحة المطلوبة غير موجودة.", url: abs("/"), image: abs("/assets/img/og-image.jpg") }).replace("<head>", '<head>\n<meta name="robots" content="noindex">'));
 
-// sitemap لازم يكون روابط مطلقة (https://…): لو الرابط الأساسي مش متحدد نتخطاه بدل ما نولّد ملف غلط
+// خريطة الموقع يجب أن تحوي روابط مطلقة (https://…): إن لم يُحدَّد الرابط الأساسي نتخطاها بدل توليد ملف خاطئ
 if (BASE_OK) {
   write("sitemap.xml",
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
     sitemapUrls.map((u) => `  <url><loc>${esc(u.loc)}</loc><lastmod>${u.last}</lastmod><changefreq>${u.freq}</changefreq><priority>${u.pri}</priority>${u.extra}</url>`).join("\n") + "\n</urlset>\n");
 } else {
   fs.rmSync(path.join(ROOT, "sitemap.xml"), { force: true });
-  console.warn("⚠ sitemap.xml اتخطّى: حدّد siteUrl حقيقي (https://موقعك) في data/config.json أو متغير SITE_URL");
+  console.warn("⚠ تم تخطي sitemap.xml: حدّد siteUrl حقيقيًا (https://موقعك) في data/config.json أو متغير SITE_URL");
 }
 write("robots.txt",
   `User-agent: *\nAllow: /\nDisallow: /cart/\nDisallow: /orders/\nDisallow: /favorites/\n${BASE_OK ? `\nSitemap: ${BASE}/sitemap.xml\n` : ""}`);

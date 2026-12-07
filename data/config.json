@@ -16,53 +16,133 @@
     "email": ""
   },
   "hours": {
-    "_ملاحظة": "ساعات العمل بتتحكم في شارة (مفتوح الآن / مغلق الآن). open/close بصيغة HH:MM، ولو close أصغر من open معناها بعد منتصف الليل (زي 11:00 → 01:00). days: أيام العمل (0=الأحد ... 6=السبت). اتركها فاضية = كل الأيام.",
+    "_ملاحظة": "تتحكم ساعات العمل في شارة (مفتوح الآن / مغلق الآن). open/close بصيغة HH:MM، وإن كانت close أصغر من open فالمعنى بعد منتصف الليل (مثل 11:00 ← 01:00). days: أيام العمل (0=الأحد ... 6=السبت). اتركها فارغة لتعني كل الأيام.",
     "open": "11:00",
     "close": "01:00",
     "timezone": "Africa/Cairo",
     "days": []
   },
   "announcement": {
-    "_ملاحظة": "شريط إعلان أعلى الموقع. enabled=true لإظهاره. id: غيّره لما تغيّر النص عشان يظهر تاني لمن قفله.",
+    "_ملاحظة": "شريط إعلان أعلى الموقع. enabled=true لإظهاره. id: غيّره عند تغيير النص ليظهر مجددًا لمن أغلقه.",
     "enabled": false,
     "id": "a1",
     "text": "",
     "link": ""
   },
   "delivery": {
-    "_ملاحظة": "price = سعر التوصيل، freeFrom = الشحن مجاني لو إجمالي الطلب وصل للرقم ده (0 = معطّل)، pickup = السماح بالاستلام من المحل.",
+    "_ملاحظة": "price = سعر التوصيل، freeFrom = الشحن مجاني إذا بلغ إجمالي الطلب هذا الرقم (0 = معطّل)، pickup = السماح بالاستلام من المحل.",
     "price": 0,
     "freeFrom": 0,
     "pickup": true,
-    "note": "سعر ومدة التوصيل النهائيان بيتأكدوا معاك على واتساب."
+    "note": "يُؤكَّد سعر التوصيل ومدته النهائيان معك عبر واتساب."
   },
   "coupons": [],
   "services": [
-    { "label": "الجهاز بطيء", "icon": "ti-gauge" },
-    { "label": "الشاشة مكسورة أو تالفة", "icon": "ti-device-desktop" },
-    { "label": "لا يشحن", "icon": "ti-battery-off" },
-    { "label": "ارتفاع الحرارة وضجيج المروحة", "icon": "ti-temperature" },
-    { "label": "لا يعمل عند التشغيل", "icon": "ti-power" },
-    { "label": "تهيئة وتثبيت ويندوز", "icon": "ti-refresh" },
-    { "label": "لوحة مفاتيح أو ماوس تالف", "icon": "ti-keyboard" },
-    { "label": "فيروسات وإعلانات", "icon": "ti-bug" },
-    { "label": "تعرّض لسكب سائل", "icon": "ti-droplet" }
+    {
+      "label": "الجهاز بطيء",
+      "icon": "ti-gauge"
+    },
+    {
+      "label": "الشاشة مكسورة أو تالفة",
+      "icon": "ti-device-desktop"
+    },
+    {
+      "label": "لا يشحن",
+      "icon": "ti-battery-off"
+    },
+    {
+      "label": "ارتفاع الحرارة وضجيج المروحة",
+      "icon": "ti-temperature"
+    },
+    {
+      "label": "لا يعمل عند التشغيل",
+      "icon": "ti-power"
+    },
+    {
+      "label": "تهيئة وتثبيت ويندوز",
+      "icon": "ti-refresh"
+    },
+    {
+      "label": "لوحة مفاتيح أو ماوس تالف",
+      "icon": "ti-keyboard"
+    },
+    {
+      "label": "فيروسات وإعلانات",
+      "icon": "ti-bug"
+    },
+    {
+      "label": "تعرّض لسكب سائل",
+      "icon": "ti-droplet"
+    }
   ],
   "brandAliases": {},
   "featuredProducts": [],
   "logo": "",
   "maintenance": {
-    "_ملاحظة": "بيتحكم فيهم من زرار الترس (⚙️) في برنامج الأدمن. disableCheckout=true بيوقف إرسال الطلبات ويظهر message. siteDown=true بيظهر صفحة صيانة بدل الموقع كله.",
+    "_ملاحظة": "تُدار من التطبيقين (التحكم في الموقع). disableCheckout=true يوقف إرسال الطلبات ويُظهر message. siteDown=true يستبدل الموقع كله بصفحة صيانة (وsiteMessage نصها).",
     "disableCheckout": false,
     "siteDown": false,
-    "message": "الطلبات متوقفة مؤقتًا. تواصل معنا مباشرة على واتساب."
+    "message": "الطلبات متوقفة مؤقتًا. تواصل معنا مباشرة على واتساب.",
+    "siteMessage": "نعمل حاليًا على تحديث الموقع، ونعود إليكم قريبًا بإذن الله."
   },
   "analytics": {
-    "_ملاحظة": "توكن Cloudflare Web Analytics (data-cf-beacon). سيبه فاضي لإيقاف التتبع.",
+    "_ملاحظة": "رمز Cloudflare Web Analytics (data-cf-beacon). اتركه فارغًا لإيقاف التتبع.",
     "cloudflareToken": ""
   },
   "adminApp": {
-    "_ملاحظة": "محجوز لبرنامج الأدمن لو احتجنا متغيرات جديدة مستقبلًا.",
+    "_ملاحظة": "محجوز للتطبيقين عند الحاجة إلى متغيرات جديدة مستقبلًا.",
     "version": ""
+  },
+  "permissions": {
+    "browse": true,
+    "prices": true,
+    "cart": true,
+    "checkout": true,
+    "search": true,
+    "compare": true,
+    "favorites": true,
+    "service": true,
+    "orders": true,
+    "share": true
+  },
+  "home": {
+    "sections": [
+      {
+        "id": "rec",
+        "type": "rec",
+        "title": "شاهدته مؤخراً",
+        "enabled": true
+      },
+      {
+        "id": "best",
+        "type": "best",
+        "title": "الأكثر مبيعاً",
+        "enabled": true
+      },
+      {
+        "id": "new",
+        "type": "new",
+        "title": "وصل حديثاً",
+        "enabled": true
+      },
+      {
+        "id": "feat",
+        "type": "feat",
+        "title": "منتجات مميزة",
+        "enabled": true
+      },
+      {
+        "id": "off",
+        "type": "off",
+        "title": "العروض",
+        "enabled": true
+      }
+    ]
+  },
+  "cookies": {
+    "enabled": true
+  },
+  "live": {
+    "intervalSec": 40
   }
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// بيولّد ملف SQL (supabase/sync/products.sql) بنسخة من الكتالوج لجدول products في Supabase
-// عشان تسجيل الطلبات يطابق الأسعار. (اختياري — لو مش مستخدم Supabase تجاهله)
+// توليد ملف SQL (supabase/sync/products.sql) بنسخة من الكتالوج لجدول products في Supabase
+// ليطابق تسجيل الطلبات الأسعار. (اختياري — تجاهله إن لم تستخدم Supabase)
 const { fs, path, ROOT, readJson } = require("./lib/common");
 const d = readJson(path.join(ROOT, "data", "products.json"));
 const q = (v) => (v == null ? "null" : "'" + String(v).replace(/'/g, "''") + "'");

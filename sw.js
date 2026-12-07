@@ -1,39 +1,29 @@
 // Service Worker — ALjazeera
-// - ملفات الموقع الثابتة (CSS/JS/أيقونات): كاش أولًا + تحديث في الخلفية
-// - data/*.json: الشبكة أولًا (عشان تعديلات الأدمن توصل فورًا) وبعدين الكاش لو مفيش نت
-// - صفحات HTML: الشبكة أولًا، ولو مفيش نت نرجع لآخر نسخة أو للرئيسية
-// - مفيش تدخل في طلبات واتساب/تليجرام/Supabase (دومين تاني)
-const VER = "alj-v1.2.0";
-const SHELL = ["/", "/assets/css/style.css?v=1.2.0", "/assets/js/config.js?v=1.2.0", "/assets/js/search.js?v=1.2.0", "/assets/js/app.js?v=1.2.0", "/assets/js/cart.js?v=1.2.0", "/assets/js/layout.js?v=1.2.0", "/assets/js/extras.js?v=1.2.0", "/manifest.json"];
+// القاعدة: لا يُخزَّن أي شيء قابل للتغيّر (المنتجات، الإعدادات، الإشعارات، الصفحات، الصور).
+// ما يُخزَّن فقط: ملفات الواجهة الثابتة المُرقَّمة بنسخة (?v=…) لأنها لا تتغير أبدًا بالاسم نفسه.
+// عند انقطاع الإنترنت تظهر صفحة offline.html بدل خطأ المتصفح.
+const VER = "alj-__REV__";
+const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
+const OFFLINE = BASE + "/offline.html";
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VER).then((c) => Promise.allSettled(SHELL.map((u) => c.add(u)))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VER).then((c) => c.add(new Request(OFFLINE, { cache: "reload" }))).catch(() => { }).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VER).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 
-async function networkFirst(req) {
-  try {
-    const res = await fetch(req);
-    if (res && res.ok) { const c = await caches.open(VER); c.put(req, res.clone()); }
-    return res;
-  } catch (err) {
-    const hit = await caches.match(req, { ignoreSearch: false });
-    if (hit) return hit;
-    if (req.mode === "navigate") return (await caches.match("/")) || Response.error();
-    return Response.error();
-  }
-}
-async function staleWhileRevalidate(req) {
-  const c = await caches.open(VER), hit = await c.match(req);
-  const net = fetch(req).then((res) => { if (res && res.ok) c.put(req, res.clone()); return res; }).catch(() => hit);
-  return hit || net;
-}
-
 self.addEventListener("fetch", (e) => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== "GET" || url.origin !== location.origin) return;
-  if (req.mode === "navigate" || url.pathname.startsWith("/data/")) { e.respondWith(networkFirst(req)); return; }
-  if (/^\/(assets|products|themes)\//.test(url.pathname)) { e.respondWith(staleWhileRevalidate(req)); return; }
+  // الصفحات: الشبكة دائمًا، وعند الانقطاع صفحة «لا يوجد اتصال»
+  if (req.mode === "navigate") {
+    e.respondWith(fetch(req, { cache: "no-store" }).catch(() => caches.match(OFFLINE).then((r) => r || Response.error())));
+    return;
+  }
+  // ملفات الواجهة المُرقَّمة فقط: كاش أولًا
+  if (/\/assets\/(js|css)\//.test(url.pathname) && url.searchParams.has("v")) {
+    e.respondWith(caches.open(VER).then((c) => c.match(req).then((hit) => hit || fetch(req).then((res) => { if (res && res.ok) c.put(req, res.clone()); return res; }))));
+  }
+  // غير ذلك (بيانات، صور، ثيمات): لا نتدخل إطلاقًا
 });

@@ -1,10 +1,10 @@
 -- ============================================================
 --  ALjazeera — تسجيل الطلبات (اختياري) بدون أي حسابات أو تسجيل دخول
---  شغّل الملف ده مرة واحدة في Supabase → SQL Editor.
---  الموقع بيستخدم المفتاح العام (anon) وبيقدر بس يستدعي دالتين:
+--  شغّل هذا الملف مرة واحدة في Supabase → SQL Editor.
+--  يستخدم الموقع المفتاح العام (anon) ولا يستطيع إلا استدعاء دالتين:
 --    place_order(...)         ← يسجّل طلب جديد (بحد أقصى للمعدل لمنع السبام)
---    get_orders_status(refs)  ← يرجّع حالة طلبات بأرقامها المرجعية فقط (مفيش تصفح للجدول)
---  برنامج الأدمن بيدخل بمفتاح service_role (بيتخزن مشفّر على الموبايل) ويدير الطلبات.
+--    get_orders_status(refs)  ← يُرجع حالة طلبات بأرقامها المرجعية فقط (دون تصفح الجدول)
+--  تدخل التطبيقات بمفتاح service_role (يُخزَّن مشفّرًا على الجهاز) وتدير الطلبات.
 -- ============================================================
 
 create table if not exists public.orders (
@@ -45,7 +45,7 @@ create table if not exists public.catalog_products (
   id text primary key, name text not null, price numeric, in_stock boolean not null default true
 );
 
--- RLS: مقفول تمامًا على الجداول للمفتاح العام. الوصول بس عبر الدوال أدناه وservice_role.
+-- RLS: مغلق تمامًا على الجداول للمفتاح العام. الوصول فقط عبر الدوال أدناه وservice_role.
 alter table public.orders enable row level security;
 alter table public.order_items enable row level security;
 alter table public.catalog_products enable row level security;
@@ -93,7 +93,7 @@ begin
   return jsonb_build_object('id', v_id, 'ref', p_ref);
 end $$;
 
--- متابعة حالة طلبات بالرقم المرجعي (الرقم عشوائي 6 خانات، مفيش كشف لبيانات العميل)
+-- متابعة حالة طلبات بالرقم المرجعي (الرقم عشوائي من 6 خانات، دون كشف بيانات العميل)
 create or replace function public.get_orders_status(p_refs text[])
 returns table (ref text, status text, payment_status text)
 language sql security definer set search_path = public stable as $$
@@ -104,6 +104,6 @@ $$;
 grant execute on function public.place_order(text,text,text,text,text,text,text,numeric,numeric,numeric,jsonb) to anon, authenticated;
 grant execute on function public.get_orders_status(text[]) to anon, authenticated;
 
--- keep-alive بسيط (الـ workflow بيستدعيه عشان المشروع المجاني ما يتوقفش)
+-- إبقاء الاتصال حيًّا (يستدعيه الـ workflow حتى لا يتوقف المشروع المجاني)
 create or replace function public.keep_alive() returns text language sql security definer set search_path = public as $$ select 'ok'::text $$;
 grant execute on function public.keep_alive() to anon;

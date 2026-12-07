@@ -6,6 +6,9 @@ const T = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charse
 const port = Number(process.env.PORT) || 8080;
 http.createServer((req, res) => {
   let p; try { p = decodeURIComponent(new URL(req.url, "http://x").pathname); } catch (e) { res.writeHead(400); return res.end("bad request"); }
+  const PRE = process.env.PREFIX || ""; // لمحاكاة استضافة في مسار فرعي مثل GitHub Pages: PREFIX=/ALjazeera
+  if (PRE) { if (p === PRE) p = "/"; else if (p.startsWith(PRE + "/")) p = p.slice(PRE.length); else { res.statusCode = 404; return res.end("not found"); } }
+  res.setHeader("Cache-Control", "no-store");
   let f = path.normalize(path.join(ROOT, p));
   if (!f.startsWith(ROOT)) { res.writeHead(403); return res.end("forbidden"); }
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, "index.html");

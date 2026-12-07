@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// بيحوّل صور المنتجات (jpg/png) لـ webp لتقليل الحجم (اختياري). يحتاج: npm i sharp --no-save
+// تحويل صور المنتجات (jpg/png) إلى webp لتقليل الحجم (اختياري). يتطلب: npm i sharp --no-save
 const { fs, path, ROOT, listDirs } = require("./lib/common");
 let sharp; try { sharp = require("sharp"); } catch (e) { console.error("ثبّت sharp الأول: npm i sharp --no-save"); process.exit(1); }
 (async () => {
@@ -13,5 +13,5 @@ let sharp; try { sharp = require("sharp"); } catch (e) { console.error("ثبّت
       fs.unlinkSync(path.join(p, f)); n++;
     }
   }
-  console.log(`✔ اتحوّلت ${n} صورة لـ webp — شغّل npm run build`);
+  console.log(`✔ تم تحويل ${n} صورة إلى webp — شغّل npm run build`);
 })();

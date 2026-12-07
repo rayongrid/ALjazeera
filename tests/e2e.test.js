@@ -78,12 +78,12 @@ const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) errs.pu
   d.querySelector("#fl2 .fault").click(); d.querySelector("#sgo").click(); ok(w.opened.length === 2 && /%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2/.test(w.opened[1]), "إرسال صيانة");
   ok(/مفتوح|مغلق/.test(d.querySelector("#wbt").textContent), "حالة العمل: " + d.querySelector("#wbt").textContent + " / " + d.querySelector("#wbs").textContent);
   // 404 + legacy
-  w.ALJ.nav("/product/mouse/nope/"); await new Promise(r=>setTimeout(r,200)); ok(!d.querySelector("#v-nf").hidden, "منتج مش موجود => صفحة 404");
+  w.ALJ.nav("/product/mouse/nope/"); await new Promise(r=>setTimeout(r,200)); ok(!d.querySelector("#v-nf").hidden, "منتج غير موجود => صفحة 404");
   w.ALJ.nav("/product/5-logitech-mouse/"); await new Promise(r=>setTimeout(r,200)); ok(w.location.pathname.startsWith("/product/") && w.location.pathname.split("/").length === 5, "رابط قديم اتحوّل: " + w.location.pathname);
   // صفحة منتج ثابتة مباشرة
   w = await open("/product/mouse/logitech-mouse-1/"); d = w.document;
   ok(!d.querySelector("#v-product").hidden && /M171|لاسلكي/.test(d.querySelector("#pdi h1").textContent), "فتح منتج مباشرة: " + d.querySelector("#pdi h1").textContent);
-  const real = errs.filter((e) => !/Could not load link/.test(e)); // الخطوط/الأيقونات من CDN مش متاحة في jsdom
+  const real = errs.filter((e) => !/Could not load link/.test(e)); // الخطوط والأيقونات من CDN غير متاحة في jsdom
   console.log("\nERRORS:", real.length); real.forEach((e) => console.log(" -", e));
   process.exit(real.length ? 1 : 0);
 })();

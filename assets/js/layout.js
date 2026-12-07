@@ -1,9 +1,9 @@
 /* ============================================================
-   محرك التخطيط (Layout Engine) — بيطبّق تعديلات المحرر المرئي من data/layout.json
+   محرك التخطيط (Layout Engine) — يطبّق تعديلات المحرر المرئي من data/layout.json
    لكل جهاز لوحده: phone (≤599) / tablet (600–1024) / desktop (≥1025) — نفس نقاط توقف التصميم.
    التعديلات المدعومة: إخفاء عنصر، تغيير نص، تغيير ستايل، نقل عنصر لمكان تاني، وإضافة عناصر جديدة (أزرار/نصوص/صور/بانر/مسافة).
-   - كل تغيير بيتلغي ويتطبق من جديد عند تغيير الجهاز (مفيش تراكم ولا تعارض).
-   - لو ملف التخطيط مش موجود أو فاضي: مفيش أي تأثير على الموقع.
+   - كل تغيير يُلغى ويُطبَّق من جديد عند تغيير الجهاز (فلا تراكم ولا تعارض).
+   - إن لم يوجد ملف التخطيط أو كان فارغًا فلا تأثير على الموقع.
    ============================================================ */
 (function () {
   'use strict';
@@ -70,7 +70,7 @@
     while (blockEls.length) { var b = blockEls.pop(); if (b.parentNode) b.parentNode.removeChild(b); }
     while (undo.length) {
       var u = undo.pop();
-      try { u.parent.insertBefore(u.el, u.next && u.next.parentNode === u.parent ? u.next : null); } catch (e) { /* العنصر اتشال */ }
+      try { u.parent.insertBefore(u.el, u.next && u.next.parentNode === u.parent ? u.next : null); } catch (e) { /* حُذف العنصر */ }
     }
     while (texts.length) { var t = texts.pop(); t.node.data = t.data; }
   }
@@ -146,6 +146,6 @@
   window.addEventListener('resize', schedule);
   window.addEventListener('alj:route', function () { apply(); });
   if (location.protocol !== 'file:') {
-    fetch('/data/layout.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && !window.__ALJ_STUDIO) setLayout(j); }).catch(function () { });
+    fetch((window.ALJ_BASE || '') + '/data/layout.json?_=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && !window.__ALJ_STUDIO) setLayout(j); }).catch(function () { });
   }
 })();

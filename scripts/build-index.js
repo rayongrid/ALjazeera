@@ -13,10 +13,14 @@
  */
 const { fs, path, ROOT, IMG_EXT, readJson, listDirs } = require("./lib/common");
 
+const crypto = require("crypto");
 const PRODUCTS_DIR = path.join(ROOT, "products");
+const CONFIG = readJson(path.join(ROOT, "data", "config.json"), {});
+// الصلاحيات: تُطبَّق هنا وقت البناء فعليًا (البيانات الممنوعة لا تُنشر أصلًا) وليس بإخفاء الأزرار فقط
+const PERM = Object.assign({ browse: true, prices: true }, CONFIG.permissions || {});
 const OUT_FILE = path.join(ROOT, "data", "products.json");
 
-// ترتيب طبيعي: 1, 2, 3 … 10 (مش 1, 10, 2). main.* له أولوية لو موجود.
+// ترتيب طبيعي: 1, 2, 3 … 10 (وليس 1, 10, 2). والملف main.* له الأولوية إن وُجد.
 function findAllImages(dir) {
   const files = fs
     .readdirSync(dir)
@@ -34,7 +38,7 @@ const num = (v) => {
 
 function build() {
   if (!fs.existsSync(PRODUCTS_DIR)) {
-    console.error("✖ مفيش فولدر products/");
+    console.error("✖ مجلد products/ غير موجود");
     process.exit(1);
   }
 
@@ -65,8 +69,8 @@ function build() {
       if (data.hidden === true) { hiddenProducts++; continue; }
 
       const imgs = findAllImages(prodDir).map((f) => `products/${catSlug}/${prodSlug}/${f}`);
-      const price = num(data.price);
-      const oldPrice = num(data.oldPrice);
+      const price = PERM.prices === false ? null : num(data.price);
+      const oldPrice = PERM.prices === false ? null : num(data.oldPrice);
       const stock = data.stock === undefined || data.stock === null || data.stock === "" ? null : Math.max(0, Math.floor(Number(data.stock)) || 0);
       products.push({
         id: `${catSlug}/${prodSlug}`,
@@ -83,11 +87,11 @@ function build() {
         specs: Array.isArray(data.specs)
           ? data.specs.filter((s) => s && s.label && s.value).map((s) => ({ label: String(s.label), value: String(s.value) }))
           : [],
-        priceMode: Array.isArray(data.priceMode) && data.priceMode.length ? data.priceMode : ["price"],
-        priceText: data.priceText || null,
+        priceMode: PERM.prices === false ? ["whatsapp"] : Array.isArray(data.priceMode) && data.priceMode.length ? data.priceMode : ["price"],
+        priceText: PERM.prices === false ? null : data.priceText || null,
         whatsapp: data.whatsapp || null,
         categoryWhatsapp: meta.whatsapp || null,
-        // inStock: لو stock رقم، يبقى المتاح = stock > 0 (إلا لو inStock=false صراحةً)
+        // inStock: إن كانت stock رقمًا فالمتاح = stock > 0 (إلا إذا كانت inStock=false صراحةً)
         inStock: data.inStock === false ? false : stock !== null ? stock > 0 : true,
         stock,
         keywords: String(data.keywords || ""),
@@ -95,6 +99,7 @@ function build() {
         image: imgs.length ? imgs[0] : null, // null = أيقونة التصنيف بدل صورة
         images: imgs,
         order: Number.isFinite(Number(data.order)) ? Number(data.order) : 0,
+        theme: readJson(path.join(ROOT, "themes", "products", `${catSlug}__${prodSlug}.json`), null), // تخصيص شكل المنتج يُدمج هنا فلا يلزم طلب منفصل لكل منتج
         updatedAt: data.updatedAt || fs.statSync(dataPath).mtime.toISOString(), // لـ lastmod في sitemap
       });
     }
@@ -116,11 +121,22 @@ function build() {
   }
 
   categories.sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug));
+  if (PERM.browse === false) categories.length = 0; // تصفح الكتالوج موقوف: لا تُنشر أي بيانات منتجات
   const all = categories.flatMap((c) => c.products);
 
+  // نسخة البيانات: بصمة لكل ما يؤثر على ما يراه الزائر (تُقارَن في المتصفح لتحديث الصفحة فورًا دون إعادة تحميل)
+  const read = (f) => { try { return fs.readFileSync(path.join(ROOT, "data", f), "utf8"); } catch (e) { return ""; } };
+  const NOTES_FILE = path.join(ROOT, "data", "notifications.json");
+  if (!fs.existsSync(NOTES_FILE)) fs.writeFileSync(NOTES_FILE, JSON.stringify({ enabled: true, items: [] }, null, 2) + "\n", "utf8");
+  const rev = crypto.createHash("sha1").update(JSON.stringify(categories)).update(read("config.json")).update(read("notifications.json")).update(read("layout.json")).digest("hex").slice(0, 12);
+  const mt = CONFIG.maintenance || {};
+  const status = { rev, ts: new Date().toISOString(), down: mt.siteDown === true, message: mt.siteMessage || "" };
+  fs.writeFileSync(path.join(ROOT, "data", "status.json.tmp"), JSON.stringify(status), "utf8");
+  fs.renameSync(path.join(ROOT, "data", "status.json.tmp"), path.join(ROOT, "data", "status.json"));
+
   fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
-  // كتابة ذرّية (ملف مؤقت ثم rename) عشان أي قارئ (المعاينة/المتصفح) ما يشوفش ملف نصف مكتوب
-  fs.writeFileSync(OUT_FILE + ".tmp", JSON.stringify({ generatedAt: new Date().toISOString(), categories, products: all }, null, 2), "utf8");
+  // كتابة ذرّية (ملف مؤقت ثم إعادة تسمية) حتى لا يقرأ أي قارئ (المعاينة/المتصفح) ملفًا نصف مكتوب
+  fs.writeFileSync(OUT_FILE + ".tmp", JSON.stringify({ rev, generatedAt: new Date().toISOString(), categories, products: all }, null, 2), "utf8");
   fs.renameSync(OUT_FILE + ".tmp", OUT_FILE);
   console.log(`✔ data/products.json — ${all.length} منتج في ${categories.length} تصنيف` + (hiddenProducts ? ` (${hiddenProducts} مخفي)` : ""));
 }

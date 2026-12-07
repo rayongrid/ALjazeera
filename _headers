@@ -1,0 +1,17 @@
+# Cloudflare (Workers Static Assets / Pages): لا تخزين للبيانات المتغيرة
+/data/*
+  Cache-Control: no-store
+/themes/*
+  Cache-Control: no-store
+/sw.js
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/*.html
+  Cache-Control: no-cache
+/*/index.html
+  Cache-Control: no-cache
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,52 +1,47 @@
-# ALjazeera — متجر إكسسوارات كمبيوتر ولابتوب وصيانة
+# ALjazeera — موقع المتجر
 
-موقع ثابت (Static) سريع بدون خادم، **يتحكم فيه بالكامل برنامج الأدمن (Flutter/Dart)** عبر GitHub. الطلب بيتم بواتساب **بدون أي حسابات أو تسجيل دخول**.
+موقع ثابت (Static) سريع دون خادم، تتحكم فيه بالكامل التطبيقات: **تطبيق الأندرويد** و**برنامج الكمبيوتر (Studio)** عبر GitHub. يتم الطلب عبر واتساب **دون أي حسابات أو تسجيل دخول**.
 
-## هيكل المشروع
+## البنية
 ```
-index.html                 هيكل الصفحة (SPA) — بيتولّد منه كل الصفحات
-assets/css/style.css       تصميم ALjazeera (كحلي/أزرق/برتقالي) + إضافات
-assets/js/config.js        تحميل config.json / env.json / products.json
-assets/js/search.js        بحث عربي ذكي (تصحيح أخطاء، مرادفات، "هل تقصد؟")
-assets/js/app.js           النواة: البطاقات، المتجر، المنتج، التنقل، ساعات العمل، المقارنة
-assets/js/cart.js          السلة، الكوبونات، التوصيل، إرسال الطلب، طلباتي، الصيانة
-assets/js/layout.js        محرك التخطيط لكل جهاز (يقرأ data/layout.json — بيتعدّل من ALjazeera Studio)
-assets/js/extras.js        تيليجرام، Supabase (اختياري)، تخصيص شكل المنتج، التحليلات، PWA
-products/<cat>/<slug>/     data.json + صور (1.jpg 2.jpg …) ، و category.json لكل تصنيف
-themes/products/           تخصيص شكل منتجات (من الأدمن)
-data/config.json           إعدادات المتجر (من الأدمن أو يدويًا)
-data/products.json         الكتالوج المبني (بيتولّد: npm run build)
-scripts/                   build-index / build-pages / check / serve / watch / webp / icons ...
-supabase/migrations/       جداول الأوردرات (اختياري)
-.github/workflows/         نشر تلقائي + تليجرام + keep-alive
-sw.js, manifest.json       PWA (تثبيت + عمل جزئي بدون إنترنت)
+products/<تصنيف>/category.json            بيانات التصنيف
+products/<تصنيف>/<منتج>/data.json + صور   بيانات المنتج وصوره
+data/config.json                           إعدادات المتجر (تتحكم فيها التطبيقات)
+data/notifications.json                    إشعارات الزوار
+data/layout.json                           تخطيط المحرر المرئي
+scripts/                                   سكربتات البناء والفحص والتجهيز النهائي
+assets/                                    ملفات الواجهة (css/js/img)
 ```
 
-## التشغيل المحلي
-```bash
-npm run build      # يبني products.json + كل الصفحات + sitemap + يفحص المشروع
-npm run serve      # http://localhost:8080
-npm run dev        # بيعيد البناء تلقائيًا لما تعدّل في products/ أو config.json
-npm test           # اختبار شامل (محتاج: npm i --no-save jsdom)
+## التشغيل محليًا
 ```
-> الموقع لازم يتفتح من سيرفر (مش بنقرة مزدوجة على index.html) لأنه بيحمّل ملفات JSON.
-
-## إضافة منتج
-من برنامج الأدمن (الأسهل)، أو يدويًا: أنشئ فولدر `products/<cat>/<slug>/` فيه `data.json` وصور، ثم `npm run build`.
-حقول `data.json`: `name, brand, price, oldPrice, currency, badge, description, specs[], priceMode[price|text|whatsapp], priceText, whatsapp, inStock, stock, keywords, order, hidden`.
-- **order**: الأكبر = الأحدث (يظهر أولًا في "الأحدث").
-- **badge**: `جديد` أو `الأكثر مبيعاً` بتدخل في أقسام الرئيسية؛ أي نص تاني بيظهر كشارة عادية.
-- مفيش صورة؟ بيظهر أيقونة التصنيف بلون التصنيف تلقائيًا.
-
-## صفحة لكل منتج + sitemap (تلقائي)
-`npm run build` (وتلقائيًا مع كل نشر) بيولّد `product/<تصنيف>/<منتج>/index.html` لكل منتج و`store/<تصنيف>/` لكل تصنيف + `sitemap.xml` + `robots.txt`. المنتج الجديد من تطبيق الموبايل أو Studio بياخد صفحته أول ما الـ workflow يخلّص.
+npm run build      # توليد products.json وصفحات المنتجات وفحص الأخطاء
+npm run serve      # خادم محلي على المنفذ 8080
+npm run dev        # إعادة البناء تلقائيًا عند تعديل products/ أو config.json
+```
+> يجب فتح الموقع عبر خادم (لا بنقرة مزدوجة على index.html) لأنه يحمّل ملفات JSON.
 
 ## النشر
-1. ارفع المشروع على GitHub (فرع `main`).
-2. **GitHub Pages**: Settings → Pages → Source = *GitHub Actions*. الـ workflow `deploy.yaml` بيبني وينشر مع كل Push.
-   أو **Cloudflare Workers/Pages**: اربط الريبو وأمر البناء `npm run build` (فيه `wrangler.jsonc` جاهز مع SPA fallback).
-3. حدّث `siteUrl` في `data/config.json` أو ضيف GitHub Variable باسم `SITE_URL` (مهم لـ sitemap ومعاينة المشاركة).
-4. المفاتيح الاختيارية (Supabase / تليجرام): راجع `ENV_SETUP.md`.
 
-## المميزات
-راجع `CHANGELOG.md` للقائمة الكاملة (اللي اتضاف + اللي اتعمد تركه).
+### GitHub Pages (إجراء واحد لمرة واحدة)
+1. افتح المستودع ← **Settings ← Pages ← Build and deployment ← Source** واختر **GitHub Actions**.
+2. ادفع أي تعديل إلى الفرع `main` (أو شغّل **بناء ونشر الموقع** من تبويب Actions) فيُبنى الموقع وينشر تلقائيًا.
+> إن ظهر الخطأ `Failed to create deployment (status: 404) … Ensure GitHub Pages has been enabled` فالسبب أن Pages غير مفعّل؛ نفّذ الخطوة 1 ثم اختر **Re-run all jobs**.
+> يكتشف الـ workflow المسار الفرعي (`/ALjazeera`) تلقائيًا. ولتجاوزه عرّف المتغير `SITE_BASE_PATH` (القيمة `none` للمسار الجذري).
+
+### Cloudflare (Workers / Pages)
+- أمر البناء: `npm run build:prod`
+- مجلد النشر: الجذر `.` (ملف `wrangler.jsonc` جاهز، و`_headers` يمنع تخزين البيانات المتغيرة).
+
+## التحكم من التطبيقين
+- **أقسام الصفحة الرئيسية** (`home.sections`): أقسام تلقائية (الأكثر مبيعًا، وصل حديثًا، مميزة، العروض، شاهدته مؤخرًا، الأحدث) وأقسام مخصصة بحسب الشارة (`badge`) أو التصنيف (`category`) أو منتجات محددة (`ids`).
+- **الصلاحيات** (`permissions`): `browse, prices, cart, checkout, search, compare, favorites, service, orders, share` — كل واحدة `true/false`، وتُطبَّق وقت البناء وفي منطق الموقع.
+- **إيقاف الموقع** (`maintenance.siteDown` و`maintenance.siteMessage`): عند النشر تُستبدل كل الصفحات بصفحة صيانة وتُحذف بيانات المنتجات وصورها، ويعود الزوار تلقائيًا عند إعادة التشغيل.
+- **الإشعارات** (`data/notifications.json`): زر جرس لدى الزائر، ويصله الإشعار فور النشر.
+- **موافقة ملفات تعريف الارتباط**: تظهر عند أول زيارة (`cookies.enabled`).
+
+## التحديث الفوري وعدم التخزين
+تُحمَّل بيانات الموقع بـ `no-store`، ويفحص الموقع ملف `data/status.json` الصغير دوريًا؛ عند تغيّر النسخة تتحدّث الصفحة المفتوحة (منتجات، أسعار، أقسام، صيانة، إشعارات) دون إعادة تحميل. الفترة الافتراضية 40 ثانية (`live.intervalSec`).
+
+## القاعدة الثابتة
+الأنيميشن إجباري في كل الموقع ولا يجوز تعطيله أو تقصيره.

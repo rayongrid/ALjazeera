@@ -1,7 +1,7 @@
 /* ============================================================
    إضافات: تخصيص شكل المنتج، إشعارات تليجرام، تسجيل الطلبات (Supabase اختياري)،
    تحليلات Cloudflare، PWA (تثبيت + عمل بدون إنترنت)، روابط التواصل
-   كل ده اختياري — الموقع بيشتغل كامل بواتساب حتى لو مفيش أي إعداد.
+   كل ذلك اختياري — يعمل الموقع كاملًا عبر واتساب حتى دون أي إعداد.
    ============================================================ */
 (function () {
 var ALJ = window.ALJ, $ = ALJ.$, esc = ALJ.esc;
@@ -27,12 +27,10 @@ function themeCss(id, th) {
   return css;
 }
 ALJ.applyTheme = function (id) {
-  if (thSeen[id] || location.protocol == "file:") return; thSeen[id] = 1;
-  fetch("/themes/products/" + id.split("/").map(encodeURIComponent).join("__") + ".json").then(function (r) { return r.ok ? r.json() : null; }).then(function (t) {
-    if (!t) return; thCss[id] = themeCss(id, t);
-    if (!thEl) { thEl = document.createElement("style"); thEl.id = "pthm"; document.head.appendChild(thEl); }
-    thEl.textContent = Object.keys(thCss).map(function (k) { return thCss[k]; }).join("\n");
-  }).catch(function () { });
+  var p = ALJ.pid(id), t = p && p.theme; if (!t) return;
+  thCss[id] = themeCss(id, t);
+  if (!thEl) { thEl = document.createElement("style"); thEl.id = "pthm"; document.head.appendChild(thEl); }
+  thEl.textContent = Object.keys(thCss).map(function (k) { return thCss[k]; }).join("\n");
 };
 
 /* ---------- تليجرام (بوت الموقع) ---------- */
@@ -54,7 +52,7 @@ ALJ.recordOrder = function (o) {
   rpc("place_order", {
     p_ref: o.ref, p_name: o.name, p_phone: o.phone, p_address: o.address || "", p_note: o.note || "", p_method: o.method, p_coupon: o.coupon || "",
     p_discount: o.discount || 0, p_shipping: o.shipping || 0, p_total: o.total, p_items: o.items.map(function (i) { return { product_id: i.id, name: i.n, qty: i.q, price: i.p }; })
-  }, true).catch(function (e) { console.warn("تعذر تسجيل الطلب (الواتساب لسه شغال):", e.message); });
+  }, true).catch(function (e) { console.warn("تعذّر تسجيل الطلب (واتساب ما زال يعمل):", e.message); });
 };
 ALJ.fetchOrderStatuses = function (refs) {
   if (!refs.length) return Promise.resolve({});
@@ -75,7 +73,7 @@ ALJ.afterConfig = function (c) {
   });
   $("#fsoc").innerHTML = h; $("#fsoc").hidden = !h;
   var t = ((c.analytics || {}).cloudflareToken || "").trim();
-  if (t && !document.getElementById("cfbeacon") && location.protocol != "file:") { var sc = document.createElement("script"); sc.id = "cfbeacon"; sc.defer = true; sc.src = "https://static.cloudflareinsights.com/beacon.min.js"; sc.setAttribute("data-cf-beacon", JSON.stringify({ token: t })); document.head.appendChild(sc); }
+  if (t && ALJ.consent && ALJ.consent() == "all" && !document.getElementById("cfbeacon") && location.protocol != "file:") { var sc = document.createElement("script"); sc.id = "cfbeacon"; sc.defer = true; sc.src = "https://static.cloudflareinsights.com/beacon.min.js"; sc.setAttribute("data-cf-beacon", JSON.stringify({ token: t })); document.head.appendChild(sc); }
 };
 
 /* ---------- PWA ---------- */
@@ -83,7 +81,7 @@ var dp = null;
 addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); dp = e; var b = $("#inst"); if (b) b.hidden = false; });
 $("#inst").onclick = function () { if (!dp) return; dp.prompt(); dp.userChoice.finally(function () { dp = null; $("#inst").hidden = true; }); };
 addEventListener("appinstalled", function () { $("#inst").hidden = true; });
-if ("serviceWorker" in navigator && (location.protocol == "https:" || location.hostname == "localhost" || location.hostname == "127.0.0.1")) addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () { }); });
+if ("serviceWorker" in navigator && (location.protocol == "https:" || location.hostname == "localhost" || location.hostname == "127.0.0.1")) addEventListener("load", function () { navigator.serviceWorker.register((window.ALJ_BASE || "") + "/sw.js").catch(function () { }); });
 addEventListener("offline", function () { ALJ.toast("أنت غير متصل بالإنترنت — بعض الوظائف قد لا تعمل"); });
 addEventListener("online", function () { ALJ.toast("عاد الاتصال ✓"); });
 

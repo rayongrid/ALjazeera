@@ -2,10 +2,11 @@
    السلة والمفضلة والدفع (واتساب) + طلباتي + الصيانة — بدون أي حسابات
    ============================================================ */
 (function () {
+var B = window.ALJ_BASE || "";
 var ALJ = window.ALJ, $ = ALJ.$, esc = ALJ.esc, money = ALJ.money, ST = ALJ.ST, sv = ALJ.sv, pid = ALJ.pid, purl = ALJ.purl, toast = ALJ.toast, wa = ALJ.wa;
 var mode = "cart";
 var CC = [["+20", "مصر"], ["+966", "السعودية"], ["+971", "الإمارات"], ["+965", "الكويت"], ["+974", "قطر"], ["+973", "البحرين"], ["+968", "عُمان"], ["+962", "الأردن"], ["+964", "العراق"], ["+218", "ليبيا"], ["+249", "السودان"], ["+212", "المغرب"], ["+213", "الجزائر"], ["+216", "تونس"]];
-var ACT1 = '<a class="btn b2" href="/store/"><i class="ti ti-arrow-right"></i>متابعة التسوق</a>', ACT2 = '<button class="btn cb2" type="button" data-clear><i class="ti ti-trash"></i>تفريغ السلة</button>';
+var ACT1 = '<a class="btn b2" href="' + B + '/store/"><i class="ti ti-arrow-right"></i>متابعة التسوق</a>', ACT2 = '<button class="btn cb2" type="button" data-clear><i class="ti ti-trash"></i>تفريغ السلة</button>';
 function cfg() { return ALJ.cfgNow() || {}; }
 function dl() { var d = cfg().delivery || {}; return { price: Math.max(0, +d.price || 0), freeFrom: Math.max(0, +d.freeFrom || 0), pickup: d.pickup !== false, note: d.note || "" }; }
 function coupons() { return (cfg().coupons || []).filter(function (c) { return c && c.code && c.active !== false; }); }
@@ -36,7 +37,7 @@ ALJ.renderCart = function (m) {
   mode = m; var b = $("#db"), f = $("#df"), g = $("#cg"), cart = ST.cart, fav = ST.fav;
   if (m == "cart") {
     $("#dt").textContent = "سلة المشتريات"; $("#cn").textContent = cart.reduce(function (s, c) { return s + c.q; }, 0) + " منتج";
-    if (!cart.length) { $("#cacts").innerHTML = ""; g.classList.add("one"); f.hidden = true; b.innerHTML = '<div class="empty"><i class="ti ti-shopping-bag" style="font-size:38px"></i><p>السلة فارغة. أضف منتجات من المتجر.</p><a class="btn b1" href="/store/">تصفح المتجر</a></div>'; return; }
+    if (!cart.length) { $("#cacts").innerHTML = ""; g.classList.add("one"); f.hidden = true; b.innerHTML = '<div class="empty"><i class="ti ti-shopping-bag" style="font-size:38px"></i><p>السلة فارغة. أضف منتجات من المتجر.</p><a class="btn b1" href="' + B + '/store/">تصفح المتجر</a></div>'; return; }
     g.classList.remove("one"); f.hidden = false; $("#cacts").innerHTML = ACT1 + ACT2;
     b.innerHTML = cart.map(function (c) {
       var p = pid(c.id), pr = ALJ.hasPrice(p);
@@ -48,14 +49,14 @@ ALJ.renderCart = function (m) {
     b.innerHTML = fav.length ? fav.map(function (id) {
       var p = pid(id);
       return '<div class="li">' + thumb(p) + '<div><b><a href="' + purl(p) + '" style="color:inherit">' + esc(p.name) + '</a></b><div class="meta">' + (ALJ.hasPrice(p) ? money(p.price) : "استفسر عن السعر") + "</div></div>" + (p.inStock ? '<button class="btn b2" data-m="' + esc(id) + '" style="padding:6px 14px"><i class="ti ti-shopping-bag"></i>للسلة</button>' : '<span class="bd bad">غير متوفر</span>') + '<button class="rm" data-u="' + esc(id) + '" aria-label="إزالة"><i class="ti ti-heart-off"></i></button></div>';
-    }).join("") : '<div class="empty"><i class="ti ti-heart" style="font-size:38px"></i><p>لم تضف أي منتج إلى المفضلة بعد.</p><a class="btn b1" href="/store/">تصفح المتجر</a></div>';
+    }).join("") : '<div class="empty"><i class="ti ti-heart" style="font-size:38px"></i><p>لم تضف أي منتج إلى المفضلة بعد.</p><a class="btn b1" href="' + B + '/store/">تصفح المتجر</a></div>';
   }
 };
 
 function drawSummary() {
   var f = $("#df"), T = totals(), d = dl(), keep = {};
   ["nm", "ph", "ad", "nt", "cpn", "ccode"].forEach(function (k) { var e = $("#" + k); if (e) keep[k] = e.value; });
-  var cc = keep.ccode || ALJ.lsG("alj_cc") || "+20", mt = (cfg().maintenance || {}), blocked = !!mt.disableCheckout;
+  var cc = keep.ccode || ALJ.lsG("alj_cc") || "+20", mt = (cfg().maintenance || {}), blocked = !!mt.disableCheckout || !ALJ.can("checkout");
   var left = d.freeFrom && T.dm == "delivery" && T.sub - T.disc < d.freeFrom && T.sub ? '<div class="note"><i class="ti ti-truck-delivery"></i>أضف ' + money(d.freeFrom - (T.sub - T.disc)) + " للحصول على شحن مجاني</div>" : "";
   f.innerHTML = '<h3>ملخص الطلب</h3>' + (T.sav ? '<div class="saved"><i class="ti ti-discount-2"></i>وفّرت ' + money(T.sav) + "</div>" : "") +
     '<div class="sr"><span>المنتجات</span><span>' + money(T.sub) + (T.ask ? " + " + T.ask + " بالاستفسار" : "") + "</span></div>" +
@@ -83,7 +84,7 @@ function validPhone(cc, v) {
 function refId() { var a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", r = "ALJ-", i, x = new Uint8Array(6); try { crypto.getRandomValues(x); } catch (e) { for (i = 0; i < 6; i++) x[i] = Math.floor(Math.random() * 256); } for (i = 0; i < 6; i++) r += a[x[i] % a.length]; return r; }
 
 function send() {
-  var mt = cfg().maintenance || {}; if (mt.disableCheckout) { showErr(mt.message || "الطلبات متوقفة مؤقتًا"); return; }
+  var mt = cfg().maintenance || {}; if (mt.disableCheckout || !ALJ.can("checkout")) { showErr(mt.message || "الطلبات متوقفة مؤقتًا"); return; }
   var T = totals(); if (!T.items.length) { showErr("السلة فارغة"); return; }
   var bad = T.items.filter(function (i) { return !pid(i.id).inStock; });
   if (bad.length) { showErr("منتج غير متوفر في السلة: " + bad[0].n + " — احذفه للمتابعة"); return; }
@@ -105,7 +106,7 @@ function send() {
   var list = ld("alj_orders"); list.unshift({ ref: ref, t: order.t, name: name, phone: phone, items: T.items.map(function (i) { return { id: i.id, n: i.n, q: i.q, p: i.p }; }), total: T.total, ask: T.ask, method: T.dm }); sv("alj_orders", list.slice(0, 30));
   var u = wa(msg), w = window.open(u, "_blank", "noopener"); if (!w) location.href = u;
   ST.cart.length = 0; sv("alj_cart", ST.cart); ALJ.lsS("alj_coupon", ""); ALJ.cnt();
-  ALJ.openModal('<div class="okm"><i class="ti ti-circle-check"></i><h2>تم تجهيز طلبك</h2><p>أكمل الإرسال من واتساب. رقم طلبك:</p><b class="ref ltr">' + ref + '</b><p class="fine">احتفظ بالرقم لمتابعة الطلب. بتلاقيه كمان في صفحة «طلباتي».</p><div class="cacts" style="justify-content:center;margin-top:10px"><a class="btn b1" href="/orders/">طلباتي</a><a class="btn b2" href="/store/">متابعة التسوق</a></div></div>', "");
+  ALJ.openModal('<div class="okm"><i class="ti ti-circle-check"></i><h2>تم تجهيز طلبك</h2><p>أكمل الإرسال من واتساب. رقم طلبك:</p><b class="ref ltr">' + ref + '</b><p class="fine">احتفظ بالرقم لمتابعة الطلب. ستجده أيضًا في صفحة «طلباتي».</p><div class="cacts" style="justify-content:center;margin-top:10px"><a class="btn b1" href="' + B + '/orders/">طلباتي</a><a class="btn b2" href="' + B + '/store/">متابعة التسوق</a></div></div>', "");
   ALJ.renderCart("cart");
 }
 function ld(k) { try { var v = JSON.parse(localStorage.getItem(k)); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
@@ -116,7 +117,7 @@ function fmtDate(t) { try { return new Date(t).toLocaleString("ar-EG", { dateSty
 ALJ.renderOrders = function () {
   var L = ld("alj_orders"), el = $("#ol"), canSync = !!(ALJ.env && ALJ.env.SUPABASE_URL && ALJ.env.SUPABASE_ANON_KEY);
   $("#oc").textContent = L.length ? L.length + " طلب" : ""; $("#oacts").innerHTML = (canSync && L.length ? '<button class="btn b2" type="button" id="osync"><i class="ti ti-refresh"></i>تحديث الحالة</button>' : "") + (L.length ? '<button class="btn cb2" type="button" id="oclr"><i class="ti ti-trash"></i>مسح السجل</button>' : "");
-  if (!L.length) { el.innerHTML = '<div class="empty"><i class="ti ti-receipt-2" style="font-size:38px"></i><p>لا توجد طلبات على هذا الجهاز بعد.</p><a class="btn b1" href="/store/">تصفح المتجر</a></div>'; return; }
+  if (!L.length) { el.innerHTML = '<div class="empty"><i class="ti ti-receipt-2" style="font-size:38px"></i><p>لا توجد طلبات على هذا الجهاز بعد.</p><a class="btn b1" href="' + B + '/store/">تصفح المتجر</a></div>'; return; }
   el.innerHTML = L.map(function (o) {
     var s = ORD_ST[o.ref], badge = s ? '<span class="bd ' + (/cancel/.test(s.status) ? "bad" : /deliver|complet/.test(s.status) ? "ok" : "warn") + '">' + esc(OST[s.status] || s.status) + "</span>" : '<span class="bd neu">أُرسل عبر واتساب</span>';
     return '<div class="ord"><div class="oh"><b class="ltr">' + esc(o.ref) + "</b>" + badge + "<small>" + esc(fmtDate(o.t)) + '</small></div><ul>' + o.items.map(function (i) { return "<li>" + esc(i.n) + " × " + i.q + "</li>"; }).join("") + '</ul><div class="of"><b>' + money(o.total) + (o.ask ? " + استفسار" : "") + '</b><span class="cacts"><button class="btn b2" data-reo="' + esc(o.ref) + '"><i class="ti ti-repeat"></i>إعادة الطلب</button><a class="btn b2" target="_blank" rel="noopener" href="' + wa("بخصوص طلبي رقم " + o.ref) + '"><i class="ti ti-brand-whatsapp"></i>استفسار</a><button class="rm" data-od="' + esc(o.ref) + '" aria-label="حذف"><i class="ti ti-trash"></i></button></span></div></div>';
@@ -169,6 +170,6 @@ ALJ.initViews = function () {
   // روابط قديمة بصيغة #p-12 / #store ...
   var m = /^#p-(\d+)$/.exec(location.hash), L = { "#store": "/store/", "#service": "/service/", "#about": "/about/", "#terms": "/terms/", "#cart": "/cart/", "#favs": "/favorites/", "#top": "/" }, leg = null;
   if (m) { ALJ.P().forEach(function (p) { if (String(p.legacyId) == m[1]) leg = p; }); }
-  var u = leg ? purl(leg) : L[location.hash]; if (u) { try { history.replaceState(null, "", u); } catch (e) { } }
+  var u = leg ? purl(leg) : (L[location.hash] ? B + L[location.hash] : null); if (u) { try { history.replaceState(null, "", u); } catch (e) { } }
 };
 })();

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// بيرتّب أسماء الصور داخل كل منتج لـ 1.ext 2.ext 3.ext … (الأولى = الرئيسية). main.* بتفضل الأولى.
+// ترتيب أسماء الصور داخل كل منتج إلى 1.ext 2.ext 3.ext … (الأولى = الرئيسية). ويبقى main.* الأول.
 const { fs, path, ROOT, IMG_EXT, listDirs } = require("./lib/common");
 const dir = path.join(ROOT, "products"); let moved = 0;
 for (const c of listDirs(dir)) for (const s of listDirs(path.join(dir, c))) {
@@ -8,4 +8,4 @@ for (const c of listDirs(dir)) for (const s of listDirs(path.join(dir, c))) {
   const tmp = files.map((f, i) => { const t = `__tmp_${i}${path.extname(f).toLowerCase()}`; fs.renameSync(path.join(p, f), path.join(p, t)); return t; });
   tmp.forEach((t, i) => { const n = `${i + 1}${path.extname(t)}`; fs.renameSync(path.join(p, t), path.join(p, n)); moved++; });
 }
-console.log(`✔ اترتّبت ${moved} صورة`);
+console.log(`✔ تم ترتيب ${moved} صورة`);

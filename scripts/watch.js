@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// وضع التطوير: بيعيد بناء الفهرس والصفحات تلقائيًا لما تعدّل في products/ أو data/config.json
+// وضع التطوير: يعيد بناء الفهرس والصفحات تلقائيًا عند تعديل products/ أو data/config.json
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const ROOT = path.join(__dirname, "..");
 let t = null, running = false, again = false;
@@ -9,7 +9,7 @@ function build() {
 }
 function sched() { clearTimeout(t); t = setTimeout(build, 300); }
 build();
-const watchDir = (d) => { try { fs.watch(d, { recursive: true }, (ev, f) => { if (f && /\.(json|jpe?g|png|webp|svg|avif)$/i.test(f)) sched(); }); } catch (e) { console.warn("watch recursive مش مدعوم هنا — أعد التشغيل بعد التعديل:", e.message); } };
+const watchDir = (d) => { try { fs.watch(d, { recursive: true }, (ev, f) => { if (f && /\.(json|jpe?g|png|webp|svg|avif)$/i.test(f)) sched(); }); } catch (e) { console.warn("المراقبة المتداخلة غير مدعومة هنا — أعد التشغيل بعد التعديل:", e.message); } };
 watchDir(path.join(ROOT, "products")); fs.watchFile(path.join(ROOT, "data", "config.json"), { interval: 500 }, sched);
-console.log("👀 بيراقب products/ و data/config.json (Ctrl+C للإيقاف)");
+console.log("👀 مراقبة products/ و data/config.json (Ctrl+C للإيقاف)");
 require("./serve.js");
