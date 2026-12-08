@@ -10,10 +10,10 @@
   "socials": {
     "whatsapp": "https://wa.me/201060200718",
     "telegram": "https://t.me/edits_fun",
-    "facebook": "",
-    "instagram": "",
-    "tiktok": "",
-    "email": ""
+    "facebook": "https://t.me/edits_fun",
+    "instagram": "https://t.me/edits_fun",
+    "tiktok": "https://t.me/edits_fun",
+    "email": "kahmdhatm@gmail.com"
   },
   "hours": {
     "_ملاحظة": "تتحكم ساعات العمل في شارة (مفتوح الآن / مغلق الآن). open/close بصيغة HH:MM، وإن كانت close أصغر من open فالمعنى بعد منتصف الليل (مثل 11:00 ← 01:00). days: أيام العمل (0=الأحد ... 6=السبت). اتركها فارغة لتعني كل الأيام.",
