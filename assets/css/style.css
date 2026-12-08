@@ -633,3 +633,10 @@ body.no-share .shr{display:none!important}
 body.no-service a[href$="/service/"]{display:none!important}
 body.no-orders a[href$="/orders/"]{display:none!important}
 body.no-browse #cats,body.no-browse a[href$="/store/"]{display:none!important}
+
+/* ===== إصلاحات 1.3.1: الشريط السفلي ومقارنة المنتجات وزر واتساب ===== */
+.dock{background:#0F2A4A!important}
+#cmpbar{background:#0F2A4A!important;border:1px solid rgba(255,255,255,.12)}
+.dock .bw{color:inherit!important}
+.dock .bw::after{content:"";position:absolute;top:8px;right:calc(50% - 16px);width:9px;height:9px;border-radius:50%;background:#4ADE80!important;border:2px solid #0F2A4A}
+#fsoc a{flex:none}

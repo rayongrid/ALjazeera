@@ -167,7 +167,7 @@ function copyLink(id) {
   else toast("تعذر النسخ، انسخ الرابط من شريط العنوان");
 }
 function gclick(e) {
-  var h = e.target.closest(".heart"), a = e.target.closest(".add"), sh = e.target.closest(".shr"), cm = e.target.closest(".cmp"), o = e.target.closest(".now,.ask"), cd = e.target.closest(".card");
+  var h = e.target.closest(".heart"), a = e.target.closest(".add"), sh = e.target.closest(".shr[data-sh]"), cm = e.target.closest(".cmp"), o = e.target.closest(".now,.ask"), cd = e.target.closest(".card");
   if (sh) { share(sh.dataset.sh); return; }
   if (cm) { toggleCmp(cm.dataset.c); return; }
   if ((h || a || o) && cd) view(cd.dataset.id);
@@ -352,7 +352,8 @@ addEventListener("resize",function(){document.querySelectorAll(".rs").forEach(ar
 
 /* ---------- نافذة عامة + المقارنة + التكبير ---------- */
 function openModal(html, cls) { var m = $("#mdl"); $("#mdb").innerHTML = html; $("#mdb").className = "mdb " + (cls || ""); m.hidden = false; document.body.classList.add("mo"); }
-function closeModal() { $("#mdl").hidden = true; $("#mdb").innerHTML = ""; document.body.classList.remove("mo"); }
+var cmpOpen = false;
+function closeModal() { $("#mdl").hidden = true; $("#mdb").innerHTML = ""; document.body.classList.remove("mo"); if (cmpOpen) { cmpOpen = false; ST.cmp = []; sv("alj_cmp", ST.cmp); cmpUI(); } }
 $("#mdl").addEventListener("click", function (e) { if (e.target.id == "mdl" || e.target.closest("[data-mclose]")) closeModal(); });
 function openCompare() {
   var L = ST.cmp.map(pid).filter(Boolean);
@@ -365,7 +366,7 @@ function openCompare() {
   h += "<tr><th>التوفر</th>" + L.map(function (p) { return "<td>" + (p.inStock ? "متوفر" : "غير متوفر") + "</td>"; }).join("") + "</tr>";
   labels.forEach(function (lb) { if (lb == "الماركة") return; h += "<tr><th>" + esc(lb) + "</th>" + L.map(function (p) { var s = p.specs.filter(function (x) { return x.label == lb; })[0]; return "<td>" + (s ? esc(s.value) : "—") + "</td>"; }).join("") + "</tr>"; });
   h += "</tbody></table></div>";
-  openModal(h, "wide");
+  openModal(h, "wide"); cmpOpen = true;
 }
 $("#cmpgo").onclick = openCompare;
 $("#cmpx").onclick = function () { ST.cmp = []; sv("alj_cmp", ST.cmp); cmpUI(); };
@@ -563,7 +564,7 @@ function applyConfig() {
   } else ab.hidden = true;
   var mt = cfg.maintenance || {};
   $("#mnt").hidden = !mt.siteDown; document.body.classList.toggle("down", !!mt.siteDown); if (mt.siteDown && mt.siteMessage) $("#mntm").textContent = mt.siteMessage;
-  ["browse", "prices", "cart", "checkout", "search", "compare", "favorites", "service", "orders", "share"].forEach(function (k) { document.body.classList.toggle("no-" + k, !can(k)); });
+  ["browse", "prices", "cart", "checkout", "search", "compare", "favorites", "service", "orders", "share", "delivery", "pickup"].forEach(function (k) { document.body.classList.toggle("no-" + k, !can(k)); });
   openNow(); hh();
   if (ALJ.afterConfig) ALJ.afterConfig(cfg);
 }

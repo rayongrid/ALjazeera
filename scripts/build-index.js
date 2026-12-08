@@ -87,6 +87,7 @@ function build() {
         specs: Array.isArray(data.specs)
           ? data.specs.filter((s) => s && s.label && s.value).map((s) => ({ label: String(s.label), value: String(s.value) }))
           : [],
+        fulfillment: ["both", "pickup", "delivery"].includes(data.fulfillment) ? data.fulfillment : "both", // توصيل / استلام من المحل / كلاهما
         priceMode: PERM.prices === false ? ["whatsapp"] : Array.isArray(data.priceMode) && data.priceMode.length ? data.priceMode : ["price"],
         priceText: PERM.prices === false ? null : data.priceText || null,
         whatsapp: data.whatsapp || null,

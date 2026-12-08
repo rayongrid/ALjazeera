@@ -122,6 +122,7 @@
     rev = window.ALJ_REV || window.ALJ_REV0 || '';
     known = notes().map(function (x) { return x.id; });
     drawBell(false); cookieBanner(); schedule();
+    if (ALJ.retryOrders) setTimeout(ALJ.retryOrders, 4000);
     // إشعار جديد لم يَرَه الزائر من قبل: نحرّك الجرس عند فتح الموقع
     if (unread().length) setTimeout(function () { drawBell(true); }, 2600);
   });

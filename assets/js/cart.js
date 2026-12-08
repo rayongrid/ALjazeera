@@ -8,10 +8,16 @@ var mode = "cart";
 var CC = [["+20", "مصر"], ["+966", "السعودية"], ["+971", "الإمارات"], ["+965", "الكويت"], ["+974", "قطر"], ["+973", "البحرين"], ["+968", "عُمان"], ["+962", "الأردن"], ["+964", "العراق"], ["+218", "ليبيا"], ["+249", "السودان"], ["+212", "المغرب"], ["+213", "الجزائر"], ["+216", "تونس"]];
 var ACT1 = '<a class="btn b2" href="' + B + '/store/"><i class="ti ti-arrow-right"></i>متابعة التسوق</a>', ACT2 = '<button class="btn cb2" type="button" data-clear><i class="ti ti-trash"></i>تفريغ السلة</button>';
 function cfg() { return ALJ.cfgNow() || {}; }
-function dl() { var d = cfg().delivery || {}; return { price: Math.max(0, +d.price || 0), freeFrom: Math.max(0, +d.freeFrom || 0), pickup: d.pickup !== false, note: d.note || "" }; }
+/* طرق الاستلام المتاحة للسلة الحالية: من إعدادات المتجر + الصلاحيات + نوع كل منتج (توصيل / استلام من المحل / كلاهما) */
+function fulfil() {
+  var d = cfg().delivery || {}, fd = d.enabled !== false && ALJ.can("delivery"), fp = d.pickup !== false && ALJ.can("pickup");
+  ST.cart.forEach(function (c) { var p = pid(c.id); if (!p) return; if (p.fulfillment == "pickup") fd = false; else if (p.fulfillment == "delivery") fp = false; });
+  return { delivery: fd, pickup: fp };
+}
+function dl() { var d = cfg().delivery || {}, f = fulfil(); return { price: Math.max(0, +d.price || 0), freeFrom: Math.max(0, +d.freeFrom || 0), pickup: f.pickup, delivery: f.delivery, note: d.note || "" }; }
 function coupons() { return (cfg().coupons || []).filter(function (c) { return c && c.code && c.active !== false; }); }
 function findCoupon(code) { code = String(code || "").trim().toUpperCase(); return coupons().filter(function (c) { return String(c.code).toUpperCase() == code; })[0] || null; }
-function lsDm() { return ALJ.lsG("alj_dm") == "pickup" && dl().pickup ? "pickup" : "delivery"; }
+function lsDm() { var f = fulfil(), pref = ALJ.lsG("alj_dm"); if (pref == "pickup" && f.pickup) return "pickup"; if (f.delivery) return "delivery"; return f.pickup ? "pickup" : "none"; }
 
 /* حساب الإجماليات */
 function totals() {
@@ -56,7 +62,7 @@ ALJ.renderCart = function (m) {
 function drawSummary() {
   var f = $("#df"), T = totals(), d = dl(), keep = {};
   ["nm", "ph", "ad", "nt", "cpn", "ccode"].forEach(function (k) { var e = $("#" + k); if (e) keep[k] = e.value; });
-  var cc = keep.ccode || ALJ.lsG("alj_cc") || "+20", mt = (cfg().maintenance || {}), blocked = !!mt.disableCheckout || !ALJ.can("checkout");
+  var cc = keep.ccode || ALJ.lsG("alj_cc") || "+20", mt = (cfg().maintenance || {}), blocked = !!mt.disableCheckout || !ALJ.can("checkout") || T.dm == "none", fdl = fulfil();
   var left = d.freeFrom && T.dm == "delivery" && T.sub - T.disc < d.freeFrom && T.sub ? '<div class="note"><i class="ti ti-truck-delivery"></i>أضف ' + money(d.freeFrom - (T.sub - T.disc)) + " للحصول على شحن مجاني</div>" : "";
   f.innerHTML = '<h3>ملخص الطلب</h3>' + (T.sav ? '<div class="saved"><i class="ti ti-discount-2"></i>وفّرت ' + money(T.sav) + "</div>" : "") +
     '<div class="sr"><span>المنتجات</span><span>' + money(T.sub) + (T.ask ? " + " + T.ask + " بالاستفسار" : "") + "</span></div>" +
@@ -64,7 +70,7 @@ function drawSummary() {
     (T.dm == "delivery" && (d.price || d.freeFrom) ? '<div class="sr"><span>التوصيل</span><span>' + (T.ship ? money(T.ship) : "مجاني") + "</span></div>" : "") +
     '<div class="tot"><span>الإجمالي</span><span>' + money(T.total) + "</span></div>" + left +
     (coupons().length ? '<div class="cprow"><input id="cpn" aria-label="كود الخصم" placeholder="كود الخصم" autocapitalize="characters" value="' + esc(keep.cpn != null ? keep.cpn : (ALJ.lsG("alj_coupon") || "")) + '"><button type="button" class="btn b2" id="cpa">تطبيق</button></div>' + (T.cpErr ? '<div class="err">' + esc(T.cpErr) + "</div>" : "") : "") +
-    (d.pickup ? '<div class="dm" role="radiogroup" aria-label="طريقة الاستلام"><button type="button" data-dm="delivery" class="' + (T.dm == "delivery" ? "on" : "") + '" role="radio" aria-checked="' + (T.dm == "delivery") + '"><i class="ti ti-truck-delivery"></i>توصيل</button><button type="button" data-dm="pickup" class="' + (T.dm == "pickup" ? "on" : "") + '" role="radio" aria-checked="' + (T.dm == "pickup") + '"><i class="ti ti-building-store"></i>استلام من المحل</button></div>' : "") +
+    (fdl.delivery && fdl.pickup ? '<div class="dm" role="radiogroup" aria-label="طريقة الاستلام"><button type="button" data-dm="delivery" class="' + (T.dm == "delivery" ? "on" : "") + '" role="radio" aria-checked="' + (T.dm == "delivery") + '"><i class="ti ti-truck-delivery"></i>توصيل</button><button type="button" data-dm="pickup" class="' + (T.dm == "pickup" ? "on" : "") + '" role="radio" aria-checked="' + (T.dm == "pickup") + '"><i class="ti ti-building-store"></i>استلام من المحل</button></div>' : (T.dm == "pickup" ? '<div class="note"><i class="ti ti-building-store"></i>الاستلام من المحل فقط لهذه الطلبية</div>' : T.dm == "delivery" ? '<div class="note"><i class="ti ti-truck-delivery"></i>التوصيل فقط لهذه الطلبية</div>' : '<div class="note warn"><i class="ti ti-alert-triangle"></i>في السلة منتجات بعضها للتوصيل فقط وبعضها للاستلام من المحل فقط، فيرجى إرسال كل نوع في طلب مستقل.</div>')) +
     '<input id="nm" aria-label="الاسم" placeholder="الاسم" autocomplete="name" maxlength="60" value="' + esc(keep.nm != null ? keep.nm : ALJ.lsG("alj_nm")) + '">' +
     '<div class="phr"><input id="ph" class="ltr" type="tel" inputmode="tel" aria-label="رقم الهاتف" placeholder="رقم الهاتف" autocomplete="tel-national" maxlength="16" value="' + esc(keep.ph != null ? keep.ph : ALJ.lsG("alj_ph")) + '"><select id="ccode" aria-label="كود الدولة">' + CC.map(function (c) { return '<option value="' + c[0] + '"' + (c[0] == cc ? " selected" : "") + ">" + c[0] + " " + c[1] + "</option>"; }).join("") + "</select></div>" +
     (T.dm == "delivery" ? '<input id="ad" aria-label="العنوان" placeholder="العنوان بالتفصيل" autocomplete="street-address" maxlength="200" value="' + esc(keep.ad != null ? keep.ad : ALJ.lsG("alj_ad")) + '">' : "") +
@@ -86,6 +92,7 @@ function refId() { var a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", r = "ALJ-", i, x 
 function send() {
   var mt = cfg().maintenance || {}; if (mt.disableCheckout || !ALJ.can("checkout")) { showErr(mt.message || "الطلبات متوقفة مؤقتًا"); return; }
   var T = totals(); if (!T.items.length) { showErr("السلة فارغة"); return; }
+  if (T.dm == "none") { showErr("افصل المنتجات (توصيل / استلام من المحل) في طلبين مستقلين"); return; }
   var bad = T.items.filter(function (i) { return !pid(i.id).inStock; });
   if (bad.length) { showErr("منتج غير متوفر في السلة: " + bad[0].n + " — احذفه للمتابعة"); return; }
   var name = $("#nm").value.trim(), cc = $("#ccode").value, ph = validPhone(cc, $("#ph").value), adr = T.dm == "delivery" ? $("#ad").value.trim() : "", note = $("#nt").value.trim();
@@ -101,9 +108,9 @@ function send() {
     (T.dm == "delivery" ? "التوصيل: " + (T.ship ? money(T.ship) : (dl().price || dl().freeFrom ? "مجاني" : "يُحدَّد لاحقًا")) + "\n" : "") + "الإجمالي: " + money(T.total) + (T.ask ? " + المنتجات بالاستفسار" : "") + "\n\n" +
     "الاسم: " + name + "\nالهاتف: " + phone + "\n" + (T.dm == "delivery" ? "العنوان: " + adr + "\n" : "الاستلام: من المحل\n") + (note ? "ملاحظات: " + note + "\n" : "");
   var order = { ref: ref, t: Date.now(), name: name, phone: phone, cc: cc, address: adr, note: note, method: T.dm, coupon: T.cp ? T.cp.code : "", items: T.items, sub: T.sub, discount: T.disc, shipping: T.ship, total: T.total, ask: T.ask };
+    try { ALJ.notifyTelegram && ALJ.notifyTelegram("🛒 *طلب جديد* " + ref + "\n" + T.items.map(function (i) { return "• " + i.n + " ×" + i.q; }).join("\n") + "\n💰 " + money(T.total) + (T.ask ? " + استفسار" : "") + "\n👤 " + name + " — " + phone + (adr ? "\n📍 " + adr : "\n🏬 استلام من المحل") + (note ? "\n📝 " + note : "")); } catch (e) { console.warn(e); }
+  var list = ld("alj_orders"); list.unshift({ ref: ref, t: order.t, name: name, phone: phone, items: T.items.map(function (i) { return { id: i.id, n: i.n, q: i.q, p: i.p }; }), total: T.total, ask: T.ask, method: T.dm, full: order }); sv("alj_orders", list.slice(0, 30));
   try { ALJ.recordOrder && ALJ.recordOrder(order); } catch (e) { console.warn(e); }
-  try { ALJ.notifyTelegram && ALJ.notifyTelegram("🛒 *طلب جديد* " + ref + "\n" + T.items.map(function (i) { return "• " + i.n + " ×" + i.q; }).join("\n") + "\n💰 " + money(T.total) + (T.ask ? " + استفسار" : "") + "\n👤 " + name + " — " + phone + (adr ? "\n📍 " + adr : "\n🏬 استلام من المحل") + (note ? "\n📝 " + note : "")); } catch (e) { console.warn(e); }
-  var list = ld("alj_orders"); list.unshift({ ref: ref, t: order.t, name: name, phone: phone, items: T.items.map(function (i) { return { id: i.id, n: i.n, q: i.q, p: i.p }; }), total: T.total, ask: T.ask, method: T.dm }); sv("alj_orders", list.slice(0, 30));
   var u = wa(msg), w = window.open(u, "_blank", "noopener"); if (!w) location.href = u;
   ST.cart.length = 0; sv("alj_cart", ST.cart); ALJ.lsS("alj_coupon", ""); ALJ.cnt();
   ALJ.openModal('<div class="okm"><i class="ti ti-circle-check"></i><h2>تم تجهيز طلبك</h2><p>أكمل الإرسال من واتساب. رقم طلبك:</p><b class="ref ltr">' + ref + '</b><p class="fine">احتفظ بالرقم لمتابعة الطلب. ستجده أيضًا في صفحة «طلباتي».</p><div class="cacts" style="justify-content:center;margin-top:10px"><a class="btn b1" href="' + B + '/orders/">طلباتي</a><a class="btn b2" href="' + B + '/store/">متابعة التسوق</a></div></div>', "");
@@ -115,11 +122,11 @@ function ld(k) { try { var v = JSON.parse(localStorage.getItem(k)); return Array
 var ORD_ST = {}, OST = { pending: "قيد المراجعة", processing: "قيد التجهيز", confirmed: "تم التأكيد", shipped: "تم الشحن", delivered: "تم التسليم", completed: "مكتمل", cancelled: "ملغي", canceled: "ملغي" };
 function fmtDate(t) { try { return new Date(t).toLocaleString("ar-EG", { dateStyle: "medium", timeStyle: "short" }); } catch (e) { return ""; } }
 ALJ.renderOrders = function () {
-  var L = ld("alj_orders"), el = $("#ol"), canSync = !!(ALJ.env && ALJ.env.SUPABASE_URL && ALJ.env.SUPABASE_ANON_KEY);
+  var L = ld("alj_orders"), el = $("#ol"), canSync = !!(ALJ.env && ALJ.env.SUPABASE_URL && ALJ.env.SUPABASE_ANON_KEY) && L.some(function (x) { return x.db; });
   $("#oc").textContent = L.length ? L.length + " طلب" : ""; $("#oacts").innerHTML = (canSync && L.length ? '<button class="btn b2" type="button" id="osync"><i class="ti ti-refresh"></i>تحديث الحالة</button>' : "") + (L.length ? '<button class="btn cb2" type="button" id="oclr"><i class="ti ti-trash"></i>مسح السجل</button>' : "");
   if (!L.length) { el.innerHTML = '<div class="empty"><i class="ti ti-receipt-2" style="font-size:38px"></i><p>لا توجد طلبات على هذا الجهاز بعد.</p><a class="btn b1" href="' + B + '/store/">تصفح المتجر</a></div>'; return; }
   el.innerHTML = L.map(function (o) {
-    var s = ORD_ST[o.ref], badge = s ? '<span class="bd ' + (/cancel/.test(s.status) ? "bad" : /deliver|complet/.test(s.status) ? "ok" : "warn") + '">' + esc(OST[s.status] || s.status) + "</span>" : '<span class="bd neu">أُرسل عبر واتساب</span>';
+    var s = o.db ? ORD_ST[o.ref] : null, badge = s ? '<span class="bd ' + (/cancel/.test(s.status) ? "bad" : /deliver|complet/.test(s.status) ? "ok" : "warn") + '">' + esc(OST[s.status] || s.status) + "</span>" : '<span class="bd neu">أُرسل عبر واتساب</span>';
     return '<div class="ord"><div class="oh"><b class="ltr">' + esc(o.ref) + "</b>" + badge + "<small>" + esc(fmtDate(o.t)) + '</small></div><ul>' + o.items.map(function (i) { return "<li>" + esc(i.n) + " × " + i.q + "</li>"; }).join("") + '</ul><div class="of"><b>' + money(o.total) + (o.ask ? " + استفسار" : "") + '</b><span class="cacts"><button class="btn b2" data-reo="' + esc(o.ref) + '"><i class="ti ti-repeat"></i>إعادة الطلب</button><a class="btn b2" target="_blank" rel="noopener" href="' + wa("بخصوص طلبي رقم " + o.ref) + '"><i class="ti ti-brand-whatsapp"></i>استفسار</a><button class="rm" data-od="' + esc(o.ref) + '" aria-label="حذف"><i class="ti ti-trash"></i></button></span></div></div>';
   }).join("");
 };
@@ -165,7 +172,7 @@ ALJ.initViews = function () {
   };
   $("#oacts").onclick = function (e) {
     if (e.target.closest("#oclr")) { if (confirm("مسح سجل الطلبات من هذا الجهاز؟")) { sv("alj_orders", []); ALJ.renderOrders(); } }
-    if (e.target.closest("#osync") && ALJ.fetchOrderStatuses) { toast("جاري التحديث..."); ALJ.fetchOrderStatuses(ld("alj_orders").map(function (o) { return o.ref; })).then(function (m) { ORD_ST = m || {}; ALJ.renderOrders(); toast("تم التحديث"); }).catch(function () { toast("تعذر التحديث الآن"); }); }
+    if (e.target.closest("#osync") && ALJ.fetchOrderStatuses) { toast("جاري التحديث..."); ALJ.fetchOrderStatuses(ld("alj_orders").filter(function (o) { return o.db; }).map(function (o) { return o.ref; })).then(function (m) { ORD_ST = m || {}; ALJ.renderOrders(); toast("تم التحديث"); }).catch(function () { toast("تعذر التحديث الآن"); }); }
   };
   // روابط قديمة بصيغة #p-12 / #store ...
   var m = /^#p-(\d+)$/.exec(location.hash), L = { "#store": "/store/", "#service": "/service/", "#about": "/about/", "#terms": "/terms/", "#cart": "/cart/", "#favs": "/favorites/", "#top": "/" }, leg = null;

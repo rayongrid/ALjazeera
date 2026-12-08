@@ -23,7 +23,7 @@ else {
 
 // الصلاحيات وأقسام الرئيسية والإشعارات (اختيارية)
 if (cfg) {
-  const PK = ["browse", "prices", "cart", "checkout", "search", "compare", "favorites", "service", "orders", "share"];
+  const PK = ["browse", "prices", "cart", "checkout", "search", "compare", "favorites", "service", "orders", "share", "delivery", "pickup"];
   Object.keys(cfg.permissions || {}).forEach((k) => { if (!PK.includes(k)) warn(`permissions.${k}: صلاحية غير معروفة`); else if (typeof cfg.permissions[k] !== "boolean") err(`permissions.${k} يجب أن تكون true أو false`); });
   const ST = ["rec", "best", "new", "feat", "off", "badge", "category", "ids", "latest", "all"];
   ((cfg.home || {}).sections || []).forEach((s, i) => {

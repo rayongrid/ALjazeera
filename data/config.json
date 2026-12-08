@@ -34,7 +34,8 @@
     "price": 0,
     "freeFrom": 0,
     "pickup": true,
-    "note": "يُؤكَّد سعر التوصيل ومدته النهائيان معك عبر واتساب."
+    "note": "يُؤكَّد سعر التوصيل ومدته النهائيان معك عبر واتساب.",
+    "enabled": true
   },
   "coupons": [],
   "services": [
@@ -103,7 +104,9 @@
     "favorites": true,
     "service": true,
     "orders": true,
-    "share": true
+    "share": true,
+    "delivery": true,
+    "pickup": true
   },
   "home": {
     "sections": [

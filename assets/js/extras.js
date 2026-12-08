@@ -47,12 +47,21 @@ function rpc(name, body, keep) {
   var s = sb(); if (!s) return Promise.reject(new Error("no supabase"));
   return fetch(s.u + "/rest/v1/rpc/" + name, { method: "POST", headers: { "Content-Type": "application/json", apikey: s.k, Authorization: "Bearer " + s.k }, body: JSON.stringify(body), keepalive: !!keep }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.status == 204 ? null : r.json(); });
 }
+// تسجيل الطلب في Supabase اختياري: إن لم يكن مربوطًا أو تعذّر الاتصال يبقى الطلب محفوظًا في المتصفح (بلا حالة) ويعمل واتساب كالمعتاد.
+// عند نجاح التسجيل يُوسَم الطلب المحلي (db:1) فتظهر حالته في «طلباتي»، وعند الفشل يُعاد التسجيل تلقائيًا في الزيارة التالية.
+function markOrder(ref, ok) { try { var L = JSON.parse(localStorage.getItem("alj_orders")) || []; L.forEach(function (x) { if (x.ref == ref) { if (ok) x.db = 1; else delete x.db; x.o = x.o || 0; } }); localStorage.setItem("alj_orders", JSON.stringify(L)); } catch (e) { } }
+function payload(o) { return { p_ref: o.ref, p_name: o.name, p_phone: o.phone, p_address: o.address || "", p_note: o.note || "", p_method: o.method, p_coupon: o.coupon || "", p_discount: o.discount || 0, p_shipping: o.shipping || 0, p_total: o.total, p_items: (o.items || []).map(function (i) { return { product_id: i.id, name: i.n, qty: i.q, price: i.p }; }) }; }
 ALJ.recordOrder = function (o) {
-  if (!sb()) return;
-  rpc("place_order", {
-    p_ref: o.ref, p_name: o.name, p_phone: o.phone, p_address: o.address || "", p_note: o.note || "", p_method: o.method, p_coupon: o.coupon || "",
-    p_discount: o.discount || 0, p_shipping: o.shipping || 0, p_total: o.total, p_items: o.items.map(function (i) { return { product_id: i.id, name: i.n, qty: i.q, price: i.p }; })
-  }, true).catch(function (e) { console.warn("تعذّر تسجيل الطلب (واتساب ما زال يعمل):", e.message); });
+  if (!sb()) return Promise.resolve(false);
+  return rpc("place_order", payload(o), true).then(function () { markOrder(o.ref, true); return true; }).catch(function (e) { console.warn("تعذّر تسجيل الطلب في قاعدة البيانات (واتساب ما زال يعمل):", e.message); return false; });
+};
+// إعادة محاولة الطلبات التي لم تُسجَّل (مرة عند فتح الموقع) — لا تتجاوز 3 طلبات حفاظًا على الحصة
+ALJ.retryOrders = function () {
+  if (!sb() || !navigator.onLine) return;
+  try {
+    var L = JSON.parse(localStorage.getItem("alj_orders")) || [], todo = L.filter(function (x) { return !x.db && x.full && Date.now() - x.t < 864e5; }).slice(0, 3);
+    todo.forEach(function (x) { ALJ.recordOrder(x.full); });
+  } catch (e) { }
 };
 ALJ.fetchOrderStatuses = function (refs) {
   if (!refs.length) return Promise.resolve({});
@@ -68,6 +77,7 @@ var SOC = { whatsapp: ["ti-brand-whatsapp", "واتساب"], telegram: ["ti-bran
 ALJ.afterConfig = function (c) {
   var h = "", s = c.socials || {};
   Object.keys(SOC).forEach(function (k) {
+    if (k == "whatsapp") return; // واتساب له رابط مستقل ظاهر في «تواصل معنا»
     var v = String(s[k] || "").trim(); if (!v) return; if (k == "email" && !/^mailto:/.test(v)) v = "mailto:" + v; if (!/^(https?:|mailto:)/.test(v)) return;
     h += '<a href="' + esc(v) + '" target="_blank" rel="noopener" aria-label="' + SOC[k][1] + '"><i class="ti ' + SOC[k][0] + '"></i></a>';
   });
