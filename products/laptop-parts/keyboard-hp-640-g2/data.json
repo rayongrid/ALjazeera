@@ -1,0 +1,28 @@
+{
+  "name": "KEYBOARD HP 640 G2",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "KEYBOARD HP 640 G2 — كيبورد من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB HP 640 G2"
+    }
+  ],
+  "keywords": "640 g2 hp kb keyboard hp 640 g2 كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 216,
+  "legacyId": 216,
+  "inStock": true,
+  "price": 550,
+  "priceMode": [
+    "price"
+  ]
+}

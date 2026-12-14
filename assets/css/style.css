@@ -484,7 +484,9 @@ header :focus-visible,.hub :focus-visible,footer :focus-visible,.dock :focus-vis
 .pdi{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0}
 .pdb{color:var(--sky);font:500 15px Cairo,sans-serif}.pdb:hover{color:#fff}
 .pdi h1{color:#fff;font-size:clamp(24px,3vw,36px);line-height:1.35}
-.pdp{color:#fff;font:700 clamp(28px,3.6vw,42px)/1.2 Cairo,sans-serif}.pdp s{color:#8FA6C6;font:400 17px Tajawal,sans-serif;margin-inline-start:12px}.pdp .ask{color:var(--sky);font-size:20px}
+.pdp{color:#fff;font:700 clamp(28px,3.6vw,42px)/1.2 Cairo,sans-serif}
+.pdp .price{color:#fff}
+.pdp .price s{color:#8FA6C6}.pdp s{color:#8FA6C6;font:400 17px Tajawal,sans-serif;margin-inline-start:12px}.pdp .ask{color:var(--sky);font-size:20px}
 .pht{display:flex;flex-wrap:wrap;gap:6px}.pht a{background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:3px 13px;font:500 13px Cairo,sans-serif;transition:background .25s,color .25s}.pht a:hover{background:var(--or);color:var(--navy)}
 .pact{display:flex;flex-wrap:wrap;gap:10px;width:100%;align-items:center}
 .pact .add{flex:1 1 200px;height:50px;background:var(--or);color:var(--navy);font-size:16px;--hc:#0F2A4A}.pact .add:hover{background:#F5993F}

@@ -1,0 +1,20 @@
+{
+  "name": "USB FLASH 8GB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USB FLASH 8GB — من هاردات وفلاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "USBF-8GB"
+    }
+  ],
+  "keywords": "usb flash 8gb usbf-8gb أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
+  "order": 88,
+  "legacyId": 88,
+  "inStock": true,
+  "price": 185,
+  "priceMode": [
+    "price"
+  ]
+}

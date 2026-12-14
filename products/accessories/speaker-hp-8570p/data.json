@@ -1,0 +1,28 @@
+{
+  "name": "SPEAKER HP 8570P",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "SPEAKER HP 8570P — سبيكر وصوتيات من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SPK HP 8570P"
+    }
+  ],
+  "keywords": "8570p hp speaker hp 8570p spk سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
+  "order": 44,
+  "legacyId": 44,
+  "inStock": true,
+  "price": 375,
+  "priceMode": [
+    "price"
+  ]
+}

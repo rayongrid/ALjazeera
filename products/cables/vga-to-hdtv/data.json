@@ -2,13 +2,14 @@
   "name": "VGA to HDTV",
   "brand": "",
   "currency": "EGP",
-  "description": "VGA to HDTV — كابلات VGA. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "VGA to HDTV — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات VGA"
     }
   ],
+  "keywords": "hdtv to vga vga to hdtv كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
   "order": 131,
   "legacyId": 131,
   "inStock": true,

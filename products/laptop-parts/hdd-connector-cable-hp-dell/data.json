@@ -1,14 +1,19 @@
 {
-  "name": "HDD Connector Cable HP_DELL",
+  "name": "HDD Connector Cable HP DELL",
   "brand": "",
   "currency": "EGP",
-  "description": "HDD Connector Cable HP_DELL — هاردات. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "HDD Connector Cable HP DELL — هاردات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "هاردات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HDD Connector Cable HP_DELL"
     }
   ],
+  "keywords": "cable connector dell hdd hdd connector cable hp dell hp مركز الجزيرة هارد تخزين hdd hard disk هاردات",
   "order": 220,
   "legacyId": 220,
   "inStock": true,

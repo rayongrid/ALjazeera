@@ -1,14 +1,15 @@
 {
-  "name": "CPU_CI5TH2",
+  "name": "CPU CI5TH2",
   "brand": "",
   "currency": "EGP",
-  "description": "CPU_CI5TH2 — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CPU CI5TH2 — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الاسم في الكتالوج",
+      "value": "CPU_CI5TH2"
     }
   ],
+  "keywords": "ci5th2 cpu cpu ci5th2 أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 193,
   "legacyId": 193,
   "inStock": true,

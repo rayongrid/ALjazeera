@@ -1,0 +1,28 @@
+{
+  "name": "KEYBOARD DELL 5110",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "KEYBOARD DELL 5110 — كيبورد من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB DELL 5110"
+    }
+  ],
+  "keywords": "5110 dell kb keyboard dell 5110 كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 207,
+  "legacyId": 207,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

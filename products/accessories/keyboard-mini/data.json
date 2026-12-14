@@ -1,0 +1,24 @@
+{
+  "name": "KEYBOARD MINI",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KEYBOARD MINI — كيبورد من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB MINI"
+    }
+  ],
+  "keywords": "kb keyboard mini mini كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 34,
+  "legacyId": 34,
+  "inStock": true,
+  "price": 190,
+  "priceMode": [
+    "price"
+  ]
+}

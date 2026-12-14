@@ -1,14 +1,19 @@
 {
-  "name": "SPEAKER_POINT PT-610",
+  "name": "SPEAKER POINT PT-610",
   "brand": "",
   "currency": "EGP",
-  "description": "SPEAKER_POINT PT-610 — سبيكر وصوتيات. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "SPEAKER POINT PT-610 — سبيكر وصوتيات من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "سبيكر وصوتيات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SPEAKER_POINT PT-610"
     }
   ],
+  "keywords": "point pt-610 speaker speaker point pt-610 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
   "order": 40,
   "legacyId": 40,
   "inStock": true,

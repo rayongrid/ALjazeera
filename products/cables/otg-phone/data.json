@@ -2,13 +2,9 @@
   "name": "OTG PHONE",
   "brand": "",
   "currency": "EGP",
-  "description": "OTG PHONE — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "OTG PHONE — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "otg otg phone phone أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 172,
   "legacyId": 172,
   "inStock": true,

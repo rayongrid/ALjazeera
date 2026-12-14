@@ -1,0 +1,28 @@
+{
+  "name": "SPEAKER HP ORIGINAL",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "SPEAKER HP ORIGINAL — سبيكر وصوتيات من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SPK HP ORIGNAL"
+    }
+  ],
+  "keywords": "hp orignal speaker hp original spk سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
+  "order": 45,
+  "legacyId": 45,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

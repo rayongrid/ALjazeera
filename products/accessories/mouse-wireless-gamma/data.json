@@ -1,14 +1,19 @@
 {
   "name": "MOUSE WIRELESS GAMMA",
-  "brand": "",
+  "brand": "Gamma",
   "currency": "EGP",
-  "description": "MOUSE WIRELESS GAMMA — ماوس. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "MOUSE WIRELESS GAMMA — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
+    {
+      "label": "الماركة",
+      "value": "Gamma"
+    },
     {
       "label": "النوع",
       "value": "ماوس"
     }
   ],
+  "keywords": "gamma mouse mouse wireless gamma wireless ماوس ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
   "order": 29,
   "legacyId": 29,
   "inStock": true,

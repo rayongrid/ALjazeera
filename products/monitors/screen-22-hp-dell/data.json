@@ -2,13 +2,14 @@
   "name": "SCREEN 22\" HP/DELL",
   "brand": "",
   "currency": "EGP",
-  "description": "SCREEN 22\" HP/DELL — شاشات كمبيوتر. من شاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "SCREEN 22\" HP/DELL — شاشات كمبيوتر من شاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "شاشات كمبيوتر"
     }
   ],
+  "keywords": "22 dell hp screen screen 22\" hp/dell شاشات كمبيوتر شاشة مونيتور monitor screen مركز الجزيرة",
   "order": 180,
   "legacyId": 180,
   "inStock": true,

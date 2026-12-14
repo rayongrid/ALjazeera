@@ -1,14 +1,15 @@
 {
-  "name": "ROTER_VDSL_VODAFONE_ORANGE",
+  "name": "ROTER VDSL VODAFONE ORANGE",
   "brand": "",
   "currency": "EGP",
-  "description": "ROTER_VDSL_VODAFONE_ORANGE — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "ROTER VDSL VODAFONE ORANGE — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الاسم في الكتالوج",
+      "value": "ROTER_VDSL_VODAFONE_ORANGE"
     }
   ],
+  "keywords": "orange roter roter vdsl vodafone orange vdsl vodafone أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 173,
   "legacyId": 173,
   "inStock": true,

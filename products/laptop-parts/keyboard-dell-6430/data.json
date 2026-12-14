@@ -1,0 +1,24 @@
+{
+  "name": "KEYBOARD DELL 6430",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KEYBOARD DELL 6430 — كيبورد من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB_DELL_6430"
+    }
+  ],
+  "keywords": "6430 dell kb keyboard dell 6430 كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 208,
+  "legacyId": 208,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

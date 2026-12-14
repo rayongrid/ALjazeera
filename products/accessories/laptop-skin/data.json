@@ -1,0 +1,20 @@
+{
+  "name": "LAPTOP SKIN",
+  "brand": "",
+  "currency": "EGP",
+  "description": "LAPTOP SKIN — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "LAPSHIRT"
+    }
+  ],
+  "keywords": "lapshirt laptop skin أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
+  "order": 68,
+  "legacyId": 68,
+  "inStock": true,
+  "price": 270,
+  "priceMode": [
+    "price"
+  ]
+}

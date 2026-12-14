@@ -2,13 +2,9 @@
   "name": "CONNECTOR WIRE NETWORK",
   "brand": "",
   "currency": "EGP",
-  "description": "CONNECTOR WIRE NETWORK — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "CONNECTOR WIRE NETWORK — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "connector connector wire network network wire أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 168,
   "legacyId": 168,
   "inStock": true,

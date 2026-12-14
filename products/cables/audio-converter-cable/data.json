@@ -2,13 +2,14 @@
   "name": "Audio-Converter-Cable",
   "brand": "",
   "currency": "EGP",
-  "description": "Audio-Converter-Cable — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "Audio-Converter-Cable — كابلات وتوصيلات من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات وتوصيلات"
     }
   ],
+  "keywords": "audio-converter-cable كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
   "order": 155,
   "legacyId": 155,
   "inStock": true,

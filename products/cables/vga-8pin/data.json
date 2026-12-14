@@ -2,13 +2,14 @@
   "name": "VGA 8PIN",
   "brand": "",
   "currency": "EGP",
-  "description": "VGA 8PIN — كابلات VGA. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "VGA 8PIN — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات VGA"
     }
   ],
+  "keywords": "8pin vga vga 8pin كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
   "order": 132,
   "legacyId": 132,
   "inStock": true,

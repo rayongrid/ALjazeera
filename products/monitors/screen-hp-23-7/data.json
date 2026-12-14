@@ -1,14 +1,19 @@
 {
   "name": "SCREEN HP 23.7",
-  "brand": "",
+  "brand": "HP",
   "currency": "EGP",
-  "description": "SCREEN HP 23.7 — شاشات كمبيوتر. من شاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "SCREEN HP 23.7 — شاشات كمبيوتر من شاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
     {
       "label": "النوع",
       "value": "شاشات كمبيوتر"
     }
   ],
+  "keywords": "23 hp screen screen hp 23.7 شاشات كمبيوتر شاشة مونيتور monitor screen مركز الجزيرة",
   "order": 178,
   "legacyId": 178,
   "inStock": true,

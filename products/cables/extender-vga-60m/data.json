@@ -2,13 +2,14 @@
   "name": "EXTENDER VGA 60M",
   "brand": "",
   "currency": "EGP",
-  "description": "EXTENDER VGA 60M — كابلات VGA. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "EXTENDER VGA 60M — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات VGA"
     }
   ],
+  "keywords": "60m extender extender vga 60m vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
   "order": 133,
   "legacyId": 133,
   "inStock": true,

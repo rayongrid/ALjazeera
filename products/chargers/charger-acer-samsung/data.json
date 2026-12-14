@@ -2,13 +2,14 @@
   "name": "CHARGER ACER/SAMSUNG",
   "brand": "",
   "currency": "EGP",
-  "description": "CHARGER ACER/SAMSUNG — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CHARGER ACER/SAMSUNG — شواحن ومحولات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "شواحن ومحولات"
     }
   ],
+  "keywords": "acer charger charger acer/samsung samsung شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
   "order": 105,
   "legacyId": 105,
   "inStock": true,

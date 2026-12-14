@@ -2,13 +2,9 @@
   "name": "PAD MOUSE NORMAL",
   "brand": "",
   "currency": "EGP",
-  "description": "PAD MOUSE NORMAL — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "PAD MOUSE NORMAL — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "mouse normal pad pad mouse normal أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 60,
   "legacyId": 60,
   "inStock": true,

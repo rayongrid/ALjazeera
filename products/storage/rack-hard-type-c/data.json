@@ -2,13 +2,14 @@
   "name": "RACK HARD TYPE C",
   "brand": "",
   "currency": "EGP",
-  "description": "RACK HARD TYPE C — هاردات خارجية وراكات. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "RACK HARD TYPE C — هاردات خارجية وراكات من هاردات وفلاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "هاردات خارجية وراكات"
     }
   ],
+  "keywords": "hard rack rack hard type c type مركز الجزيرة هارد خارجي راك case هاردات خارجية وراكات",
   "order": 90,
   "legacyId": 90,
   "inStock": true,

@@ -2,13 +2,9 @@
   "name": "FAN USED CPU/POWER",
   "brand": "",
   "currency": "EGP",
-  "description": "FAN USED CPU/POWER — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "FAN USED CPU/POWER — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "cpu fan fan used cpu/power power used أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 188,
   "legacyId": 188,
   "inStock": true,

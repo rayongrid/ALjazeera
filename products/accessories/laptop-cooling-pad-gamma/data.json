@@ -1,14 +1,19 @@
 {
-  "name": "Laptop Cooling Pad · GAMMA",
-  "brand": "",
+  "name": "Laptop Cooling Pad GAMMA",
+  "brand": "Gamma",
   "currency": "EGP",
-  "description": "Laptop Cooling Pad · GAMMA — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "Laptop Cooling Pad GAMMA — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الماركة",
+      "value": "Gamma"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "Laptop Cooling Pad · GAMMA"
     }
   ],
+  "keywords": "cooling gamma laptop laptop cooling pad gamma pad أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 71,
   "legacyId": 71,
   "inStock": true,

@@ -1,14 +1,19 @@
 {
-  "name": "CABLE CHARGE ACER_SONY_SAMSUN_LENOVO",
+  "name": "CABLE CHARGE ACER SONY SAMSUN LENOVO",
   "brand": "",
   "currency": "EGP",
-  "description": "CABLE CHARGE ACER_SONY_SAMSUN_LENOVO — كابلات وتوصيلات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CABLE CHARGE ACER SONY SAMSUN LENOVO — كابلات وتوصيلات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات وتوصيلات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE CHARGE ACER_SONY_SAMSUN_LENOVO"
     }
   ],
+  "keywords": "acer cable cable charge acer sony samsun lenovo charge lenovo samsun sony كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
   "order": 124,
   "legacyId": 124,
   "inStock": true,

@@ -2,13 +2,9 @@
   "name": "STAND LAP METAL",
   "brand": "",
   "currency": "EGP",
-  "description": "STAND LAP METAL — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "STAND LAP METAL — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "lap metal stand stand lap metal أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 58,
   "legacyId": 58,
   "inStock": true,

@@ -1,0 +1,28 @@
+{
+  "name": "KEYBOARD HP PAVILION 15-A",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "KEYBOARD HP PAVILION 15-A — كيبورد من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB HP PAVILION 15-A"
+    }
+  ],
+  "keywords": "15-a hp kb keyboard hp pavilion 15-a pavilion كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 218,
+  "legacyId": 218,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

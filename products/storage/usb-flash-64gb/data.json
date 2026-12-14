@@ -1,0 +1,20 @@
+{
+  "name": "USB FLASH 64GB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USB FLASH 64GB — من هاردات وفلاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "USbF-64GB"
+    }
+  ],
+  "keywords": "usb flash 64gb usbf-64gb أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
+  "order": 81,
+  "legacyId": 81,
+  "inStock": true,
+  "price": 350,
+  "priceMode": [
+    "price"
+  ]
+}

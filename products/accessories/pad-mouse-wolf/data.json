@@ -2,13 +2,9 @@
   "name": "PAD MOUSE WOLF",
   "brand": "",
   "currency": "EGP",
-  "description": "PAD MOUSE WOLF — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "PAD MOUSE WOLF — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "mouse pad pad mouse wolf wolf أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 62,
   "legacyId": 62,
   "inStock": true,

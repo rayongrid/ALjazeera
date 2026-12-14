@@ -1,0 +1,24 @@
+{
+  "name": "MOUSE WIRELESS M256",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MOUSE WIRELESS M256 — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "MOUSE WIRLESS M256"
+    }
+  ],
+  "keywords": "m256 mouse mouse wireless m256 wirless ماوس ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
+  "order": 31,
+  "legacyId": 31,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

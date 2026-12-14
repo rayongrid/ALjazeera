@@ -1,0 +1,24 @@
+{
+  "name": "KEYBOARD HP650G2/G3",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KEYBOARD HP650G2/G3 — كيبورد من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB HP650G2/G3"
+    }
+  ],
+  "keywords": "g3 hp650g2 kb keyboard hp650g2/g3 كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 215,
+  "legacyId": 215,
+  "inStock": true,
+  "price": 550,
+  "priceMode": [
+    "price"
+  ]
+}

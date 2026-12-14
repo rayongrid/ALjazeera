@@ -2,13 +2,14 @@
   "name": "CHARGER LAPTOP متعدد",
   "brand": "",
   "currency": "EGP",
-  "description": "CHARGER LAPTOP متعدد — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CHARGER LAPTOP متعدد — شواحن ومحولات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "شواحن ومحولات"
     }
   ],
+  "keywords": "charger charger laptop متعدد laptop شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
   "order": 106,
   "legacyId": 106,
   "inStock": true,

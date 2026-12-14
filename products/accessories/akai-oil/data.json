@@ -1,14 +1,15 @@
 {
   "name": "AKAI OIL",
-  "brand": "",
+  "brand": "AKAI",
   "currency": "EGP",
-  "description": "AKAI OIL — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "AKAI OIL — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الماركة",
+      "value": "AKAI"
     }
   ],
+  "keywords": "akai akai oil oil أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 75,
   "legacyId": 75,
   "inStock": true,

@@ -1,14 +1,15 @@
 {
   "name": "HANGER DELL LATUDIO 5530",
-  "brand": "",
+  "brand": "DELL",
   "currency": "EGP",
-  "description": "HANGER DELL LATUDIO 5530 — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "HANGER DELL LATUDIO 5530 — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الماركة",
+      "value": "DELL"
     }
   ],
+  "keywords": "5530 dell hanger hanger dell latudio 5530 latudio أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 197,
   "legacyId": 197,
   "inStock": true,

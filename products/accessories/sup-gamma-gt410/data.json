@@ -1,14 +1,15 @@
 {
   "name": "SUP GAMMA GT410",
-  "brand": "",
+  "brand": "Gamma",
   "currency": "EGP",
-  "description": "SUP GAMMA GT410 — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "SUP GAMMA GT410 — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الماركة",
+      "value": "Gamma"
     }
   ],
+  "keywords": "gamma gt410 sup sup gamma gt410 أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 79,
   "legacyId": 79,
   "inStock": true,

@@ -1,14 +1,19 @@
 {
   "name": "MOUSE WIRELESS HP W10",
-  "brand": "",
+  "brand": "HP",
   "currency": "EGP",
-  "description": "MOUSE WIRELESS HP W10 — ماوس. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "MOUSE WIRELESS HP W10 — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
     {
       "label": "النوع",
       "value": "ماوس"
     }
   ],
+  "keywords": "hp mouse mouse wireless hp w10 w10 wireless ماوس ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
   "order": 28,
   "legacyId": 28,
   "inStock": true,

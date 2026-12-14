@@ -1,14 +1,19 @@
 {
   "name": "CHARGER DELL TYBE C",
-  "brand": "",
+  "brand": "DELL",
   "currency": "EGP",
-  "description": "CHARGER DELL TYBE C — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CHARGER DELL TYBE C — شواحن ومحولات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
     {
       "label": "النوع",
       "value": "شواحن ومحولات"
     }
   ],
+  "keywords": "charger charger dell tybe c dell tybe شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
   "order": 108,
   "legacyId": 108,
   "inStock": true,

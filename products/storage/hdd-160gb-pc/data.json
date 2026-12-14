@@ -2,13 +2,14 @@
   "name": "HDD 160GB PC",
   "brand": "",
   "currency": "EGP",
-  "description": "HDD 160GB PC — هاردات. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "HDD 160GB PC — هاردات من هاردات وفلاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "هاردات"
     }
   ],
+  "keywords": "160gb hdd hdd 160gb pc pc مركز الجزيرة هارد تخزين hdd hard disk هاردات",
   "order": 96,
   "legacyId": 96,
   "inStock": true,

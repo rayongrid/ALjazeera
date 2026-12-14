@@ -1,14 +1,15 @@
 {
   "name": "CONVERTER HP ENVY",
-  "brand": "",
+  "brand": "HP",
   "currency": "EGP",
-  "description": "CONVERTER HP ENVY — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CONVERTER HP ENVY — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الماركة",
+      "value": "HP"
     }
   ],
+  "keywords": "converter converter hp envy envy hp أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 195,
   "legacyId": 195,
   "inStock": true,

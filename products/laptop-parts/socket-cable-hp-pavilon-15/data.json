@@ -1,14 +1,19 @@
 {
   "name": "SOCKET CABLE HP PAVILON 15",
-  "brand": "",
+  "brand": "HP",
   "currency": "EGP",
-  "description": "SOCKET CABLE HP PAVILON 15 — كابلات وتوصيلات. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "SOCKET CABLE HP PAVILON 15 — كابلات وتوصيلات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
     {
       "label": "النوع",
       "value": "كابلات وتوصيلات"
     }
   ],
+  "keywords": "15 cable hp pavilon socket socket cable hp pavilon 15 كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
   "order": 231,
   "legacyId": 231,
   "inStock": true,

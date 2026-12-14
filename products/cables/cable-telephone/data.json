@@ -2,13 +2,14 @@
   "name": "CABLE Telephone",
   "brand": "",
   "currency": "EGP",
-  "description": "CABLE Telephone — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CABLE Telephone — كابلات وتوصيلات من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات وتوصيلات"
     }
   ],
+  "keywords": "cable cable telephone telephone كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
   "order": 147,
   "legacyId": 147,
   "inStock": true,

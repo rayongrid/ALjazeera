@@ -1,14 +1,15 @@
 {
-  "name": "GAMEPAD_NORMAL",
+  "name": "GAMEPAD NORMAL",
   "brand": "",
   "currency": "EGP",
-  "description": "GAMEPAD_NORMAL — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "GAMEPAD NORMAL — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الاسم في الكتالوج",
+      "value": "GAMEPAD_NORMAL"
     }
   ],
+  "keywords": "gamepad gamepad normal normal أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 57,
   "legacyId": 57,
   "inStock": true,

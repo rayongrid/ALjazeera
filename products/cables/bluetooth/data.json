@@ -2,13 +2,9 @@
   "name": "BLUETOOTH",
   "brand": "",
   "currency": "EGP",
-  "description": "BLUETOOTH — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "BLUETOOTH — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "bluetooth أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 169,
   "legacyId": 169,
   "inStock": true,

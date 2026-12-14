@@ -1,0 +1,20 @@
+{
+  "name": "USB FLASH 4GB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USB FLASH 4GB — من هاردات وفلاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "USBF-4GB"
+    }
+  ],
+  "keywords": "usb flash 4gb usbf-4gb أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
+  "order": 87,
+  "legacyId": 87,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

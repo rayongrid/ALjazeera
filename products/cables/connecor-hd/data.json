@@ -2,13 +2,9 @@
   "name": "CONNECOR HD",
   "brand": "",
   "currency": "EGP",
-  "description": "CONNECOR HD — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
-  "specs": [
-    {
-      "label": "النوع",
-      "value": "أصناف تانية"
-    }
-  ],
+  "description": "CONNECOR HD — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [],
+  "keywords": "connecor connecor hd hd أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 170,
   "legacyId": 170,
   "inStock": true,

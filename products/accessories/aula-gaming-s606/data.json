@@ -1,14 +1,15 @@
 {
   "name": "AULA GAMING S606",
-  "brand": "",
+  "brand": "AULA",
   "currency": "EGP",
-  "description": "AULA GAMING S606 — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "AULA GAMING S606 — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الماركة",
+      "value": "AULA"
     }
   ],
+  "keywords": "aula aula gaming s606 gaming s606 أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 72,
   "legacyId": 72,
   "inStock": true,

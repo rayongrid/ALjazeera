@@ -2,13 +2,14 @@
   "name": "RAM 2GB DDR3 LAP",
   "brand": "",
   "currency": "EGP",
-  "description": "RAM 2GB DDR3 LAP — رامات. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "RAM 2GB DDR3 LAP — رامات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "رامات"
     }
   ],
+  "keywords": "2gb ddr3 lap ram ram 2gb ddr3 lap رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
   "order": 204,
   "legacyId": 204,
   "inStock": true,

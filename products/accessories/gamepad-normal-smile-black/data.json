@@ -1,14 +1,15 @@
 {
-  "name": "GAMEPAD_NORMAL_SMILE_BLACK",
+  "name": "GAMEPAD NORMAL SMILE BLACK",
   "brand": "",
   "currency": "EGP",
-  "description": "GAMEPAD_NORMAL_SMILE_BLACK — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "GAMEPAD NORMAL SMILE BLACK — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
-      "label": "النوع",
-      "value": "أصناف تانية"
+      "label": "الاسم في الكتالوج",
+      "value": "GAMEPAD_NORMAL_SMILE_BLACK"
     }
   ],
+  "keywords": "black gamepad gamepad normal smile black normal smile أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
   "order": 69,
   "legacyId": 69,
   "inStock": true,

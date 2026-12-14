@@ -2,13 +2,14 @@
   "name": "CABLE HD TO VGA",
   "brand": "",
   "currency": "EGP",
-  "description": "CABLE HD TO VGA — كابلات VGA. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "CABLE HD TO VGA — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات VGA"
     }
   ],
+  "keywords": "cable cable hd to vga hd to vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
   "order": 128,
   "legacyId": 128,
   "inStock": true,

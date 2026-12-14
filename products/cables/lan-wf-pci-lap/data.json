@@ -2,13 +2,14 @@
   "name": "LAN WF PCI LAP",
   "brand": "",
   "currency": "EGP",
-  "description": "LAN WF PCI LAP — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "description": "LAN WF PCI LAP — كابلات وتوصيلات من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
   "specs": [
     {
       "label": "النوع",
       "value": "كابلات وتوصيلات"
     }
   ],
+  "keywords": "lan lan wf pci lap lap pci wf كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
   "order": 157,
   "legacyId": 157,
   "inStock": true,

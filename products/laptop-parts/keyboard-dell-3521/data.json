@@ -1,0 +1,28 @@
+{
+  "name": "KEYBOARD DELL 3521",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "KEYBOARD DELL 3521 — كيبورد من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB DELL 3521"
+    }
+  ],
+  "keywords": "3521 dell kb keyboard dell 3521 كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 213,
+  "legacyId": 213,
+  "inStock": true,
+  "price": 350,
+  "priceMode": [
+    "price"
+  ]
+}
