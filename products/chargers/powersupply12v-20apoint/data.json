@@ -1,0 +1,19 @@
+{
+  "name": "POWERSUPPLY12V 20APOINT",
+  "brand": "",
+  "currency": "EGP",
+  "description": "POWERSUPPLY12V 20APOINT — أصناف تانية. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 110,
+  "legacyId": 110,
+  "inStock": true,
+  "price": 275,
+  "priceMode": [
+    "price"
+  ]
+}

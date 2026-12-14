@@ -1,0 +1,19 @@
+{
+  "name": "FAN USED CPU/POWER",
+  "brand": "",
+  "currency": "EGP",
+  "description": "FAN USED CPU/POWER — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 188,
+  "legacyId": 188,
+  "inStock": true,
+  "price": 25,
+  "priceMode": [
+    "price"
+  ]
+}

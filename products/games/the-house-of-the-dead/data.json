@@ -1,0 +1,19 @@
+{
+  "name": "The House of the Dead",
+  "brand": "",
+  "currency": "EGP",
+  "description": "The House of the Dead — رعب. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رعب"
+    }
+  ],
+  "order": 301,
+  "legacyId": 301,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

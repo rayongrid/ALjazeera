@@ -1,0 +1,19 @@
+{
+  "name": "KB HP 640 G2",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KB HP 640 G2 — كيبورد. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    }
+  ],
+  "order": 216,
+  "legacyId": 216,
+  "inStock": true,
+  "price": 550,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Dell Latitude 5310",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "Dell Latitude 5310. مناسب للشغل المكتبي والبرمجة الخفيفة. الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i7 8th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "8GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "256GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 4,
+  "legacyId": 4,
+  "inStock": true,
+  "price": 14500,
+  "priceMode": [
+    "price"
+  ]
+}

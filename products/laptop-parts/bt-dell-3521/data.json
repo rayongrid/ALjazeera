@@ -1,0 +1,19 @@
+{
+  "name": "BT DELL 3521",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT DELL 3521 — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 224,
+  "legacyId": 224,
+  "inStock": true,
+  "price": 750,
+  "priceMode": [
+    "price"
+  ]
+}

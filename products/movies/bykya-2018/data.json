@@ -1,0 +1,19 @@
+{
+  "name": "بيكيا (2018)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "بيكيا (2018) — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 409,
+  "legacyId": 409,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

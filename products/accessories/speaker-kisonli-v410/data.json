@@ -1,0 +1,19 @@
+{
+  "name": "SPEAKER KISONLI V410",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SPEAKER KISONLI V410 — سبيكر وصوتيات. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    }
+  ],
+  "order": 41,
+  "legacyId": 41,
+  "inStock": true,
+  "price": 175,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Solitaire",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Solitaire — ألغاز وتحدي. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألغاز وتحدي"
+    }
+  ],
+  "order": 325,
+  "legacyId": 325,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

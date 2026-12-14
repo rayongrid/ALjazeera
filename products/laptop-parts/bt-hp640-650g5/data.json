@@ -1,0 +1,19 @@
+{
+  "name": "BT HP640/650G5",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT HP640/650G5 — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 222,
+  "legacyId": 222,
+  "inStock": true,
+  "price": 750,
+  "priceMode": [
+    "price"
+  ]
+}

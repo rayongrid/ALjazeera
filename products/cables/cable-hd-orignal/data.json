@@ -1,0 +1,19 @@
+{
+  "name": "CABLE HD ORIGNAL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE HD ORIGNAL — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 152,
+  "legacyId": 152,
+  "inStock": true,
+  "price": 70,
+  "priceMode": [
+    "price"
+  ]
+}

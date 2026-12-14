@@ -1,0 +1,19 @@
+{
+  "name": "MathWorks MATLAB R2016a",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MathWorks MATLAB R2016a — الهندسة الميكانيكية والحسابات الهندسية. من البرامج الهندسية. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "الهندسة الميكانيكية والحسابات الهندسية"
+    }
+  ],
+  "order": 270,
+  "legacyId": 270,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

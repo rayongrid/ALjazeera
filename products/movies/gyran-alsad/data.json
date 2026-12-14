@@ -1,0 +1,19 @@
+{
+  "name": "جيران السعد",
+  "brand": "",
+  "currency": "EGP",
+  "description": "جيران السعد — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 445,
+  "legacyId": 445,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

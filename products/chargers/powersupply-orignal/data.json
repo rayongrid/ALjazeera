@@ -1,0 +1,19 @@
+{
+  "name": "POWERSUPPLY ORIGNAL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "POWERSUPPLY ORIGNAL — أصناف تانية. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 112,
+  "legacyId": 112,
+  "inStock": true,
+  "price": 375,
+  "priceMode": [
+    "price"
+  ]
+}

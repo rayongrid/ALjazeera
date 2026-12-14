@@ -1,0 +1,39 @@
+{
+  "name": "HP 600 G1 TWR",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "HP 600 G1 TWR الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i5 4th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "4GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "500GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 21,
+  "legacyId": 21,
+  "inStock": true,
+  "price": 3750,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "HDD- 1TB-Tested",
+  "brand": "",
+  "currency": "EGP",
+  "description": "HDD- 1TB-Tested — هاردات. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "هاردات"
+    }
+  ],
+  "order": 94,
+  "legacyId": 94,
+  "inStock": true,
+  "price": 1850,
+  "priceMode": [
+    "price"
+  ]
+}

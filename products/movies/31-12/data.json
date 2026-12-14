@@ -1,0 +1,19 @@
+{
+  "name": "31-12",
+  "brand": "",
+  "currency": "EGP",
+  "description": "31-12 — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 432,
+  "legacyId": 432,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

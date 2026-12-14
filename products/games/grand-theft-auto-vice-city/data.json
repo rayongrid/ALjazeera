@@ -1,0 +1,19 @@
+{
+  "name": "Grand Theft Auto: Vice City",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Grand Theft Auto: Vice City — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 281,
+  "legacyId": 281,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

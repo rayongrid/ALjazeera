@@ -1,0 +1,19 @@
+{
+  "name": "Just Shapes & Beats",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Just Shapes & Beats — ألعاب مستقلة (Indie). من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب مستقلة (Indie)"
+    }
+  ],
+  "order": 319,
+  "legacyId": 319,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

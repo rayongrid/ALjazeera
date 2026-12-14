@@ -1,0 +1,39 @@
+{
+  "name": "HP 600/800/400 G2 D",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "HP 600/800/400 G2 D الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i3 6th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "4GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "500GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 22,
+  "legacyId": 22,
+  "inStock": true,
+  "price": 3500,
+  "priceMode": [
+    "price"
+  ]
+}

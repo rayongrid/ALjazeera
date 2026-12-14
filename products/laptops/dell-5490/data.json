@@ -1,0 +1,39 @@
+{
+  "name": "DELL 5490",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "DELL 5490. مناسب للدراسة والأوفيس والتصفح. الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i5 8th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "8GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "256GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 15,
+  "legacyId": 15,
+  "inStock": true,
+  "price": 9500,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "BLUETOOTH",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BLUETOOTH — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 169,
+  "legacyId": 169,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Iron Man 3 (2013)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Iron Man 3 (2013) — أفلام مارفل (مرتبة بتاريخ العرض). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام مارفل (مرتبة بتاريخ العرض)"
+    }
+  ],
+  "order": 357,
+  "legacyId": 357,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

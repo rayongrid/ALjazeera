@@ -1,0 +1,19 @@
+{
+  "name": "Eternals (2021)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Eternals (2021) — أفلام مارفل (مرتبة بتاريخ العرض). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام مارفل (مرتبة بتاريخ العرض)"
+    }
+  ],
+  "order": 371,
+  "legacyId": 371,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

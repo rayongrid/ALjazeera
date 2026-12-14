@@ -1,0 +1,19 @@
+{
+  "name": "SUB ZERO ZR 4800",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SUB ZERO ZR 4800 — سبيكر وصوتيات. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    }
+  ],
+  "order": 49,
+  "legacyId": 49,
+  "inStock": true,
+  "price": 800,
+  "priceMode": [
+    "price"
+  ]
+}

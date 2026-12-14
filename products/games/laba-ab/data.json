@@ -1,0 +1,19 @@
+{
+  "name": "لعبة اب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "لعبة اب — ألغاز وتحدي. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألغاز وتحدي"
+    }
+  ],
+  "order": 328,
+  "legacyId": 328,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

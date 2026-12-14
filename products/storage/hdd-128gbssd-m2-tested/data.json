@@ -1,0 +1,19 @@
+{
+  "name": "HDD- 128GBSSD-M2-Tested",
+  "brand": "",
+  "currency": "EGP",
+  "description": "HDD- 128GBSSD-M2-Tested — SSD. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "SSD"
+    }
+  ],
+  "order": 99,
+  "legacyId": 99,
+  "inStock": true,
+  "price": 1000,
+  "priceMode": [
+    "price"
+  ]
+}

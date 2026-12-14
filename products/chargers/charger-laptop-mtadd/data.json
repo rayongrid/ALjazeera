@@ -1,0 +1,19 @@
+{
+  "name": "CHARGER LAPTOP متعدد",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CHARGER LAPTOP متعدد — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "شواحن ومحولات"
+    }
+  ],
+  "order": 106,
+  "legacyId": 106,
+  "inStock": true,
+  "price": 225,
+  "priceMode": [
+    "price"
+  ]
+}

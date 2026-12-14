@@ -1,0 +1,19 @@
+{
+  "name": "CABLE POWER NEW",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE POWER NEW — كابلات وتوصيلات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 121,
+  "legacyId": 121,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "لعبة الكلب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "لعبة الكلب — ألعاب مسلية (فراخ وسمك ومرح). من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب مسلية (فراخ وسمك ومرح)"
+    }
+  ],
+  "order": 343,
+  "legacyId": 343,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

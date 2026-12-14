@@ -1,0 +1,19 @@
+{
+  "name": "SKINES LAP شفاف",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SKINES LAP شفاف — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 70,
+  "legacyId": 70,
+  "inStock": true,
+  "price": 65,
+  "priceMode": [
+    "price"
+  ]
+}

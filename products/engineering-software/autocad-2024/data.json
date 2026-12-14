@@ -1,0 +1,19 @@
+{
+  "name": "AutoCAD 2024",
+  "brand": "",
+  "currency": "EGP",
+  "description": "AutoCAD 2024 — التصميم المعماري والرسم الهندسي (CAD / BIM). من البرامج الهندسية. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "التصميم المعماري والرسم الهندسي (CAD / BIM)"
+    }
+  ],
+  "order": 249,
+  "legacyId": 249,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

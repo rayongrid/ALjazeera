@@ -1,0 +1,19 @@
+{
+  "name": "Wik and the Fable of Souls",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Wik and the Fable of Souls — ألعاب الأطفال. من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب الأطفال"
+    }
+  ],
+  "order": 484,
+  "legacyId": 484,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

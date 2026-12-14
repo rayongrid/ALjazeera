@@ -1,0 +1,19 @@
+{
+  "name": "POWERSUPPLY 12V 10A",
+  "brand": "",
+  "currency": "EGP",
+  "description": "POWERSUPPLY 12V 10A — أصناف تانية. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 111,
+  "legacyId": 111,
+  "inStock": true,
+  "price": 210,
+  "priceMode": [
+    "price"
+  ]
+}

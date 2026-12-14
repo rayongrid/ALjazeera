@@ -1,0 +1,19 @@
+{
+  "name": "USBF-4GB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USBF-4GB — أصناف تانية. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 87,
+  "legacyId": 87,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

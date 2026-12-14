@@ -1,0 +1,19 @@
+{
+  "name": "FAN_DELL_6430",
+  "brand": "",
+  "currency": "EGP",
+  "description": "FAN_DELL_6430 — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 192,
+  "legacyId": 192,
+  "inStock": true,
+  "price": 375,
+  "priceMode": [
+    "price"
+  ]
+}

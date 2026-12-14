@@ -1,0 +1,19 @@
+{
+  "name": "GAMEPAD_TURBO_POINTPT600D",
+  "brand": "",
+  "currency": "EGP",
+  "description": "GAMEPAD_TURBO_POINTPT600D — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 55,
+  "legacyId": 55,
+  "inStock": true,
+  "price": 370,
+  "priceMode": [
+    "price"
+  ]
+}

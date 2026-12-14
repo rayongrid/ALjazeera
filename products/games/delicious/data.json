@@ -1,0 +1,19 @@
+{
+  "name": "Delicious",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Delicious — ألغاز وتحدي. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألغاز وتحدي"
+    }
+  ],
+  "order": 322,
+  "legacyId": 322,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

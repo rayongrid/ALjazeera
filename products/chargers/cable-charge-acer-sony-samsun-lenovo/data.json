@@ -1,0 +1,19 @@
+{
+  "name": "CABLE CHARGE ACER_SONY_SAMSUN_LENOVO",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE CHARGE ACER_SONY_SAMSUN_LENOVO — كابلات وتوصيلات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 124,
+  "legacyId": 124,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

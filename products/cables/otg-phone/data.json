@@ -1,0 +1,19 @@
+{
+  "name": "OTG PHONE",
+  "brand": "",
+  "currency": "EGP",
+  "description": "OTG PHONE — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 172,
+  "legacyId": 172,
+  "inStock": true,
+  "price": 30,
+  "priceMode": [
+    "price"
+  ]
+}

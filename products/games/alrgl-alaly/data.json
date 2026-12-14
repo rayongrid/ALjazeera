@@ -1,0 +1,19 @@
+{
+  "name": "الرجل الآلي",
+  "brand": "",
+  "currency": "EGP",
+  "description": "الرجل الآلي — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 289,
+  "legacyId": 289,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

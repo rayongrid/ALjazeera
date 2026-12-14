@@ -1,0 +1,19 @@
+{
+  "name": "BT HP640G1 CA06",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT HP640G1 CA06 — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 226,
+  "legacyId": 226,
+  "inStock": true,
+  "price": 550,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Ant-Man (2015)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Ant-Man (2015) — أفلام مارفل (مرتبة بتاريخ العرض). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام مارفل (مرتبة بتاريخ العرض)"
+    }
+  ],
+  "order": 361,
+  "legacyId": 361,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

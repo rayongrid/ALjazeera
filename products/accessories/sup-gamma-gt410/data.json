@@ -1,0 +1,19 @@
+{
+  "name": "SUP GAMMA GT410",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SUP GAMMA GT410 — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 79,
+  "legacyId": 79,
+  "inStock": true,
+  "price": 600,
+  "priceMode": [
+    "price"
+  ]
+}

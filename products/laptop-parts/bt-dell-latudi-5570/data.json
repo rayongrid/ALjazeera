@@ -1,0 +1,19 @@
+{
+  "name": "BT DELL LATUDI 5570",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT DELL LATUDI 5570 — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 230,
+  "legacyId": 230,
+  "inStock": true,
+  "price": 690,
+  "priceMode": [
+    "price"
+  ]
+}

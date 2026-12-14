@@ -1,0 +1,19 @@
+{
+  "name": "LAN USB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "LAN USB — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 145,
+  "legacyId": 145,
+  "inStock": true,
+  "price": 95,
+  "priceMode": [
+    "price"
+  ]
+}

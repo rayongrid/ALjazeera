@@ -1,0 +1,19 @@
+{
+  "name": "PAD MOUSE WOLF",
+  "brand": "",
+  "currency": "EGP",
+  "description": "PAD MOUSE WOLF — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 62,
+  "legacyId": 62,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

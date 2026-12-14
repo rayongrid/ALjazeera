@@ -1,0 +1,19 @@
+{
+  "name": "USB HD VEDIO CAPUTER",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USB HD VEDIO CAPUTER — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 163,
+  "legacyId": 163,
+  "inStock": true,
+  "price": 250,
+  "priceMode": [
+    "price"
+  ]
+}

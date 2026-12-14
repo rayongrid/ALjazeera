@@ -1,0 +1,19 @@
+{
+  "name": "The Smurfs (2011)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "The Smurfs (2011) — أفلام أنيميشن وكرتون (مرتبة بالسنة). من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام أنيميشن وكرتون (مرتبة بالسنة)"
+    }
+  ],
+  "order": 501,
+  "legacyId": 501,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

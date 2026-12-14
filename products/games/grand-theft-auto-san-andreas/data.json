@@ -1,0 +1,19 @@
+{
+  "name": "Grand Theft Auto: San Andreas",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Grand Theft Auto: San Andreas — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 280,
+  "legacyId": 280,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

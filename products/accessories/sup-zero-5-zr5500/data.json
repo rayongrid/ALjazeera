@@ -1,0 +1,19 @@
+{
+  "name": "SUP ZERO 5 ZR5500",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SUP ZERO 5 ZR5500 — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 78,
+  "legacyId": 78,
+  "inStock": true,
+  "price": 925,
+  "priceMode": [
+    "price"
+  ]
+}

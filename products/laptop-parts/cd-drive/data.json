@@ -1,0 +1,19 @@
+{
+  "name": "CD DRIVE",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CD DRIVE — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 194,
+  "legacyId": 194,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

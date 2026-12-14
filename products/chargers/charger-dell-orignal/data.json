@@ -1,0 +1,19 @@
+{
+  "name": "CHARGER DELL ORIGNAL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CHARGER DELL ORIGNAL — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "شواحن ومحولات"
+    }
+  ],
+  "order": 109,
+  "legacyId": 109,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

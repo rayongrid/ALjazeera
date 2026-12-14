@@ -1,0 +1,19 @@
+{
+  "name": "BNC",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BNC — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 166,
+  "legacyId": 166,
+  "inStock": true,
+  "price": 8,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "FAN HP MINI",
+  "brand": "",
+  "currency": "EGP",
+  "description": "FAN HP MINI — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 196,
+  "legacyId": 196,
+  "inStock": true,
+  "price": 900,
+  "priceMode": [
+    "price"
+  ]
+}

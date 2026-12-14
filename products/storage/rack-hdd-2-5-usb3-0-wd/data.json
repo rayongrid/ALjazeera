@@ -1,0 +1,19 @@
+{
+  "name": "RACK HDD 2.5 USB3.0 WD",
+  "brand": "",
+  "currency": "EGP",
+  "description": "RACK HDD 2.5 USB3.0 WD — هاردات خارجية وراكات. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "هاردات خارجية وراكات"
+    }
+  ],
+  "order": 89,
+  "legacyId": 89,
+  "inStock": true,
+  "price": 175,
+  "priceMode": [
+    "price"
+  ]
+}

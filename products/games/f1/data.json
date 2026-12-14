@@ -1,0 +1,19 @@
+{
+  "name": "F1",
+  "brand": "",
+  "currency": "EGP",
+  "description": "F1 — سباقات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "سباقات"
+    }
+  ],
+  "order": 304,
+  "legacyId": 304,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

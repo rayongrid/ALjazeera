@@ -1,0 +1,19 @@
+{
+  "name": "MOUSE GAMING M100",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MOUSE GAMING M100 — ماوس. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    }
+  ],
+  "order": 27,
+  "legacyId": 27,
+  "inStock": true,
+  "price": 75,
+  "priceMode": [
+    "price"
+  ]
+}

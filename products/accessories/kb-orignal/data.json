@@ -1,0 +1,19 @@
+{
+  "name": "KB ORIGNAL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KB ORIGNAL — كيبورد. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    }
+  ],
+  "order": 35,
+  "legacyId": 35,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

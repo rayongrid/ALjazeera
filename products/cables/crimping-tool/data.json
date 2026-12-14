@@ -1,0 +1,19 @@
+{
+  "name": "Crimping Tool",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Crimping Tool — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 164,
+  "legacyId": 164,
+  "inStock": true,
+  "price": 135,
+  "priceMode": [
+    "price"
+  ]
+}

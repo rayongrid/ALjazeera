@@ -1,0 +1,19 @@
+{
+  "name": "MIC",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MIC — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 65,
+  "legacyId": 65,
+  "inStock": true,
+  "price": 250,
+  "priceMode": [
+    "price"
+  ]
+}

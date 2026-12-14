@@ -1,0 +1,19 @@
+{
+  "name": "أهواك",
+  "brand": "",
+  "currency": "EGP",
+  "description": "أهواك — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 433,
+  "legacyId": 433,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

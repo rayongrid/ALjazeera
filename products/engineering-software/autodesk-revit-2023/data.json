@@ -1,0 +1,19 @@
+{
+  "name": "Autodesk Revit 2023",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Autodesk Revit 2023 — التصميم المعماري والرسم الهندسي (CAD / BIM). من البرامج الهندسية. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "التصميم المعماري والرسم الهندسي (CAD / BIM)"
+    }
+  ],
+  "order": 251,
+  "legacyId": 251,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

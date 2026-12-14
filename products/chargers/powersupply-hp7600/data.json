@@ -1,0 +1,19 @@
+{
+  "name": "POWERSUPPLY HP7600",
+  "brand": "",
+  "currency": "EGP",
+  "description": "POWERSUPPLY HP7600 — أصناف تانية. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 118,
+  "legacyId": 118,
+  "inStock": true,
+  "price": 400,
+  "priceMode": [
+    "price"
+  ]
+}

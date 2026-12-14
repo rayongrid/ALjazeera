@@ -1,0 +1,19 @@
+{
+  "name": "I.G.I. 2: Covert Strike",
+  "brand": "",
+  "currency": "EGP",
+  "description": "I.G.I. 2: Covert Strike — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 284,
+  "legacyId": 284,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

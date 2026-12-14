@@ -1,0 +1,19 @@
+{
+  "name": "سالم أبو أخته",
+  "brand": "",
+  "currency": "EGP",
+  "description": "سالم أبو أخته — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 449,
+  "legacyId": 449,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

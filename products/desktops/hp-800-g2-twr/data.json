@@ -1,0 +1,39 @@
+{
+  "name": "HP 800 G2 TWR",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "HP 800 G2 TWR الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i5 6th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "8GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "500GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 20,
+  "legacyId": 20,
+  "inStock": true,
+  "price": 6000,
+  "priceMode": [
+    "price"
+  ]
+}

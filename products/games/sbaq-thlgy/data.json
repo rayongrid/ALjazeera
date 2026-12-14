@@ -1,0 +1,19 @@
+{
+  "name": "سباق ثلجي",
+  "brand": "",
+  "currency": "EGP",
+  "description": "سباق ثلجي — سباقات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "سباقات"
+    }
+  ],
+  "order": 305,
+  "legacyId": 305,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

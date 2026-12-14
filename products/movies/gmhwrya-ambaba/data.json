@@ -1,0 +1,19 @@
+{
+  "name": "جمهورية إمبابة",
+  "brand": "",
+  "currency": "EGP",
+  "description": "جمهورية إمبابة — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 444,
+  "legacyId": 444,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

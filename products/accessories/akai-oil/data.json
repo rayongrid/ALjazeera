@@ -1,0 +1,19 @@
+{
+  "name": "AKAI OIL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "AKAI OIL — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 75,
+  "legacyId": 75,
+  "inStock": true,
+  "price": 80,
+  "priceMode": [
+    "price"
+  ]
+}

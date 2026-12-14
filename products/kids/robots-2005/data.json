@@ -1,0 +1,19 @@
+{
+  "name": "Robots (2005)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Robots (2005) — أفلام أنيميشن وكرتون (مرتبة بالسنة). من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام أنيميشن وكرتون (مرتبة بالسنة)"
+    }
+  ],
+  "order": 515,
+  "legacyId": 515,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

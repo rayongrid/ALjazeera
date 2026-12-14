@@ -1,0 +1,19 @@
+{
+  "name": "RACK HARD TYPE C",
+  "brand": "",
+  "currency": "EGP",
+  "description": "RACK HARD TYPE C — هاردات خارجية وراكات. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "هاردات خارجية وراكات"
+    }
+  ],
+  "order": 90,
+  "legacyId": 90,
+  "inStock": true,
+  "price": 160,
+  "priceMode": [
+    "price"
+  ]
+}

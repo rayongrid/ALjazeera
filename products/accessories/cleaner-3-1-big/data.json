@@ -1,0 +1,19 @@
+{
+  "name": "CLEANER 3*1 BIG",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CLEANER 3*1 BIG — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 52,
+  "legacyId": 52,
+  "inStock": true,
+  "price": 90,
+  "priceMode": [
+    "price"
+  ]
+}

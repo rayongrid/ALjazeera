@@ -1,0 +1,19 @@
+{
+  "name": "CABLE HD TO VGA",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE HD TO VGA — كابلات VGA. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    }
+  ],
+  "order": 128,
+  "legacyId": 128,
+  "inStock": true,
+  "price": 75,
+  "priceMode": [
+    "price"
+  ]
+}

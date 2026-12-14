@@ -1,0 +1,19 @@
+{
+  "name": "مسابقة وزنك ذهب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "مسابقة وزنك ذهب — مسابقات وذكاء. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "مسابقات وذكاء"
+    }
+  ],
+  "order": 349,
+  "legacyId": 349,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

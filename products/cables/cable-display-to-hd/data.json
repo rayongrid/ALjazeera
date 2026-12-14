@@ -1,0 +1,19 @@
+{
+  "name": "CABLE DISPLAY TO HD",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE DISPLAY TO HD — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 135,
+  "legacyId": 135,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

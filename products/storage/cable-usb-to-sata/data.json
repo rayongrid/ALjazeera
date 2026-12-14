@@ -1,0 +1,19 @@
+{
+  "name": "CABLE USB TO SATA",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE USB TO SATA — كابلات وتوصيلات. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 101,
+  "legacyId": 101,
+  "inStock": true,
+  "price": 125,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "KB DELL 5110",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KB DELL 5110 — كيبورد. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    }
+  ],
+  "order": 207,
+  "legacyId": 207,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

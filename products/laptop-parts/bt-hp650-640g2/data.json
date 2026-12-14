@@ -1,0 +1,19 @@
+{
+  "name": "BT HP650/640G2",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT HP650/640G2 — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 221,
+  "legacyId": 221,
+  "inStock": true,
+  "price": 800,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "PES 2013 (باتش 2024)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "PES 2013 (باتش 2024) — رياضة (كورة وبلياردو). من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رياضة (كورة وبلياردو)"
+    }
+  ],
+  "order": 309,
+  "legacyId": 309,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

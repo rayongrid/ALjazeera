@@ -1,0 +1,19 @@
+{
+  "name": "KB HP PAVILION 15-A",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KB HP PAVILION 15-A — كيبورد. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    }
+  ],
+  "order": 218,
+  "legacyId": 218,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

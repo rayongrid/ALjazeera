@@ -1,0 +1,19 @@
+{
+  "name": "F1 (2025)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "F1 (2025) — أكشن وسباقات. من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن وسباقات"
+    }
+  ],
+  "order": 382,
+  "legacyId": 382,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "HP H100 Gaming",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "HP H100 Gaming — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 66,
+  "legacyId": 66,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

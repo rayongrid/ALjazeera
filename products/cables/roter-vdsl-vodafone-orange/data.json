@@ -1,0 +1,19 @@
+{
+  "name": "ROTER_VDSL_VODAFONE_ORANGE",
+  "brand": "",
+  "currency": "EGP",
+  "description": "ROTER_VDSL_VODAFONE_ORANGE — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 173,
+  "legacyId": 173,
+  "inStock": true,
+  "price": 400,
+  "priceMode": [
+    "price"
+  ]
+}

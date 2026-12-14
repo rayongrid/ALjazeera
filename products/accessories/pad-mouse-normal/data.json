@@ -1,0 +1,19 @@
+{
+  "name": "PAD MOUSE NORMAL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "PAD MOUSE NORMAL — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 60,
+  "legacyId": 60,
+  "inStock": true,
+  "price": 25,
+  "priceMode": [
+    "price"
+  ]
+}

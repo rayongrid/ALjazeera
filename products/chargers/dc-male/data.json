@@ -1,0 +1,19 @@
+{
+  "name": "DC male",
+  "brand": "",
+  "currency": "EGP",
+  "description": "DC male — أصناف تانية. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 114,
+  "legacyId": 114,
+  "inStock": true,
+  "price": 5,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "V-Cop",
+  "brand": "",
+  "currency": "EGP",
+  "description": "V-Cop — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 287,
+  "legacyId": 287,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

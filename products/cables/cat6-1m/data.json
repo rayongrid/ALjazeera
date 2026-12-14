@@ -1,0 +1,19 @@
+{
+  "name": "CAT6-1M",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CAT6-1M — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 159,
+  "legacyId": 159,
+  "inStock": true,
+  "price": 7,
+  "priceMode": [
+    "price"
+  ]
+}

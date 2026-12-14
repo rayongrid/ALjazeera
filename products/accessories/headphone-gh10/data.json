@@ -1,0 +1,19 @@
+{
+  "name": "HEADPHONE GH10",
+  "brand": "",
+  "currency": "EGP",
+  "description": "HEADPHONE GH10 — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 54,
+  "legacyId": 54,
+  "inStock": true,
+  "price": 250,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Caddy 12.7mm",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Caddy 12.7mm — أصناف تانية. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 85,
+  "legacyId": 85,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

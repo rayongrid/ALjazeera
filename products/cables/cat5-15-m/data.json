@@ -1,0 +1,19 @@
+{
+  "name": "CAT5 15 M",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CAT5 15 M — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 151,
+  "legacyId": 151,
+  "inStock": true,
+  "price": 90,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "USbF-16GB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USbF-16GB — أصناف تانية. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 82,
+  "legacyId": 82,
+  "inStock": true,
+  "price": 230,
+  "priceMode": [
+    "price"
+  ]
+}

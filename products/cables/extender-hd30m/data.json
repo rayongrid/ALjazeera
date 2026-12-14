@@ -1,0 +1,19 @@
+{
+  "name": "EXTENDER HD30M",
+  "brand": "",
+  "currency": "EGP",
+  "description": "EXTENDER HD30M — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 160,
+  "legacyId": 160,
+  "inStock": true,
+  "price": 95,
+  "priceMode": [
+    "price"
+  ]
+}

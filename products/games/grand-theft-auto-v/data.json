@@ -1,0 +1,19 @@
+{
+  "name": "Grand Theft Auto V",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Grand Theft Auto V — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 279,
+  "legacyId": 279,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

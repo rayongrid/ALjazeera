@@ -1,0 +1,19 @@
+{
+  "name": "CHARGER ACER/SAMSUNG",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CHARGER ACER/SAMSUNG — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "شواحن ومحولات"
+    }
+  ],
+  "order": 105,
+  "legacyId": 105,
+  "inStock": true,
+  "price": 350,
+  "priceMode": [
+    "price"
+  ]
+}

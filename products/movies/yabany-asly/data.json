@@ -1,0 +1,19 @@
+{
+  "name": "ياباني أصلي",
+  "brand": "",
+  "currency": "EGP",
+  "description": "ياباني أصلي — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 463,
+  "legacyId": 463,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

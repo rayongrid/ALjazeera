@@ -1,0 +1,19 @@
+{
+  "name": "PAPER 7*9CM",
+  "brand": "",
+  "currency": "EGP",
+  "description": "PAPER 7*9CM — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 64,
+  "legacyId": 64,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

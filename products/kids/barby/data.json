@@ -1,0 +1,19 @@
+{
+  "name": "باربي",
+  "brand": "",
+  "currency": "EGP",
+  "description": "باربي — ألعاب الأطفال. من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب الأطفال"
+    }
+  ],
+  "order": 485,
+  "legacyId": 485,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

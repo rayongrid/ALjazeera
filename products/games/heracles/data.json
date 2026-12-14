@@ -1,0 +1,19 @@
+{
+  "name": "Heracles",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Heracles — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 283,
+  "legacyId": 283,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

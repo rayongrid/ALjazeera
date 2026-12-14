@@ -1,0 +1,19 @@
+{
+  "name": "FAN HP 15-A",
+  "brand": "",
+  "currency": "EGP",
+  "description": "FAN HP 15-A — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 191,
+  "legacyId": 191,
+  "inStock": true,
+  "price": 375,
+  "priceMode": [
+    "price"
+  ]
+}

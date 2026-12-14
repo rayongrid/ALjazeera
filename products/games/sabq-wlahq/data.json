@@ -1,0 +1,19 @@
+{
+  "name": "سابق ولاحق",
+  "brand": "",
+  "currency": "EGP",
+  "description": "سابق ولاحق — مسابقات وذكاء. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "مسابقات وذكاء"
+    }
+  ],
+  "order": 345,
+  "legacyId": 345,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

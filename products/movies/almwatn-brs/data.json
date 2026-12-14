@@ -1,0 +1,19 @@
+{
+  "name": "المواطن برص",
+  "brand": "",
+  "currency": "EGP",
+  "description": "المواطن برص — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 441,
+  "legacyId": 441,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

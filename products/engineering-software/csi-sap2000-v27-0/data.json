@@ -1,0 +1,19 @@
+{
+  "name": "CSI SAP2000 v27.0",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CSI SAP2000 v27.0 — الهندسة المدنية والتحليل الإنشائي. من البرامج الهندسية. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "الهندسة المدنية والتحليل الإنشائي"
+    }
+  ],
+  "order": 264,
+  "legacyId": 264,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

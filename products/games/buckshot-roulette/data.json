@@ -1,0 +1,19 @@
+{
+  "name": "Buckshot Roulette",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Buckshot Roulette — ألعاب مستقلة (Indie). من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب مستقلة (Indie)"
+    }
+  ],
+  "order": 315,
+  "legacyId": 315,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

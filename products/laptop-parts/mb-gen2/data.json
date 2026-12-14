@@ -1,0 +1,19 @@
+{
+  "name": "MB GEN2",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MB GEN2 — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 189,
+  "legacyId": 189,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

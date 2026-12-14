@@ -1,0 +1,19 @@
+{
+  "name": "KB WIRLESS PT-704",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KB WIRLESS PT-704 — كيبورد. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    }
+  ],
+  "order": 38,
+  "legacyId": 38,
+  "inStock": true,
+  "price": 350,
+  "priceMode": [
+    "price"
+  ]
+}

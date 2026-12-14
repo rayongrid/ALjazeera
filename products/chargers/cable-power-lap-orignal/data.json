@@ -1,0 +1,19 @@
+{
+  "name": "CABLE POWER LAP ORIGNAL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE POWER LAP ORIGNAL — كابلات وتوصيلات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 120,
+  "legacyId": 120,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "UEB EXTION 10M",
+  "brand": "",
+  "currency": "EGP",
+  "description": "UEB EXTION 10M — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 171,
+  "legacyId": 171,
+  "inStock": true,
+  "price": 195,
+  "priceMode": [
+    "price"
+  ]
+}

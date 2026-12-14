@@ -1,0 +1,19 @@
+{
+  "name": "MOUSE WIRELESS HP W10",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MOUSE WIRELESS HP W10 — ماوس. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    }
+  ],
+  "order": 28,
+  "legacyId": 28,
+  "inStock": true,
+  "price": 125,
+  "priceMode": [
+    "price"
+  ]
+}

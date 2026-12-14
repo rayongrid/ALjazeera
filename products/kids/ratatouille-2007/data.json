@@ -1,0 +1,19 @@
+{
+  "name": "Ratatouille (2007)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Ratatouille (2007) — أفلام أنيميشن وكرتون (مرتبة بالسنة). من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام أنيميشن وكرتون (مرتبة بالسنة)"
+    }
+  ],
+  "order": 513,
+  "legacyId": 513,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

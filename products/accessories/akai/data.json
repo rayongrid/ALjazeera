@@ -1,0 +1,19 @@
+{
+  "name": "AKAI",
+  "brand": "",
+  "currency": "EGP",
+  "description": "AKAI — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 51,
+  "legacyId": 51,
+  "inStock": true,
+  "price": 75,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "HDD- 256GBSSD-M2-Tested",
+  "brand": "",
+  "currency": "EGP",
+  "description": "HDD- 256GBSSD-M2-Tested — SSD. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "SSD"
+    }
+  ],
+  "order": 100,
+  "legacyId": 100,
+  "inStock": true,
+  "price": 1850,
+  "priceMode": [
+    "price"
+  ]
+}

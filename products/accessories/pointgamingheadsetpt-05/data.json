@@ -1,0 +1,19 @@
+{
+  "name": "POINTGAMINGHEADSETPT-05",
+  "brand": "",
+  "currency": "EGP",
+  "description": "POINTGAMINGHEADSETPT-05 — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 50,
+  "legacyId": 50,
+  "inStock": true,
+  "price": 500,
+  "priceMode": [
+    "price"
+  ]
+}

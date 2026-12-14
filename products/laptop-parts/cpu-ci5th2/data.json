@@ -1,0 +1,19 @@
+{
+  "name": "CPU_CI5TH2",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CPU_CI5TH2 — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 193,
+  "legacyId": 193,
+  "inStock": true,
+  "price": 300,
+  "priceMode": [
+    "price"
+  ]
+}

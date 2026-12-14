@@ -1,0 +1,19 @@
+{
+  "name": "TYBE C TO HD",
+  "brand": "",
+  "currency": "EGP",
+  "description": "TYBE C TO HD — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 174,
+  "legacyId": 174,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

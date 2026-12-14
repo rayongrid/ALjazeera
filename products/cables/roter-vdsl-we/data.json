@@ -1,0 +1,19 @@
+{
+  "name": "ROTER VDSL WE",
+  "brand": "",
+  "currency": "EGP",
+  "description": "ROTER VDSL WE — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 167,
+  "legacyId": 167,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

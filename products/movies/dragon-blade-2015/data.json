@@ -1,0 +1,19 @@
+{
+  "name": "Dragon Blade (2015)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Dragon Blade (2015) — أكشن وسباقات. من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن وسباقات"
+    }
+  ],
+  "order": 384,
+  "legacyId": 384,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

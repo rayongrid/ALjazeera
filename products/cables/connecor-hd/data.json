@@ -1,0 +1,19 @@
+{
+  "name": "CONNECOR HD",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CONNECOR HD — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 170,
+  "legacyId": 170,
+  "inStock": true,
+  "price": 20,
+  "priceMode": [
+    "price"
+  ]
+}

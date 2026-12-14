@@ -1,0 +1,19 @@
+{
+  "name": "RAM 2GB DDR3",
+  "brand": "",
+  "currency": "EGP",
+  "description": "RAM 2GB DDR3 — رامات. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رامات"
+    }
+  ],
+  "order": 205,
+  "legacyId": 205,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

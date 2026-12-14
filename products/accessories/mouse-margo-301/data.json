@@ -1,0 +1,19 @@
+{
+  "name": "MOUSE MARGO 301",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MOUSE MARGO 301 — ماوس. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    }
+  ],
+  "order": 26,
+  "legacyId": 26,
+  "inStock": true,
+  "price": 60,
+  "priceMode": [
+    "price"
+  ]
+}

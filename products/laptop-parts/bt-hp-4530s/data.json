@@ -1,0 +1,19 @@
+{
+  "name": "BT_HP_4530S",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT_HP_4530S — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 223,
+  "legacyId": 223,
+  "inStock": true,
+  "price": 650,
+  "priceMode": [
+    "price"
+  ]
+}

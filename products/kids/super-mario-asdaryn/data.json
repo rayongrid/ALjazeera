@@ -1,0 +1,19 @@
+{
+  "name": "Super Mario (إصدارين)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Super Mario (إصدارين) — ألعاب الأطفال. من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب الأطفال"
+    }
+  ],
+  "order": 483,
+  "legacyId": 483,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

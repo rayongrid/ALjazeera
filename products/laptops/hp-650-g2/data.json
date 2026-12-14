@@ -1,0 +1,39 @@
+{
+  "name": "HP 650 G2",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "HP 650 G2. مناسب للاستخدام الأساسي: دراسة وتصفح وأوفيس. الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i5 6th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "8GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "256GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 17,
+  "legacyId": 17,
+  "inStock": true,
+  "price": 8200,
+  "priceMode": [
+    "price"
+  ]
+}

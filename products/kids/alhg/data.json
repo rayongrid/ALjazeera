@@ -1,0 +1,19 @@
+{
+  "name": "الحج",
+  "brand": "",
+  "currency": "EGP",
+  "description": "الحج — قيم وأخلاق (فيديوهات توعية للأطفال). من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "قيم وأخلاق (فيديوهات توعية للأطفال)"
+    }
+  ],
+  "order": 530,
+  "legacyId": 530,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

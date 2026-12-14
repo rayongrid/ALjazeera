@@ -1,0 +1,19 @@
+{
+  "name": "BT DELL 5010 5110",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT DELL 5010 5110 — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 229,
+  "legacyId": 229,
+  "inStock": true,
+  "price": 600,
+  "priceMode": [
+    "price"
+  ]
+}

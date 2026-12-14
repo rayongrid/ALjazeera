@@ -1,0 +1,19 @@
+{
+  "name": "Autodesk Revit 2019",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Autodesk Revit 2019 — التصميم المعماري والرسم الهندسي (CAD / BIM). من البرامج الهندسية. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "التصميم المعماري والرسم الهندسي (CAD / BIM)"
+    }
+  ],
+  "order": 250,
+  "legacyId": 250,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

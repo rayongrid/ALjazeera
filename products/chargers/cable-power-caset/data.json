@@ -1,0 +1,19 @@
+{
+  "name": "CABLE POWER CASET",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE POWER CASET — كابلات وتوصيلات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 125,
+  "legacyId": 125,
+  "inStock": true,
+  "price": 25,
+  "priceMode": [
+    "price"
+  ]
+}

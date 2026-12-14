@@ -1,0 +1,19 @@
+{
+  "name": "CABLE PRINTER 5M",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE PRINTER 5M — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 154,
+  "legacyId": 154,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

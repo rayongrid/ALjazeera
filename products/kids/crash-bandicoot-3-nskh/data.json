@@ -1,0 +1,19 @@
+{
+  "name": "Crash Bandicoot (3 نسخ)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Crash Bandicoot (3 نسخ) — ألعاب الأطفال. من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب الأطفال"
+    }
+  ],
+  "order": 481,
+  "legacyId": 481,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

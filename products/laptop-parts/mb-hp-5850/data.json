@@ -1,0 +1,19 @@
+{
+  "name": "MB HP 5850",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MB HP 5850 — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 198,
+  "legacyId": 198,
+  "inStock": true,
+  "price": 500,
+  "priceMode": [
+    "price"
+  ]
+}

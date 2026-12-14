@@ -1,0 +1,19 @@
+{
+  "name": "CHARGER TOSHIBA NEW",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CHARGER TOSHIBA NEW — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "شواحن ومحولات"
+    }
+  ],
+  "order": 103,
+  "legacyId": 103,
+  "inStock": true,
+  "price": 250,
+  "priceMode": [
+    "price"
+  ]
+}

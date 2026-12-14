@@ -1,0 +1,19 @@
+{
+  "name": "Counter-Strike 1.6 (+ نسخة Special Edition 2)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Counter-Strike 1.6 (+ نسخة Special Edition 2) — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 277,
+  "legacyId": 277,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

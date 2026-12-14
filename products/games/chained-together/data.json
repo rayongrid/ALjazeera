@@ -1,0 +1,19 @@
+{
+  "name": "Chained Together",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Chained Together — ألعاب مستقلة (Indie). من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب مستقلة (Indie)"
+    }
+  ],
+  "order": 316,
+  "legacyId": 316,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

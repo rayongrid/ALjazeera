@@ -1,0 +1,19 @@
+{
+  "name": "John Wick 2",
+  "brand": "",
+  "currency": "EGP",
+  "description": "John Wick 2 — John Wick. من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "John Wick"
+    }
+  ],
+  "order": 377,
+  "legacyId": 377,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

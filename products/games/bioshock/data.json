@@ -1,0 +1,19 @@
+{
+  "name": "BioShock",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BioShock — رعب. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رعب"
+    }
+  ],
+  "order": 298,
+  "legacyId": 298,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

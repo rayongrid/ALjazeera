@@ -1,0 +1,19 @@
+{
+  "name": "2 Fast 2 Furious (2003)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "2 Fast 2 Furious (2003) — أكشن وسباقات. من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن وسباقات"
+    }
+  ],
+  "order": 380,
+  "legacyId": 380,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

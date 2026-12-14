@@ -111,33 +111,57 @@
   "home": {
     "sections": [
       {
-        "id": "rec",
-        "type": "rec",
-        "title": "شاهدته مؤخراً",
+        "id": "laptops",
+        "type": "category",
+        "value": "laptops",
+        "title": "الأجهزة المتاحة",
         "enabled": true
       },
       {
-        "id": "best",
-        "type": "best",
-        "title": "الأكثر مبيعاً",
+        "id": "acc",
+        "type": "category",
+        "value": "accessories",
+        "title": "ملحقات الكمبيوتر",
         "enabled": true
       },
       {
-        "id": "new",
-        "type": "new",
+        "id": "latest",
+        "type": "latest",
         "title": "وصل حديثاً",
         "enabled": true
       },
       {
-        "id": "feat",
-        "type": "feat",
-        "title": "منتجات مميزة",
+        "id": "storage",
+        "type": "category",
+        "value": "storage",
+        "title": "هاردات وفلاشات",
         "enabled": true
       },
       {
-        "id": "off",
-        "type": "off",
-        "title": "العروض",
+        "id": "monitors",
+        "type": "category",
+        "value": "monitors",
+        "title": "شاشات",
+        "enabled": true
+      },
+      {
+        "id": "games",
+        "type": "category",
+        "value": "games",
+        "title": "الألعاب",
+        "enabled": true
+      },
+      {
+        "id": "rand",
+        "type": "random",
+        "title": "اقتراحات لك",
+        "categories": [
+          "laptops",
+          "accessories",
+          "storage",
+          "monitors",
+          "cables"
+        ],
         "enabled": true
       }
     ]

@@ -1,0 +1,39 @@
+{
+  "name": "DELL 7390 x360",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "DELL 7390 x360. مناسب للدراسة والشغل المكتبي والاستخدام اليومي. الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i5 8th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "8GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "256GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 9,
+  "legacyId": 9,
+  "inStock": true,
+  "price": 12500,
+  "priceMode": [
+    "price"
+  ]
+}

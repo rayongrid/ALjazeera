@@ -1,0 +1,19 @@
+{
+  "name": "SPK POINT BT PT1400",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SPK POINT BT PT1400 — سبيكر وصوتيات. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    }
+  ],
+  "order": 48,
+  "legacyId": 48,
+  "inStock": true,
+  "price": 360,
+  "priceMode": [
+    "price"
+  ]
+}

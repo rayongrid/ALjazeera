@@ -1,0 +1,19 @@
+{
+  "name": "GAMEPAD_NORMAL_SMILE_BLACK",
+  "brand": "",
+  "currency": "EGP",
+  "description": "GAMEPAD_NORMAL_SMILE_BLACK — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 69,
+  "legacyId": 69,
+  "inStock": true,
+  "price": 140,
+  "priceMode": [
+    "price"
+  ]
+}

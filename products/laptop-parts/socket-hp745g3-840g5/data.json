@@ -1,0 +1,19 @@
+{
+  "name": "SOCKET HP745G3/840G5",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SOCKET HP745G3/840G5 — أصناف تانية. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 202,
+  "legacyId": 202,
+  "inStock": true,
+  "price": 300,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "أرجوزات",
+  "brand": "",
+  "currency": "EGP",
+  "description": "أرجوزات — ألعاب مسلية (فراخ وسمك ومرح). من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب مسلية (فراخ وسمك ومرح)"
+    }
+  ],
+  "order": 331,
+  "legacyId": 331,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

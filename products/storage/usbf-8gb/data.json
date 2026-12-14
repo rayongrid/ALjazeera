@@ -1,0 +1,19 @@
+{
+  "name": "USBF-8GB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USBF-8GB — أصناف تانية. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 88,
+  "legacyId": 88,
+  "inStock": true,
+  "price": 185,
+  "priceMode": [
+    "price"
+  ]
+}

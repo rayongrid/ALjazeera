@@ -1,0 +1,19 @@
+{
+  "name": "دراكولا",
+  "brand": "",
+  "currency": "EGP",
+  "description": "دراكولا — رعب. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رعب"
+    }
+  ],
+  "order": 302,
+  "legacyId": 302,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

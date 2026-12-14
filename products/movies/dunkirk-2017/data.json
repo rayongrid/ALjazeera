@@ -1,0 +1,19 @@
+{
+  "name": "Dunkirk (2017)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Dunkirk (2017) — دراما وحرب وجريمة. من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "دراما وحرب وجريمة"
+    }
+  ],
+  "order": 390,
+  "legacyId": 390,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

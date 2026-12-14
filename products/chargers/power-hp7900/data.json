@@ -1,0 +1,19 @@
+{
+  "name": "POWER HP7900",
+  "brand": "",
+  "currency": "EGP",
+  "description": "POWER HP7900 — أصناف تانية. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 115,
+  "legacyId": 115,
+  "inStock": true,
+  "price": 350,
+  "priceMode": [
+    "price"
+  ]
+}

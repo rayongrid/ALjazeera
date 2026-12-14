@@ -1,0 +1,19 @@
+{
+  "name": "CABLE PRINTER 3M",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE PRINTER 3M — كابلات وتوصيلات. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 140,
+  "legacyId": 140,
+  "inStock": true,
+  "price": 80,
+  "priceMode": [
+    "price"
+  ]
+}

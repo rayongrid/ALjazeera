@@ -1,0 +1,19 @@
+{
+  "name": "USbF-32GB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "USbF-32GB — أصناف تانية. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 83,
+  "legacyId": 83,
+  "inStock": true,
+  "price": 275,
+  "priceMode": [
+    "price"
+  ]
+}

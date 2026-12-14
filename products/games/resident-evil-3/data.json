@@ -1,0 +1,19 @@
+{
+  "name": "Resident Evil 3",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Resident Evil 3 — رعب. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رعب"
+    }
+  ],
+  "order": 300,
+  "legacyId": 300,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "رجل القنابل",
+  "brand": "",
+  "currency": "EGP",
+  "description": "رجل القنابل — حروب ودبابات وقتال. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "حروب ودبابات وقتال"
+    }
+  ],
+  "order": 292,
+  "legacyId": 292,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

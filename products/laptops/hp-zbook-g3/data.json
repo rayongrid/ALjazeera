@@ -1,0 +1,43 @@
+{
+  "name": "HP ZBook G3",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "HP ZBook G3. مناسب لبرامج الهندسة والتصميم، بكارت شاشة 4GB ورام 16GB. الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i7 6th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "16GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "512GB storage"
+    },
+    {
+      "label": "المواصفات",
+      "value": "4GB graphics"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 3,
+  "legacyId": 3,
+  "inStock": true,
+  "price": 15000,
+  "priceMode": [
+    "price"
+  ]
+}

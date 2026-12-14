@@ -1,0 +1,19 @@
+{
+  "name": "AULA GAMING S606",
+  "brand": "",
+  "currency": "EGP",
+  "description": "AULA GAMING S606 — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 72,
+  "legacyId": 72,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

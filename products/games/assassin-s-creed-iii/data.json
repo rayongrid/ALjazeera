@@ -1,0 +1,19 @@
+{
+  "name": "Assassin's Creed III",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Assassin's Creed III — أكشن ومغامرات. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أكشن ومغامرات"
+    }
+  ],
+  "order": 271,
+  "legacyId": 271,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

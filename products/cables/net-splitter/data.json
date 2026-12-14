@@ -1,0 +1,19 @@
+{
+  "name": "NET SPLITTER",
+  "brand": "",
+  "currency": "EGP",
+  "description": "NET SPLITTER — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 161,
+  "legacyId": 161,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

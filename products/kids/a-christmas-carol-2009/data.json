@@ -1,0 +1,19 @@
+{
+  "name": "A Christmas Carol (2009)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "A Christmas Carol (2009) — أفلام أنيميشن وكرتون (مرتبة بالسنة). من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام أنيميشن وكرتون (مرتبة بالسنة)"
+    }
+  ],
+  "order": 511,
+  "legacyId": 511,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

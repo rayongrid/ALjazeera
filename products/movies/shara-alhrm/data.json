@@ -1,0 +1,19 @@
+{
+  "name": "شارع الهرم",
+  "brand": "",
+  "currency": "EGP",
+  "description": "شارع الهرم — أفلام عربي (من الأحدث). من الأفلام. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام عربي (من الأحدث)"
+    }
+  ],
+  "order": 451,
+  "legacyId": 451,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

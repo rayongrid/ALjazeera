@@ -1,0 +1,19 @@
+{
+  "name": "MOUSE WIRELESS GAMMA",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MOUSE WIRELESS GAMMA — ماوس. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    }
+  ],
+  "order": 29,
+  "legacyId": 29,
+  "inStock": true,
+  "price": 75,
+  "priceMode": [
+    "price"
+  ]
+}

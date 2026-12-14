@@ -1,0 +1,19 @@
+{
+  "name": "MOUSE WIRLESS M256",
+  "brand": "",
+  "currency": "EGP",
+  "description": "MOUSE WIRLESS M256 — ماوس. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    }
+  ],
+  "order": 31,
+  "legacyId": 31,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

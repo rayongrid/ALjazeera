@@ -1,0 +1,19 @@
+{
+  "name": "RAM 4GB DDR3 LAP",
+  "brand": "",
+  "currency": "EGP",
+  "description": "RAM 4GB DDR3 LAP — رامات. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رامات"
+    }
+  ],
+  "order": 203,
+  "legacyId": 203,
+  "inStock": true,
+  "price": 400,
+  "priceMode": [
+    "price"
+  ]
+}

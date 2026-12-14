@@ -1,0 +1,19 @@
+{
+  "name": "CABLE CHARGE HP TOSHIBA",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE CHARGE HP TOSHIBA — كابلات وتوصيلات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    }
+  ],
+  "order": 123,
+  "legacyId": 123,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

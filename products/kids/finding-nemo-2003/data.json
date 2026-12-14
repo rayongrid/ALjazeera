@@ -1,0 +1,19 @@
+{
+  "name": "Finding Nemo (2003)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Finding Nemo (2003) — أفلام أنيميشن وكرتون (مرتبة بالسنة). من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام أنيميشن وكرتون (مرتبة بالسنة)"
+    }
+  ],
+  "order": 517,
+  "legacyId": 517,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

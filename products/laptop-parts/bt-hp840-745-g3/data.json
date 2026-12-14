@@ -1,0 +1,19 @@
+{
+  "name": "BT HP840/745 G3",
+  "brand": "",
+  "currency": "EGP",
+  "description": "BT HP840/745 G3 — بطاريات لابتوب. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    }
+  ],
+  "order": 225,
+  "legacyId": 225,
+  "inStock": true,
+  "price": 750,
+  "priceMode": [
+    "price"
+  ]
+}

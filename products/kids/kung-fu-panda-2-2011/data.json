@@ -1,0 +1,19 @@
+{
+  "name": "Kung Fu Panda 2 (2011)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Kung Fu Panda 2 (2011) — أفلام أنيميشن وكرتون (مرتبة بالسنة). من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أفلام أنيميشن وكرتون (مرتبة بالسنة)"
+    }
+  ],
+  "order": 500,
+  "legacyId": 500,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

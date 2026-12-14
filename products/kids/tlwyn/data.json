@@ -1,0 +1,19 @@
+{
+  "name": "تلوين",
+  "brand": "",
+  "currency": "EGP",
+  "description": "تلوين — ألعاب الأطفال. من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب الأطفال"
+    }
+  ],
+  "order": 487,
+  "legacyId": 487,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "FOAM",
+  "brand": "",
+  "currency": "EGP",
+  "description": "FOAM — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 53,
+  "legacyId": 53,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

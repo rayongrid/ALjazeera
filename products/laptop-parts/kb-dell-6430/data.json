@@ -1,0 +1,19 @@
+{
+  "name": "KB_DELL_6430",
+  "brand": "",
+  "currency": "EGP",
+  "description": "KB_DELL_6430 — كيبورد. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    }
+  ],
+  "order": 208,
+  "legacyId": 208,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Digging Jim",
+  "brand": "",
+  "currency": "EGP",
+  "description": "Digging Jim — ألغاز وتحدي. من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألغاز وتحدي"
+    }
+  ],
+  "order": 323,
+  "legacyId": 323,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "RAM 16GB DDR4 LAP",
+  "brand": "",
+  "currency": "EGP",
+  "description": "RAM 16GB DDR4 LAP — رامات. من قطع غيار اللابتوب. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رامات"
+    }
+  ],
+  "order": 206,
+  "legacyId": 206,
+  "inStock": true,
+  "price": 3000,
+  "priceMode": [
+    "price"
+  ]
+}

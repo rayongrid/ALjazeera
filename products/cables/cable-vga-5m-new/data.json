@@ -1,0 +1,19 @@
+{
+  "name": "CABLE VGA 5M NEW",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CABLE VGA 5M NEW — كابلات VGA. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    }
+  ],
+  "order": 130,
+  "legacyId": 130,
+  "inStock": true,
+  "price": 125,
+  "priceMode": [
+    "price"
+  ]
+}

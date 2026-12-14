@@ -1,0 +1,19 @@
+{
+  "name": "SWITSH 8PORT NETS",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SWITSH 8PORT NETS — أصناف تانية. من كابلات وشبكات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 175,
+  "legacyId": 175,
+  "inStock": true,
+  "price": 350,
+  "priceMode": [
+    "price"
+  ]
+}

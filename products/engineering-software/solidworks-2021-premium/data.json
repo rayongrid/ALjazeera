@@ -1,0 +1,19 @@
+{
+  "name": "SolidWorks 2021 Premium",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SolidWorks 2021 Premium — الهندسة الميكانيكية والحسابات الهندسية. من البرامج الهندسية. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "الهندسة الميكانيكية والحسابات الهندسية"
+    }
+  ],
+  "order": 269,
+  "legacyId": 269,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

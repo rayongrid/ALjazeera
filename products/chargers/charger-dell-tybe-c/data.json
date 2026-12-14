@@ -1,0 +1,19 @@
+{
+  "name": "CHARGER DELL TYBE C",
+  "brand": "",
+  "currency": "EGP",
+  "description": "CHARGER DELL TYBE C — شواحن ومحولات. من شواحن وباور. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "شواحن ومحولات"
+    }
+  ],
+  "order": 108,
+  "legacyId": 108,
+  "inStock": true,
+  "price": 550,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "BLUECHIP desktop",
+  "brand": "BLUECHIP",
+  "currency": "EGP",
+  "description": "BLUECHIP desktop الجهاز كسر زيرو ويُفحص قبل التسليم، والتوفر والسعر النهائي يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "BLUECHIP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i7 (K) 6th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "16GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "128GB SSD"
+    },
+    {
+      "label": "المواصفات",
+      "value": "4GB graphics"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    }
+  ],
+  "order": 18,
+  "legacyId": 18,
+  "inStock": true,
+  "price": 16750,
+  "priceMode": [
+    "price"
+  ]
+}

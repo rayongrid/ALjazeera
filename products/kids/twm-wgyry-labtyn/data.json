@@ -1,0 +1,19 @@
+{
+  "name": "توم وجيري (لعبتين)",
+  "brand": "",
+  "currency": "EGP",
+  "description": "توم وجيري (لعبتين) — ألعاب الأطفال. من الأطفال. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ألعاب الأطفال"
+    }
+  ],
+  "order": 488,
+  "legacyId": 488,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

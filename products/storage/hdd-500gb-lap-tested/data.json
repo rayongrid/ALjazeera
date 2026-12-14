@@ -1,0 +1,19 @@
+{
+  "name": "HDD- 500GB-LAP-Tested",
+  "brand": "",
+  "currency": "EGP",
+  "description": "HDD- 500GB-LAP-Tested — هاردات. من هاردات وفلاشات. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "هاردات"
+    }
+  ],
+  "order": 93,
+  "legacyId": 93,
+  "inStock": true,
+  "price": 750,
+  "priceMode": [
+    "price"
+  ]
+}

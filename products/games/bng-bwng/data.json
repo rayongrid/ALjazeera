@@ -1,0 +1,19 @@
+{
+  "name": "بنج بونج",
+  "brand": "",
+  "currency": "EGP",
+  "description": "بنج بونج — رياضة (كورة وبلياردو). من الألعاب. اسأل عن السعر والتوفر عبر واتساب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رياضة (كورة وبلياردو)"
+    }
+  ],
+  "order": 313,
+  "legacyId": 313,
+  "inStock": true,
+  "price": null,
+  "priceMode": [
+    "whatsapp"
+  ]
+}

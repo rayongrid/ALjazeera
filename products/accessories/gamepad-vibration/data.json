@@ -1,0 +1,19 @@
+{
+  "name": "GAMEPAD_Vibration",
+  "brand": "",
+  "currency": "EGP",
+  "description": "GAMEPAD_Vibration — أصناف تانية. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "أصناف تانية"
+    }
+  ],
+  "order": 56,
+  "legacyId": 56,
+  "inStock": true,
+  "price": 240,
+  "priceMode": [
+    "price"
+  ]
+}

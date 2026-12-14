@@ -1,0 +1,19 @@
+{
+  "name": "SPEAKER VOVO",
+  "brand": "",
+  "currency": "EGP",
+  "description": "SPEAKER VOVO — سبيكر وصوتيات. من ملحقات الكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    }
+  ],
+  "order": 42,
+  "legacyId": 42,
+  "inStock": true,
+  "price": 650,
+  "priceMode": [
+    "price"
+  ]
+}
