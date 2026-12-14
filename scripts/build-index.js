@@ -113,6 +113,8 @@ function build() {
       name: meta.name,
       order: Number.isFinite(Number(meta.order)) ? Number(meta.order) : 999,
       icon: meta.icon || "ti-category",
+      // أيقونة مخصصة بصورة (اسم ملف داخل مجلد التصنيف)؛ تبقى الأيقونة الافتراضية إن لم توجد
+      iconImage: meta.iconImage && fs.existsSync(path.join(catDir, String(meta.iconImage))) ? `products/${catSlug}/${meta.iconImage}` : "",
       color: meta.color || "#2F6FDB",
       tint: meta.tint || "#E8F0FB",
       keywords: meta.keywords || "",

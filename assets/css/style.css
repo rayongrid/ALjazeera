@@ -640,3 +640,12 @@ body.no-browse #cats,body.no-browse a[href$="/store/"]{display:none!important}
 .dock .bw{color:inherit!important}
 .dock .bw::after{content:"";position:absolute;top:8px;right:calc(50% - 16px);width:9px;height:9px;border-radius:50%;background:#4ADE80!important;border:2px solid #0F2A4A}
 #fsoc a{flex:none}
+
+/* نافذة تأكيد الطلب ومعاينة رسالة واتساب */
+.cfm h2{margin:0 0 6px;font:800 20px Cairo,sans-serif;color:var(--navy,#0F2A4A)}
+.wam{white-space:pre-wrap;direction:rtl;text-align:right;background:#F2F7F1;border:1px solid #CFE3CF;border-radius:16px 16px 16px 6px;padding:14px;max-height:48vh;overflow:auto;font:14px/1.9 Tajawal,sans-serif;color:#1d2b1d;margin:10px 0 14px}
+.card{cursor:pointer}
+.tl .ci{width:34px;height:34px;object-fit:cover;border-radius:10px;flex:none}
+/* أيقونات التواصل في التذييل: توسيط تام داخل الدائرة */
+#fsoc a,.fsoc a{display:grid!important;place-items:center;width:44px;height:44px;padding:0!important;border-radius:50%;line-height:1}
+#fsoc a i,.fsoc a i{display:block;line-height:1;font-size:21px;margin:0!important;transform:none!important}

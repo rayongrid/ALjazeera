@@ -1,0 +1,29 @@
+{
+  "_ملاحظة": "ملف مرجعي فقط (لا يقرؤه الموقع). انسخ القيم إلى GitHub أو Cloudflare كما في DEPLOY_VARIABLES.md",
+  "github": {
+    "secrets": [
+      "SUPABASE_URL",
+      "SUPABASE_ANON_KEY",
+      "SUPABASE_DB_URL",
+      "TELEGRAM_SITE_BOT_TOKEN",
+      "TELEGRAM_ADMIN_CHAT_IDS",
+      "TELEGRAM_CHANNEL_BOT_TOKEN",
+      "TELEGRAM_CHANNEL_ID",
+      "PAGES_ADMIN_TOKEN"
+    ],
+    "variables": [
+      "SITE_URL",
+      "SITE_BASE_PATH"
+    ]
+  },
+  "cloudflare": {
+    "build_command": "npm install && npm run build:prod",
+    "variables": [
+      "SITE_URL",
+      "SUPABASE_URL",
+      "SUPABASE_ANON_KEY",
+      "TELEGRAM_SITE_BOT_TOKEN",
+      "TELEGRAM_ADMIN_CHAT_IDS"
+    ]
+  }
+}

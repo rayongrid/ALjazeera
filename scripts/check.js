@@ -25,10 +25,11 @@ else {
 if (cfg) {
   const PK = ["browse", "prices", "cart", "checkout", "search", "compare", "favorites", "service", "orders", "share", "delivery", "pickup"];
   Object.keys(cfg.permissions || {}).forEach((k) => { if (!PK.includes(k)) warn(`permissions.${k}: صلاحية غير معروفة`); else if (typeof cfg.permissions[k] !== "boolean") err(`permissions.${k} يجب أن تكون true أو false`); });
-  const ST = ["rec", "best", "new", "feat", "off", "badge", "category", "ids", "latest", "all"];
+  const ST = ["rec", "best", "new", "feat", "off", "badge", "category", "ids", "latest", "all", "random"];
   ((cfg.home || {}).sections || []).forEach((s, i) => {
     if (!s.id || !/^[\w-]+$/.test(s.id)) err(`home.sections[${i}]: المعرّف id مطلوب (حروف إنجليزية/أرقام/-)`);
     if (!ST.includes(s.type)) err(`home.sections[${i}]: النوع ${s.type} غير معروف`);
+    if (s.type === "random" && ((s.categories || []).length + (s.badges || []).length === 0)) warn(`home.sections[${i}]: صف عشوائي بلا تصنيفات أو شارات سيعرض كل المنتجات`);
     if ((s.type === "badge" || s.type === "category") && !s.value) err(`home.sections[${i}]: يلزم تحديد value`);
   });
 }

@@ -12,6 +12,10 @@ function hex(h) { var m = String(h || "").trim().replace("#", ""); if (m.length 
 function contrast(h) { var c = hex(h); if (!c) return "#fff"; return (c.r * 299 + c.g * 587 + c.b * 114) / 1000 > 150 ? "#0F2A4A" : "#fff"; }
 function q(id) { return String(id).replace(/\\/g, "\\\\").replace(/"/g, '\\"'); }
 function safeCss(v) { return String(v).replace(/[^\w#(),.%\s-]/g, ""); }
+/* خطوط جاهزة للتخصيص (تُحمَّل من Google Fonts عند استخدامها فقط) */
+var FONTS = { tajawal: ["Tajawal", "Tajawal:wght@400;700;800"], cairo: ["Cairo", "Cairo:wght@400;700;800"], almarai: ["Almarai", "Almarai:wght@400;700;800"], amiri: ["Amiri", "Amiri:wght@400;700"], elmessiri: ["El Messiri", "El+Messiri:wght@400;700"], changa: ["Changa", "Changa:wght@400;700;800"], lemonada: ["Lemonada", "Lemonada:wght@400;700"], reemkufi: ["Reem Kufi", "Reem+Kufi:wght@400;700"] };
+var fontLoaded = {};
+function loadFont(k) { var f = FONTS[k]; if (!f || fontLoaded[k]) return; fontLoaded[k] = 1; try { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=" + f[1] + "&display=swap"; document.head.appendChild(l); } catch (x) { } }
 function themeCss(id, th) {
   var m = th && th.light; if (!m) return "";
   var Q = q(id), c = ".card[data-id=\"" + Q + "\"]", p = "[data-pid=\"" + Q + "\"]", box = [], txt = [], soft = [], bt = [];
@@ -23,6 +27,10 @@ function themeCss(id, th) {
   if (box.length) css += c + "," + ".pcard" + p + "{" + box.join(";") + "}";
   if (m.text && hex(m.text)) css += c + " h3 a," + c + " .price," + ".pcard" + p + " h2," + ".pcard" + p + " p," + ".pcard" + p + " td," + ".pcard" + p + " th{color:" + m.text + "}";
   if (m.textSoft && hex(m.textSoft)) css += c + " .meta," + c + " .price s," + c + " .ask{color:" + m.textSoft + "}";
+  if (m.nameColor && hex(m.nameColor)) css += c + " h3 a," + ".pcard" + p + " h2{color:" + m.nameColor + "}";
+  if (m.priceColor && hex(m.priceColor)) css += c + " .price," + c + " .price b," + ".pcard" + p + " .pdp{color:" + m.priceColor + "}";
+  if (m.fontKey && FONTS[m.fontKey]) { loadFont(m.fontKey); css += c + " h3," + c + " .meta," + c + " .price," + ".pcard" + p + " h2," + ".pcard" + p + " p{font-family:'" + FONTS[m.fontKey][0] + "',Tajawal,sans-serif}"; }
+  var sc = +m.scale; if (sc && isFinite(sc) && sc >= .8 && sc <= 1.4) css += c + " h3 a{font-size:" + sc + "em}" + c + " .price{font-size:" + sc + "em}";
   if (m.button && hex(m.button)) css += c + " .add," + "#pdv" + p + "~#pdi .add{background:" + m.button + ";color:" + contrast(m.button) + "}";
   return css;
 }

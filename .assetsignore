@@ -12,3 +12,6 @@ README.md
 ENV_SETUP.md
 CHANGELOG.md
 data/env.example.json
+DEPLOY_VARIABLES.md
+deploy-variables.example.json
+ENV_SETUP.md

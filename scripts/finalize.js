@@ -94,6 +94,6 @@ const swp = path.join(ROOT, "sw.js");
 if (fs.existsSync(swp)) write(swp, fs.readFileSync(swp, "utf8").replace(/__REV__|alj-[0-9a-f]{12}/, (m) => (m === "__REV__" ? REV : "alj-" + REV)));
 
 if (process.env.ALJ_CLEAN === "1") {
-  for (const f of ["scripts", "tests", "supabase", ".github", ".telegram", "package.json", "package-lock.json", "README.md", "ENV_SETUP.md", "CHANGELOG.md", "data/env.example.json"]) fs.rmSync(path.join(ROOT, f), { recursive: true, force: true });
+  for (const f of ["scripts", "tests", "supabase", ".github", ".telegram", "package.json", "package-lock.json", "README.md", "ENV_SETUP.md", "CHANGELOG.md", "DEPLOY_VARIABLES.md", "deploy-variables.example.json", "data/env.example.json"]) fs.rmSync(path.join(ROOT, f), { recursive: true, force: true });
   console.log("✔ حُذفت الملفات غير العامة من ناتج النشر");
 }

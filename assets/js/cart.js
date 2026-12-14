@@ -89,6 +89,25 @@ function validPhone(cc, v) {
 }
 function refId() { var a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", r = "ALJ-", i, x = new Uint8Array(6); try { crypto.getRandomValues(x); } catch (e) { for (i = 0; i < 6; i++) x[i] = Math.floor(Math.random() * 256); } for (i = 0; i < 6; i++) r += a[x[i] % a.length]; return r; }
 
+var NUMS = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"], LINE = "━━━━━━━━━━━━━━━";
+function specsOf(i) { var p = pid(i.id); return p && p.specs ? p.specs.filter(function (s) { return s.label != "الماركة"; }).slice(0, 4).map(function (s) { return s.label + ": " + s.value; }).join(" • ") : ""; }
+/* رسالة الطلب المنسّقة: بيانات العميل، المنتجات (الكود والمواصفات والكمية والسعر)، الحساب، الملاحظات */
+function orderMsg(T, name, phone, adr, note, ref) {
+  var L = ["🛒 *طلب جديد — " + (cfg().siteName || "ALjazeera") + "*", LINE, "🔖 رقم الطلب: *" + ref + "*", "📅 " + new Date().toLocaleString("ar-EG", { dateStyle: "medium", timeStyle: "short" }), "", "👤 *بيانات العميل*", "الاسم: " + name, "الهاتف: " + phone, T.dm == "delivery" ? "🚚 التوصيل إلى: " + adr : "🏬 الاستلام: من المحل", "", "🧾 *المنتجات (" + T.items.length + ")*"];
+  T.items.forEach(function (i, k) {
+    var sp = specsOf(i);
+    L.push((NUMS[k] || (k + 1) + ".") + " *" + i.n + "*", "   الكود: " + i.id);
+    if (sp) L.push("   المواصفات: " + sp);
+    L.push("   الكمية: " + i.q + (i.p ? " × " + money(i.p) + " = *" + money(i.p * i.q) + "*" : " — السعر بالاستفسار"), "");
+  });
+  L.push(LINE, "المجموع: " + money(T.sub) + (T.ask ? " + " + T.ask + " بالاستفسار" : ""));
+  if (T.disc) L.push("🎟️ الخصم (" + T.cp.code + "): -" + money(T.disc));
+  if (T.dm == "delivery") L.push("🚚 التوصيل: " + (T.ship ? money(T.ship) : (dl().price || dl().freeFrom ? "مجاني" : "يُحدَّد لاحقًا")));
+  L.push("💰 *الإجمالي: " + money(T.total) + "*" + (T.ask ? " + المنتجات بالاستفسار" : ""));
+  if (note) L.push("", "📝 ملاحظات: " + note);
+  L.push("", "شكرًا لثقتكم 🌟");
+  return L.join("\n");
+}
 function send() {
   var mt = cfg().maintenance || {}; if (mt.disableCheckout || !ALJ.can("checkout")) { showErr(mt.message || "الطلبات متوقفة مؤقتًا"); return; }
   var T = totals(); if (!T.items.length) { showErr("السلة فارغة"); return; }
@@ -102,11 +121,8 @@ function send() {
   showErr("");
   ALJ.lsS("alj_nm", name); ALJ.lsS("alj_ph", $("#ph").value.trim()); ALJ.lsS("alj_cc", cc); if (adr) ALJ.lsS("alj_ad", adr);
   var ref = refId(), phone = cc + ph;
-  var msg = "طلب جديد من موقع " + (cfg().siteName || "ALjazeera") + " 🛒\nرقم الطلب: " + ref + "\n\n" +
-    T.items.map(function (i) { return "- " + i.n + " × " + i.q + (i.p ? " = " + money(i.p * i.q) : " (السعر بالاستفسار)"); }).join("\n") + "\n\n" +
-    "المنتجات: " + money(T.sub) + (T.ask ? " + " + T.ask + " بالاستفسار" : "") + "\n" + (T.disc ? "الخصم (" + T.cp.code + "): -" + money(T.disc) + "\n" : "") +
-    (T.dm == "delivery" ? "التوصيل: " + (T.ship ? money(T.ship) : (dl().price || dl().freeFrom ? "مجاني" : "يُحدَّد لاحقًا")) + "\n" : "") + "الإجمالي: " + money(T.total) + (T.ask ? " + المنتجات بالاستفسار" : "") + "\n\n" +
-    "الاسم: " + name + "\nالهاتف: " + phone + "\n" + (T.dm == "delivery" ? "العنوان: " + adr + "\n" : "الاستلام: من المحل\n") + (note ? "ملاحظات: " + note + "\n" : "");
+  var msg = orderMsg(T, name, phone, adr, note, ref);
+  var go = function () {
   var order = { ref: ref, t: Date.now(), name: name, phone: phone, cc: cc, address: adr, note: note, method: T.dm, coupon: T.cp ? T.cp.code : "", items: T.items, sub: T.sub, discount: T.disc, shipping: T.ship, total: T.total, ask: T.ask };
     try { ALJ.notifyTelegram && ALJ.notifyTelegram("🛒 *طلب جديد* " + ref + "\n" + T.items.map(function (i) { return "• " + i.n + " ×" + i.q; }).join("\n") + "\n💰 " + money(T.total) + (T.ask ? " + استفسار" : "") + "\n👤 " + name + " — " + phone + (adr ? "\n📍 " + adr : "\n🏬 استلام من المحل") + (note ? "\n📝 " + note : "")); } catch (e) { console.warn(e); }
   var list = ld("alj_orders"); list.unshift({ ref: ref, t: order.t, name: name, phone: phone, items: T.items.map(function (i) { return { id: i.id, n: i.n, q: i.q, p: i.p }; }), total: T.total, ask: T.ask, method: T.dm, full: order }); sv("alj_orders", list.slice(0, 30));
@@ -115,6 +131,9 @@ function send() {
   ST.cart.length = 0; sv("alj_cart", ST.cart); ALJ.lsS("alj_coupon", ""); ALJ.cnt();
   ALJ.openModal('<div class="okm"><i class="ti ti-circle-check"></i><h2>تم تجهيز طلبك</h2><p>أكمل الإرسال من واتساب. رقم طلبك:</p><b class="ref ltr">' + ref + '</b><p class="fine">احتفظ بالرقم لمتابعة الطلب. ستجده أيضًا في صفحة «طلباتي».</p><div class="cacts" style="justify-content:center;margin-top:10px"><a class="btn b1" href="' + B + '/orders/">طلباتي</a><a class="btn b2" href="' + B + '/store/">متابعة التسوق</a></div></div>', "");
   ALJ.renderCart("cart");
+  };
+  ALJ.openModal('<div class="cfm"><h2>مراجعة الطلب وتأكيده</h2><p class="sub">هذه هي الرسالة التي ستُرسَل إلى واتساب. راجعها ثم اضغط «تأكيد وإرسال».</p><pre class="wam">' + esc(msg) + '</pre><div class="cacts" style="justify-content:center"><button class="btn b1" type="button" id="cfm"><i class="ti ti-brand-whatsapp"></i>تأكيد وإرسال عبر واتساب</button><button class="btn b2" type="button" data-mclose>رجوع للتعديل</button></div></div>', "");
+  var cb = document.getElementById("cfm"); if (cb) cb.addEventListener("click", function () { cb.disabled = true; go(); });
 }
 function ld(k) { try { var v = JSON.parse(localStorage.getItem(k)); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
 

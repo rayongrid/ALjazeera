@@ -1,6 +1,6 @@
 {
   "name": "aljazeera-store",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "private": true,
   "description": "متجر ALjazeera — إكسسوارات كمبيوتر ولابتوب وصيانة",
   "scripts": {
@@ -15,10 +15,14 @@
     "sync-sql": "node scripts/sync-products.js",
     "telegram": "node scripts/telegram-notify.js",
     "test": "node tests/e2e.test.js",
-    "build:prod": "npm run build && node scripts/finalize.js"
+    "build:prod": "node scripts/optimize-images.js && npm run build && node scripts/finalize.js",
+    "optimize": "node scripts/optimize-images.js"
   },
   "dependencies": {},
   "devDependencies": {
     "jsdom": "^26.0.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.5"
   }
 }
