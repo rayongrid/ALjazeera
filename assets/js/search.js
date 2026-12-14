@@ -145,6 +145,12 @@
   function score(p, Q) {
     var s = 0;
     for (var i = 0; i < Q.length; i++) { var x = wscore(p, Q[i]); if (!x) return 0; s += x; }
+    // الكلمة في أول الاسم أهم من اللي في وسطه: «لابتوب HP» تسبق «كيبورد لابتوب»
+    var nt = tok(p.name);
+    for (var j = 0; j < Q.length; j++) {
+      var idx = nt.indexOf(Q[j]);
+      if (idx === 0) s += 4; else if (idx === 1) s += 1;
+    }
     return s;
   }
 
