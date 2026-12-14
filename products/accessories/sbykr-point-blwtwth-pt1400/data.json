@@ -1,0 +1,28 @@
+{
+  "name": "سبيكر POINT بلوتوث PT1400",
+  "brand": "Point",
+  "currency": "EGP",
+  "description": "سبيكر POINT بلوتوث PT1400 — سبيكر وصوتيات من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Point"
+    },
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SPK POINT BT PT1400"
+    }
+  ],
+  "keywords": "bt point pt1400 spk سبيكر point بلوتوث pt1400 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
+  "order": 48,
+  "legacyId": 48,
+  "inStock": true,
+  "price": 360,
+  "priceMode": [
+    "price"
+  ]
+}

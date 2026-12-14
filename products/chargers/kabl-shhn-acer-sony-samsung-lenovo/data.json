@@ -1,0 +1,24 @@
+{
+  "name": "كابل شحن ACER/SONY/SAMSUNG/LENOVO",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل شحن ACER/SONY/SAMSUNG/LENOVO — كابلات وتوصيلات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE CHARGE ACER_SONY_SAMSUN_LENOVO"
+    }
+  ],
+  "keywords": "acer cable charge lenovo samsun sony كابل شحن acer/sony/samsung/lenovo كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
+  "order": 124,
+  "legacyId": 124,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

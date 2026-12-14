@@ -1,0 +1,24 @@
+{
+  "name": "محول هارد لابتوب DELL",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "محول هارد لابتوب DELL — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CONVERTER HARD LAP DELL"
+    }
+  ],
+  "keywords": "converter dell hard lap أصناف تانية اكسسوار ملحق accessory محول هارد لابتوب dell مركز الجزيرة",
+  "order": 200,
+  "legacyId": 200,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

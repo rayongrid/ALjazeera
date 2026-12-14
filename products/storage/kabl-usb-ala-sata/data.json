@@ -1,0 +1,24 @@
+{
+  "name": "كابل USB إلى SATA",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل USB إلى SATA — كابلات وتوصيلات من هاردات وفلاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE USB TO SATA"
+    }
+  ],
+  "keywords": "cable sata to usb كابل usb إلى sata كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
+  "order": 101,
+  "legacyId": 101,
+  "inStock": true,
+  "price": 125,
+  "priceMode": [
+    "price"
+  ]
+}

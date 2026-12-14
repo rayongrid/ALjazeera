@@ -1,0 +1,48 @@
+{
+  "name": "لابتوب HP EliteBook 845 G7 Ryzen 3",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "لابتوب HP EliteBook 845 G7 Ryzen 3 بمواصفات Ryzen 3 ورام 8 جيجا وتخزين 256 جيجا. مناسب للدراسة والشغل المكتبي والاستخدام اليومي. الجهاز كسر زيرو ويُفحص قبل التسليم، وعليه ضمان 3 شهور من الاستلام. متوفر في مركز الجزيرة للكمبيوتر، والسعر النهائي والتوفر يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Ryzen 3"
+    },
+    {
+      "label": "الرام",
+      "value": "8GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "256GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    },
+    {
+      "label": "يناسب",
+      "value": "محامي · موظف · طالب جامعي"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HP EliteBook 845 G7 Ryzen 3"
+    }
+  ],
+  "keywords": "845 elitebook g7 hp ryzen كمبيوتر لابتوب لابتوب hp elitebook 845 g7 ryzen 3 مركز الجزيرة",
+  "order": 5,
+  "legacyId": 5,
+  "inStock": true,
+  "price": 14500,
+  "priceMode": [
+    "price"
+  ]
+}

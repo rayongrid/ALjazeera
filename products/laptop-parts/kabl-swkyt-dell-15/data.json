@@ -1,0 +1,28 @@
+{
+  "name": "كابل سوكيت DELL 15",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "كابل سوكيت DELL 15 — كابلات وتوصيلات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SOCKET CABLE DELL 15"
+    }
+  ],
+  "keywords": "15 cable dell socket كابل سوكيت dell 15 كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
+  "order": 232,
+  "legacyId": 232,
+  "inStock": true,
+  "price": 300,
+  "priceMode": [
+    "price"
+  ]
+}

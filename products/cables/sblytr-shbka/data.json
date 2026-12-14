@@ -1,0 +1,20 @@
+{
+  "name": "سبليتر شبكة",
+  "brand": "",
+  "currency": "EGP",
+  "description": "سبليتر شبكة — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "NET SPLITTER"
+    }
+  ],
+  "keywords": "net splitter أصناف تانية اكسسوار ملحق accessory سبليتر شبكة مركز الجزيرة",
+  "order": 161,
+  "legacyId": 161,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

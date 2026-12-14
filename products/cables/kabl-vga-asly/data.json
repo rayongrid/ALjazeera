@@ -1,0 +1,24 @@
+{
+  "name": "كابل VGA أصلي",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل VGA أصلي — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE VGA ORIGNAL"
+    }
+  ],
+  "keywords": "cable orignal vga كابل vga أصلي كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 126,
+  "legacyId": 126,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "كيبورد STAR",
+  "brand": "Kb Star",
+  "currency": "EGP",
+  "description": "كيبورد STAR — كيبورد من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Kb Star"
+    },
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB STAR"
+    }
+  ],
+  "keywords": "kb kb star star كيبورد كيبورد star كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 32,
+  "legacyId": 32,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

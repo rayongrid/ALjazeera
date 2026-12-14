@@ -1,0 +1,24 @@
+{
+  "name": "كابل VGA 5 متر جديد",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل VGA 5 متر جديد — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE VGA 5M NEW"
+    }
+  ],
+  "keywords": "5m cable new vga كابل vga 5 متر جديد كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 130,
+  "legacyId": 130,
+  "inStock": true,
+  "price": 125,
+  "priceMode": [
+    "price"
+  ]
+}

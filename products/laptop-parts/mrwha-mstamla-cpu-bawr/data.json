@@ -1,0 +1,20 @@
+{
+  "name": "مروحة مستعملة CPU/باور",
+  "brand": "",
+  "currency": "EGP",
+  "description": "مروحة مستعملة CPU/باور — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "FAN USED CPU/POWER"
+    }
+  ],
+  "keywords": "cpu fan power used أصناف تانية اكسسوار ملحق accessory مركز الجزيرة مروحة مستعملة cpu/باور",
+  "order": 188,
+  "legacyId": 188,
+  "inStock": true,
+  "price": 25,
+  "priceMode": [
+    "price"
+  ]
+}

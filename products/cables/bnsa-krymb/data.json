@@ -1,0 +1,20 @@
+{
+  "name": "بنسة كريمب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "بنسة كريمب — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "Crimping Tool"
+    }
+  ],
+  "keywords": "crimping tool أصناف تانية اكسسوار ملحق accessory بنسة كريمب مركز الجزيرة",
+  "order": 164,
+  "legacyId": 164,
+  "inStock": true,
+  "price": 135,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "مروحة لابتوب HP MINI",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "مروحة لابتوب HP MINI — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "FAN HP MINI"
+    }
+  ],
+  "keywords": "fan hp mini أصناف تانية اكسسوار ملحق accessory مركز الجزيرة مروحة لابتوب hp mini",
+  "order": 196,
+  "legacyId": 196,
+  "inStock": true,
+  "price": 900,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "سليف لابتوب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "سليف لابتوب — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "LAPSHIRT"
+    }
+  ],
+  "keywords": "lapshirt أصناف تانية اكسسوار ملحق accessory سليف لابتوب مركز الجزيرة",
+  "order": 68,
+  "legacyId": 68,
+  "inStock": true,
+  "price": 270,
+  "priceMode": [
+    "price"
+  ]
+}

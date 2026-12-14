@@ -1,0 +1,20 @@
+{
+  "name": "وصلة HDMI",
+  "brand": "",
+  "currency": "EGP",
+  "description": "وصلة HDMI — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CONNECOR HD"
+    }
+  ],
+  "keywords": "connecor hd أصناف تانية اكسسوار ملحق accessory مركز الجزيرة وصلة hdmi",
+  "order": 170,
+  "legacyId": 170,
+  "inStock": true,
+  "price": 20,
+  "priceMode": [
+    "price"
+  ]
+}

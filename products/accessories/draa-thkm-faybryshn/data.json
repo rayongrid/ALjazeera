@@ -1,0 +1,20 @@
+{
+  "name": "دراع تحكم فايبريشن",
+  "brand": "",
+  "currency": "EGP",
+  "description": "دراع تحكم فايبريشن — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "GAMEPAD_Vibration"
+    }
+  ],
+  "keywords": "gamepad vibration أصناف تانية اكسسوار ملحق accessory دراع تحكم فايبريشن مركز الجزيرة",
+  "order": 56,
+  "legacyId": 56,
+  "inStock": true,
+  "price": 240,
+  "priceMode": [
+    "price"
+  ]
+}

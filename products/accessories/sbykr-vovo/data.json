@@ -1,0 +1,28 @@
+{
+  "name": "سبيكر VOVO",
+  "brand": "Vovo",
+  "currency": "EGP",
+  "description": "سبيكر VOVO — سبيكر وصوتيات من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Vovo"
+    },
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SPEAKER VOVO"
+    }
+  ],
+  "keywords": "speaker vovo سبيكر vovo سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
+  "order": 42,
+  "legacyId": 42,
+  "inStock": true,
+  "price": 650,
+  "priceMode": [
+    "price"
+  ]
+}

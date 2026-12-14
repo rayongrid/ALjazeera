@@ -1,0 +1,24 @@
+{
+  "name": "هارد SSD 256 جيجا مجرب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "هارد SSD 256 جيجا مجرب — SSD من هاردات وفلاشات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "SSD"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HDD- 256GB SSD-Tested"
+    }
+  ],
+  "keywords": "256gb SSD hdd- ssd هارد صلابة تخزين ssd-tested مركز الجزيرة هارد ssd 256 جيجا مجرب",
+  "order": 98,
+  "legacyId": 98,
+  "inStock": true,
+  "price": 2300,
+  "priceMode": [
+    "price"
+  ]
+}

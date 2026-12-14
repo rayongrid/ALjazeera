@@ -1,0 +1,20 @@
+{
+  "name": "ماوس باد عادي",
+  "brand": "",
+  "currency": "EGP",
+  "description": "ماوس باد عادي — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "PAD MOUSE NORMAL"
+    }
+  ],
+  "keywords": "mouse normal pad أصناف تانية اكسسوار ملحق accessory ماوس باد عادي مركز الجزيرة",
+  "order": 60,
+  "legacyId": 60,
+  "inStock": true,
+  "price": 25,
+  "priceMode": [
+    "price"
+  ]
+}

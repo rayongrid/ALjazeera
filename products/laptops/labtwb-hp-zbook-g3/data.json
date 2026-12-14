@@ -1,0 +1,52 @@
+{
+  "name": "لابتوب HP ZBook G3",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "لابتوب HP ZBook G3 بمواصفات Core i7 6th Gen ورام 16 جيجا وتخزين 512 جيجا. مناسب لبرامج الهندسة والتصميم، بكارت شاشة 4GB ورام 16GB. الجهاز كسر زيرو ويُفحص قبل التسليم، وعليه ضمان 3 شهور من الاستلام. متوفر في مركز الجزيرة للكمبيوتر، والسعر النهائي والتوفر يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i7 6th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "16GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "512GB storage"
+    },
+    {
+      "label": "المواصفات",
+      "value": "4GB graphics"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    },
+    {
+      "label": "يناسب",
+      "value": "مهندس · مصمم · مونتاج"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HP ZBook G3"
+    }
+  ],
+  "keywords": "g3 hp zbook كمبيوتر لابتوب لابتوب hp zbook g3 مركز الجزيرة",
+  "order": 3,
+  "legacyId": 3,
+  "inStock": true,
+  "price": 15000,
+  "priceMode": [
+    "price"
+  ]
+}

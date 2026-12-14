@@ -1,0 +1,44 @@
+{
+  "name": "كمبيوتر HP 600 G1 TWR",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "كمبيوتر HP 600 G1 TWR بمواصفات Core i5 4th Gen ورام 4 جيجا وتخزين 500 جيجا. الجهاز كسر زيرو ويُفحص قبل التسليم، وعليه ضمان 3 شهور من الاستلام. متوفر في مركز الجزيرة للكمبيوتر، والسعر النهائي والتوفر يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i5 4th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "4GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "500GB storage"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HP 600 G1 TWR"
+    }
+  ],
+  "keywords": "600 g1 hp twr ديسكتوب كمبيوتر كمبيوتر hp 600 g1 twr مركز الجزيرة",
+  "order": 21,
+  "legacyId": 21,
+  "inStock": true,
+  "price": 3750,
+  "priceMode": [
+    "price"
+  ]
+}

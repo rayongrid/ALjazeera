@@ -1,0 +1,28 @@
+{
+  "name": "شاحن HP أصلي",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "شاحن HP أصلي — شواحن ومحولات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "شواحن ومحولات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CHARGER HP ORIGNAL"
+    }
+  ],
+  "keywords": "charger hp orignal شاحن hp أصلي شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
+  "order": 104,
+  "legacyId": 104,
+  "inStock": true,
+  "price": 350,
+  "priceMode": [
+    "price"
+  ]
+}

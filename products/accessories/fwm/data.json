@@ -1,0 +1,20 @@
+{
+  "name": "فوم",
+  "brand": "",
+  "currency": "EGP",
+  "description": "فوم — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "FOAM"
+    }
+  ],
+  "keywords": "foam أصناف تانية اكسسوار ملحق accessory فوم مركز الجزيرة",
+  "order": 53,
+  "legacyId": 53,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

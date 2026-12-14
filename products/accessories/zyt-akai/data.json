@@ -1,0 +1,24 @@
+{
+  "name": "زيت AKAI",
+  "brand": "AKAI",
+  "currency": "EGP",
+  "description": "زيت AKAI — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "AKAI"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "AKAI OIL"
+    }
+  ],
+  "keywords": "akai oil أصناف تانية اكسسوار ملحق accessory زيت akai مركز الجزيرة",
+  "order": 75,
+  "legacyId": 75,
+  "inStock": true,
+  "price": 80,
+  "priceMode": [
+    "price"
+  ]
+}

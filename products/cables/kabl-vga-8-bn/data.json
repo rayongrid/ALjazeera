@@ -1,0 +1,24 @@
+{
+  "name": "كابل VGA 8 بن",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل VGA 8 بن — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "VGA 8PIN"
+    }
+  ],
+  "keywords": "8pin vga كابل vga 8 بن كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 132,
+  "legacyId": 132,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

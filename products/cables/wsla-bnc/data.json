@@ -1,0 +1,20 @@
+{
+  "name": "وصلة BNC",
+  "brand": "",
+  "currency": "EGP",
+  "description": "وصلة BNC — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "BNC"
+    }
+  ],
+  "keywords": "bnc أصناف تانية اكسسوار ملحق accessory مركز الجزيرة وصلة bnc",
+  "order": 166,
+  "legacyId": 166,
+  "inStock": true,
+  "price": 8,
+  "priceMode": [
+    "price"
+  ]
+}

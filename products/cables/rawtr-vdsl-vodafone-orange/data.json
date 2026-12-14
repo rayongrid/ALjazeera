@@ -1,0 +1,20 @@
+{
+  "name": "راوتر VDSL Vodafone/Orange",
+  "brand": "",
+  "currency": "EGP",
+  "description": "راوتر VDSL Vodafone/Orange — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "ROTER_VDSL_VODAFONE_ORANGE"
+    }
+  ],
+  "keywords": "orange roter vdsl vodafone أصناف تانية اكسسوار ملحق accessory راوتر vdsl vodafone/orange مركز الجزيرة",
+  "order": 173,
+  "legacyId": 173,
+  "inStock": true,
+  "price": 400,
+  "priceMode": [
+    "price"
+  ]
+}

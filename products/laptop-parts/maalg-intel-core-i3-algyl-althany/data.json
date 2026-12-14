@@ -1,0 +1,20 @@
+{
+  "name": "معالج Intel Core i3 الجيل الثاني",
+  "brand": "",
+  "currency": "EGP",
+  "description": "معالج Intel Core i3 الجيل الثاني — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CPU I3TH2"
+    }
+  ],
+  "keywords": "cpu i3th2 أصناف تانية اكسسوار ملحق accessory مركز الجزيرة معالج intel core i3 الجيل الثاني",
+  "order": 190,
+  "legacyId": 190,
+  "inStock": true,
+  "price": 250,
+  "priceMode": [
+    "price"
+  ]
+}

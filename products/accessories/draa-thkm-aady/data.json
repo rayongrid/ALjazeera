@@ -1,0 +1,20 @@
+{
+  "name": "دراع تحكم عادي",
+  "brand": "",
+  "currency": "EGP",
+  "description": "دراع تحكم عادي — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "GAMEPAD_NORMAL"
+    }
+  ],
+  "keywords": "gamepad normal أصناف تانية اكسسوار ملحق accessory دراع تحكم عادي مركز الجزيرة",
+  "order": 57,
+  "legacyId": 57,
+  "inStock": true,
+  "price": 140,
+  "priceMode": [
+    "price"
+  ]
+}

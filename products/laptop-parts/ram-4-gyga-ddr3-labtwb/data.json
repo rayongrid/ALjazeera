@@ -1,0 +1,24 @@
+{
+  "name": "رام 4 جيجا DDR3 لابتوب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "رام 4 جيجا DDR3 لابتوب — رامات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رامات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "RAM 4GB DDR3 LAP"
+    }
+  ],
+  "keywords": "4gb ddr3 lap ram رام 4 جيجا ddr3 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
+  "order": 203,
+  "legacyId": 203,
+  "inStock": true,
+  "price": 400,
+  "priceMode": [
+    "price"
+  ]
+}

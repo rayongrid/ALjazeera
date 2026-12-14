@@ -1,0 +1,28 @@
+{
+  "name": "سبيكر KISONLI V410",
+  "brand": "Kisonli",
+  "currency": "EGP",
+  "description": "سبيكر KISONLI V410 — سبيكر وصوتيات من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Kisonli"
+    },
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SPEAKER KISONLI V410"
+    }
+  ],
+  "keywords": "kisonli speaker v410 سبيكر kisonli v410 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
+  "order": 41,
+  "legacyId": 41,
+  "inStock": true,
+  "price": 175,
+  "priceMode": [
+    "price"
+  ]
+}

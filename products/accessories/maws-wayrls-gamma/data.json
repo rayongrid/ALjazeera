@@ -1,0 +1,28 @@
+{
+  "name": "ماوس وايرلس GAMMA",
+  "brand": "Gamma",
+  "currency": "EGP",
+  "description": "ماوس وايرلس GAMMA — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Gamma"
+    },
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "MOUSE WIRELESS GAMMA"
+    }
+  ],
+  "keywords": "gamma mouse wireless ماوس ماوس ماوسات فأرة مؤشر mouse mice ماوس وايرلس gamma مركز الجزيرة",
+  "order": 29,
+  "legacyId": 29,
+  "inStock": true,
+  "price": 75,
+  "priceMode": [
+    "price"
+  ]
+}

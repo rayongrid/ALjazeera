@@ -1,0 +1,24 @@
+{
+  "name": "كابل توصيل هارد HP/DELL",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل توصيل هارد HP/DELL — هاردات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "هاردات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HDD Connector Cable HP_DELL"
+    }
+  ],
+  "keywords": "cable connector dell hdd hp كابل توصيل هارد hp/dell مركز الجزيرة هارد تخزين hdd hard disk هاردات",
+  "order": 220,
+  "legacyId": 220,
+  "inStock": true,
+  "price": 300,
+  "priceMode": [
+    "price"
+  ]
+}

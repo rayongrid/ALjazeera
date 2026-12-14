@@ -1,0 +1,24 @@
+{
+  "name": "سبيكر GAMMA GT410",
+  "brand": "Gamma",
+  "currency": "EGP",
+  "description": "سبيكر GAMMA GT410 — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Gamma"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SUP GAMMA GT410"
+    }
+  ],
+  "keywords": "gamma gt410 sup أصناف تانية اكسسوار ملحق accessory سبيكر gamma gt410 مركز الجزيرة",
+  "order": 79,
+  "legacyId": 79,
+  "inStock": true,
+  "price": 600,
+  "priceMode": [
+    "price"
+  ]
+}

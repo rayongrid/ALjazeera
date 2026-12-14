@@ -1,0 +1,24 @@
+{
+  "name": "كابل محول صوت",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل محول صوت — كابلات وتوصيلات من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "Audio-Converter-Cable"
+    }
+  ],
+  "keywords": "audio-converter-cable كابل محول صوت كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
+  "order": 155,
+  "legacyId": 155,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

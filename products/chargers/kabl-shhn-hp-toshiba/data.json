@@ -1,0 +1,28 @@
+{
+  "name": "كابل شحن HP TOSHIBA",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "كابل شحن HP TOSHIBA — كابلات وتوصيلات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE CHARGE HP TOSHIBA"
+    }
+  ],
+  "keywords": "cable charge hp toshiba كابل شحن hp toshiba كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
+  "order": 123,
+  "legacyId": 123,
+  "inStock": true,
+  "price": 100,
+  "priceMode": [
+    "price"
+  ]
+}

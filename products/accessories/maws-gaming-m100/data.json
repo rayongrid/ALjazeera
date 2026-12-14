@@ -1,0 +1,24 @@
+{
+  "name": "ماوس GAMING M100",
+  "brand": "",
+  "currency": "EGP",
+  "description": "ماوس GAMING M100 — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "MOUSE GAMING M100"
+    }
+  ],
+  "keywords": "gaming m100 mouse ماوس ماوس gaming m100 ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
+  "order": 27,
+  "legacyId": 27,
+  "inStock": true,
+  "price": 75,
+  "priceMode": [
+    "price"
+  ]
+}

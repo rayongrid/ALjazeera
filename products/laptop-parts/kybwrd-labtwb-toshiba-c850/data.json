@@ -1,0 +1,24 @@
+{
+  "name": "كيبورد لابتوب TOSHIBA C850",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كيبورد لابتوب TOSHIBA C850 — كيبورد من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB TOSHIBA C850"
+    }
+  ],
+  "keywords": "c850 kb toshiba كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب toshiba c850 مركز الجزيرة",
+  "order": 211,
+  "legacyId": 211,
+  "inStock": true,
+  "price": 475,
+  "priceMode": [
+    "price"
+  ]
+}

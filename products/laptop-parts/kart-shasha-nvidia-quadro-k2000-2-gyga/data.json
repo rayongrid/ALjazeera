@@ -1,0 +1,24 @@
+{
+  "name": "كارت شاشة NVIDIA Quadro K2000 2 جيجا",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كارت شاشة NVIDIA Quadro K2000 2 جيجا — كابلات VGA من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "VGA 2GB NV QUADRO K2000"
+    }
+  ],
+  "keywords": "2gb k2000 nv quadro vga كابل vga شاشة توصيل كابلات VGA كارت شاشة nvidia quadro k2000 2 جيجا مركز الجزيرة",
+  "order": 233,
+  "legacyId": 233,
+  "inStock": true,
+  "price": 1900,
+  "priceMode": [
+    "price"
+  ]
+}

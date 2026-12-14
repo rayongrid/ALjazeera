@@ -1,0 +1,20 @@
+{
+  "name": "بلوتوث",
+  "brand": "",
+  "currency": "EGP",
+  "description": "بلوتوث — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "BLUETOOTH"
+    }
+  ],
+  "keywords": "bluetooth أصناف تانية اكسسوار ملحق accessory بلوتوث مركز الجزيرة",
+  "order": 169,
+  "legacyId": 169,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

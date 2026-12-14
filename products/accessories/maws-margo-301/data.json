@@ -1,0 +1,28 @@
+{
+  "name": "ماوس MARGO 301",
+  "brand": "Margo",
+  "currency": "EGP",
+  "description": "ماوس MARGO 301 — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Margo"
+    },
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "MOUSE MARGO 301"
+    }
+  ],
+  "keywords": "301 margo mouse ماوس ماوس margo 301 ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
+  "order": 26,
+  "legacyId": 26,
+  "inStock": true,
+  "price": 60,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "سبيكر SUB ZERO ZR 4800",
+  "brand": "",
+  "currency": "EGP",
+  "description": "سبيكر SUB ZERO ZR 4800 — سبيكر وصوتيات من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "سبيكر وصوتيات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "SUB ZERO ZR 4800"
+    }
+  ],
+  "keywords": "4800 sub zero zr سبيكر sub zero zr 4800 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
+  "order": 49,
+  "legacyId": 49,
+  "inStock": true,
+  "price": 800,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "كابل VGA جديد",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل VGA جديد — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE VGA NEW"
+    }
+  ],
+  "keywords": "cable new vga كابل vga جديد كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 127,
+  "legacyId": 127,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "رام 16 جيجا DDR4 لابتوب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "رام 16 جيجا DDR4 لابتوب — رامات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رامات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "RAM 16GB DDR4 LAP"
+    }
+  ],
+  "keywords": "16gb ddr4 lap ram رام 16 جيجا ddr4 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
+  "order": 206,
+  "legacyId": 206,
+  "inStock": true,
+  "price": 3000,
+  "priceMode": [
+    "price"
+  ]
+}

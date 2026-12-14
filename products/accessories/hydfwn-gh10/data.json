@@ -1,0 +1,20 @@
+{
+  "name": "هيدفون GH10",
+  "brand": "",
+  "currency": "EGP",
+  "description": "هيدفون GH10 — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HEADPHONE GH10"
+    }
+  ],
+  "keywords": "gh10 headphone أصناف تانية اكسسوار ملحق accessory مركز الجزيرة هيدفون gh10",
+  "order": 54,
+  "legacyId": 54,
+  "inStock": true,
+  "price": 250,
+  "priceMode": [
+    "price"
+  ]
+}

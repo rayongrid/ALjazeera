@@ -1,0 +1,20 @@
+{
+  "name": "مشغل أقراص CD",
+  "brand": "",
+  "currency": "EGP",
+  "description": "مشغل أقراص CD — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CD DRIVE"
+    }
+  ],
+  "keywords": "cd drive أصناف تانية اكسسوار ملحق accessory مركز الجزيرة مشغل أقراص cd",
+  "order": 194,
+  "legacyId": 194,
+  "inStock": true,
+  "price": 35,
+  "priceMode": [
+    "price"
+  ]
+}

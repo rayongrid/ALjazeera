@@ -1,0 +1,24 @@
+{
+  "name": "اكستندر VGA 60 متر",
+  "brand": "",
+  "currency": "EGP",
+  "description": "اكستندر VGA 60 متر — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "EXTENDER VGA 60M"
+    }
+  ],
+  "keywords": "60m extender vga اكستندر vga 60 متر كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 133,
+  "legacyId": 133,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

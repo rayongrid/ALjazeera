@@ -1,0 +1,28 @@
+{
+  "name": "كيبورد AULA GAMING F3057",
+  "brand": "AULA",
+  "currency": "EGP",
+  "description": "كيبورد AULA GAMING F3057 — كيبورد من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "AULA"
+    },
+    {
+      "label": "النوع",
+      "value": "كيبورد"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "KB AULA GAMING F3057"
+    }
+  ],
+  "keywords": "aula f3057 gaming kb كيبورد كيبورد aula gaming f3057 كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
+  "order": 37,
+  "legacyId": 37,
+  "inStock": true,
+  "price": 650,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "محول HP ENVY",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "محول HP ENVY — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CONVERTER HP ENVY"
+    }
+  ],
+  "keywords": "converter envy hp أصناف تانية اكسسوار ملحق accessory محول hp envy مركز الجزيرة",
+  "order": 195,
+  "legacyId": 195,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}

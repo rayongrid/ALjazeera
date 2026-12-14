@@ -1,0 +1,24 @@
+{
+  "name": "شاحن TOSHIBA جديد",
+  "brand": "",
+  "currency": "EGP",
+  "description": "شاحن TOSHIBA جديد — شواحن ومحولات من شواحن وباور في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "شواحن ومحولات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CHARGER TOSHIBA NEW"
+    }
+  ],
+  "keywords": "charger new toshiba شاحن toshiba جديد شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
+  "order": 103,
+  "legacyId": 103,
+  "inStock": true,
+  "price": 250,
+  "priceMode": [
+    "price"
+  ]
+}

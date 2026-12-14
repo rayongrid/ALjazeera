@@ -1,0 +1,24 @@
+{
+  "name": "HP H100 جيمنج",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "HP H100 جيمنج — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HP H100 Gaming"
+    }
+  ],
+  "keywords": "gaming h100 hp hp h100 جيمنج أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
+  "order": 66,
+  "legacyId": 66,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

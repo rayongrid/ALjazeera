@@ -1,0 +1,20 @@
+{
+  "name": "معالج Intel Core i5 الجيل الثاني",
+  "brand": "",
+  "currency": "EGP",
+  "description": "معالج Intel Core i5 الجيل الثاني — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CPU_CI5TH2"
+    }
+  ],
+  "keywords": "ci5th2 cpu أصناف تانية اكسسوار ملحق accessory مركز الجزيرة معالج intel core i5 الجيل الثاني",
+  "order": 193,
+  "legacyId": 193,
+  "inStock": true,
+  "price": 300,
+  "priceMode": [
+    "price"
+  ]
+}

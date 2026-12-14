@@ -1,0 +1,28 @@
+{
+  "name": "ماوس AULA GAMING S20",
+  "brand": "AULA",
+  "currency": "EGP",
+  "description": "ماوس AULA GAMING S20 — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "AULA"
+    },
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "MOUSE AULA GAMING S20"
+    }
+  ],
+  "keywords": "aula gaming mouse s20 ماوس ماوس aula gaming s20 ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
+  "order": 25,
+  "legacyId": 25,
+  "inStock": true,
+  "price": 200,
+  "priceMode": [
+    "price"
+  ]
+}

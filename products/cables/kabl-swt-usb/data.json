@@ -1,0 +1,24 @@
+{
+  "name": "كابل صوت USB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل صوت USB — كابلات وتوصيلات من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات وتوصيلات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE SOUND USB"
+    }
+  ],
+  "keywords": "cable sound usb كابل صوت usb كابل وصلة كابلات cable كابلات وتوصيلات مركز الجزيرة",
+  "order": 156,
+  "legacyId": 156,
+  "inStock": true,
+  "price": 50,
+  "priceMode": [
+    "price"
+  ]
+}

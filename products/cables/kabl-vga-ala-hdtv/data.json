@@ -1,0 +1,24 @@
+{
+  "name": "كابل VGA إلى HDTV",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل VGA إلى HDTV — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "VGA to HDTV"
+    }
+  ],
+  "keywords": "hdtv to vga كابل vga إلى hdtv كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 131,
+  "legacyId": 131,
+  "inStock": true,
+  "price": 170,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ماذر بورد GEN2",
+  "brand": "",
+  "currency": "EGP",
+  "description": "ماذر بورد GEN2 — من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "MB GEN2"
+    }
+  ],
+  "keywords": "gen2 mb أصناف تانية اكسسوار ملحق accessory ماذر بورد gen2 مركز الجزيرة",
+  "order": 189,
+  "legacyId": 189,
+  "inStock": true,
+  "price": 450,
+  "priceMode": [
+    "price"
+  ]
+}

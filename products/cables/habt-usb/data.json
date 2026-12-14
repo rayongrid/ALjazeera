@@ -1,0 +1,20 @@
+{
+  "name": "هابت USB",
+  "brand": "",
+  "currency": "EGP",
+  "description": "هابت USB — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "HUB USB"
+    }
+  ],
+  "keywords": "hub usb أصناف تانية اكسسوار ملحق accessory مركز الجزيرة هابت usb",
+  "order": 165,
+  "legacyId": 165,
+  "inStock": true,
+  "price": 120,
+  "priceMode": [
+    "price"
+  ]
+}

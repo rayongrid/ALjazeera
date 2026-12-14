@@ -1,0 +1,24 @@
+{
+  "name": "كابل HDMI إلى VGA",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل HDMI إلى VGA — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE HD TO VGA"
+    }
+  ],
+  "keywords": "cable hd to vga كابل hdmi إلى vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 128,
+  "legacyId": 128,
+  "inStock": true,
+  "price": 75,
+  "priceMode": [
+    "price"
+  ]
+}

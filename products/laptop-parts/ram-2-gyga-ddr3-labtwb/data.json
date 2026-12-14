@@ -1,0 +1,24 @@
+{
+  "name": "رام 2 جيجا DDR3 لابتوب",
+  "brand": "",
+  "currency": "EGP",
+  "description": "رام 2 جيجا DDR3 لابتوب — رامات من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "رامات"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "RAM 2GB DDR3 LAP"
+    }
+  ],
+  "keywords": "2gb ddr3 lap ram رام 2 جيجا ddr3 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
+  "order": 204,
+  "legacyId": 204,
+  "inStock": true,
+  "price": 125,
+  "priceMode": [
+    "price"
+  ]
+}

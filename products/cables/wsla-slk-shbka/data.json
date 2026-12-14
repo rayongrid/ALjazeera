@@ -1,0 +1,20 @@
+{
+  "name": "وصلة سلك شبكة",
+  "brand": "",
+  "currency": "EGP",
+  "description": "وصلة سلك شبكة — من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CONNECTOR WIRE NETWORK"
+    }
+  ],
+  "keywords": "connector network wire أصناف تانية اكسسوار ملحق accessory مركز الجزيرة وصلة سلك شبكة",
+  "order": 168,
+  "legacyId": 168,
+  "inStock": true,
+  "price": 10,
+  "priceMode": [
+    "price"
+  ]
+}

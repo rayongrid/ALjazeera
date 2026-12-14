@@ -1,0 +1,28 @@
+{
+  "name": "بطارية لابتوب DELL Latitude 5570",
+  "brand": "DELL",
+  "currency": "EGP",
+  "description": "بطارية لابتوب DELL Latitude 5570 — بطاريات لابتوب من قطع غيار اللابتوب في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "DELL"
+    },
+    {
+      "label": "النوع",
+      "value": "بطاريات لابتوب"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "BT DELL LATUDI 5570"
+    }
+  ],
+  "keywords": "5570 bt dell latudi بطاريات لابتوب بطارية بطاريات لابتوب battery بطارية لابتوب dell latitude 5570 مركز الجزيرة",
+  "order": 230,
+  "legacyId": 230,
+  "inStock": true,
+  "price": 690,
+  "priceMode": [
+    "price"
+  ]
+}

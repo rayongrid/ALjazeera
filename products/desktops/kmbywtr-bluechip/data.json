@@ -1,0 +1,48 @@
+{
+  "name": "كمبيوتر BLUECHIP",
+  "brand": "Bluechip",
+  "currency": "EGP",
+  "description": "كمبيوتر BLUECHIP بمواصفات Core i7 (K) 6th Gen ورام 16 جيجا و128GB SSD. الجهاز كسر زيرو ويُفحص قبل التسليم، وعليه ضمان 3 شهور من الاستلام. متوفر في مركز الجزيرة للكمبيوتر، والسعر النهائي والتوفر يُؤكَّدان عبر واتساب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Bluechip"
+    },
+    {
+      "label": "المعالج",
+      "value": "Core i7 (K) 6th Gen"
+    },
+    {
+      "label": "الرام",
+      "value": "16GB RAM"
+    },
+    {
+      "label": "التخزين",
+      "value": "128GB SSD"
+    },
+    {
+      "label": "المواصفات",
+      "value": "4GB graphics"
+    },
+    {
+      "label": "الحالة",
+      "value": "كسر زيرو"
+    },
+    {
+      "label": "الضمان",
+      "value": "ضمان 3 شهور"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "BLUECHIP desktop"
+    }
+  ],
+  "keywords": "bluechip desktop ديسكتوب كمبيوتر كمبيوتر bluechip مركز الجزيرة",
+  "order": 18,
+  "legacyId": 18,
+  "inStock": true,
+  "price": 16750,
+  "priceMode": [
+    "price"
+  ]
+}

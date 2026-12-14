@@ -1,0 +1,20 @@
+{
+  "name": "ستاند لابتوب معدني",
+  "brand": "",
+  "currency": "EGP",
+  "description": "ستاند لابتوب معدني — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "STAND LAP METAL"
+    }
+  ],
+  "keywords": "lap metal stand أصناف تانية اكسسوار ملحق accessory ستاند لابتوب معدني مركز الجزيرة",
+  "order": 58,
+  "legacyId": 58,
+  "inStock": true,
+  "price": 120,
+  "priceMode": [
+    "price"
+  ]
+}

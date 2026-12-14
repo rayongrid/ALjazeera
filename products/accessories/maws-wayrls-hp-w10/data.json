@@ -1,0 +1,28 @@
+{
+  "name": "ماوس وايرلس HP W10",
+  "brand": "HP",
+  "currency": "EGP",
+  "description": "ماوس وايرلس HP W10 — ماوس من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "HP"
+    },
+    {
+      "label": "النوع",
+      "value": "ماوس"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "MOUSE WIRELESS HP W10"
+    }
+  ],
+  "keywords": "hp mouse w10 wireless ماوس ماوس ماوسات فأرة مؤشر mouse mice ماوس وايرلس hp w10 مركز الجزيرة",
+  "order": 28,
+  "legacyId": 28,
+  "inStock": true,
+  "price": 125,
+  "priceMode": [
+    "price"
+  ]
+}

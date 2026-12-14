@@ -1,0 +1,24 @@
+{
+  "name": "هيدسيت جيمنج POINT PT-05",
+  "brand": "Point",
+  "currency": "EGP",
+  "description": "هيدسيت جيمنج POINT PT-05 — من ملحقات الكمبيوتر في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "الماركة",
+      "value": "Point"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "POINTGAMINGHEADSETPT-05"
+    }
+  ],
+  "keywords": "point pointgamingheadsetpt-05 أصناف تانية اكسسوار ملحق accessory مركز الجزيرة هيدسيت جيمنج point pt-05",
+  "order": 50,
+  "legacyId": 50,
+  "inStock": true,
+  "price": 500,
+  "priceMode": [
+    "price"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "كابل DisplayPort إلى VGA",
+  "brand": "",
+  "currency": "EGP",
+  "description": "كابل DisplayPort إلى VGA — كابلات VGA من كابلات وشبكات في مركز الجزيرة للكمبيوتر. السعر النهائي والتوفر يُؤكَّدان عبر واتساب قبل إتمام الطلب.",
+  "specs": [
+    {
+      "label": "النوع",
+      "value": "كابلات VGA"
+    },
+    {
+      "label": "الاسم في الكتالوج",
+      "value": "CABLE DISPLAY TO VGA"
+    }
+  ],
+  "keywords": "cable display to vga كابل displayport إلى vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
+  "order": 129,
+  "legacyId": 129,
+  "inStock": true,
+  "price": 150,
+  "priceMode": [
+    "price"
+  ]
+}
