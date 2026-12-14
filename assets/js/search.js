@@ -28,7 +28,11 @@
     'asus': 'اسوس ايسوس', 'acer': 'ايسر', 'msi': 'ام اس اي', 'apple': 'ابل', 'xiaomi': 'شاومي',
     'huawei': 'هواوي', 'tp-link': 'تي بي لينك', 'tplink': 'تي بي لينك', 'razer': 'ريزر', 'corsair': 'كورسير',
     'hyperx': 'هايبر اكس', 'micronics': 'مايكرونيكس', 'intel': 'انتل', 'amd': 'ايه ام دي', 'nvidia': 'انفيديا',
-    'crucial': 'كروشال', 'adata': 'ايداتا', 'transcend': 'ترانسيند', 'toshiba': 'توشيبا', 'belkin': 'بيلكن'
+    'crucial': 'كروشال', 'adata': 'ايداتا', 'transcend': 'ترانسيند', 'toshiba': 'توشيبا', 'belkin': 'بيلكن',
+    'aula': 'اولا', 'kisonli': 'كيسونلي', 'gamma': 'جاما', 'akai': 'اكاي', 'margo': 'مارجو', 'point': 'بوينت',
+    'bluechip': 'بلو شيب', 'syble': 'سايبال', 'fantech': 'فانتك', 'joyroom': 'جو روم', 'moxom': 'موكسوم',
+    'oraimo': 'اوريمو', 'hikvision': 'هايك فيجن', 'dahua': 'داهوا', 'meetion': 'ميتيون', 'genius': 'جينيوس',
+    'redragon': 'ريدراجون ريد دراجون', 'kisonli ': 'كيسونلي'
   };
 
   // [كلمة في الاسم, مرادفات تتضاف للبحث, هاشتاج]
@@ -70,12 +74,12 @@
     products.forEach(function (p) {
       var c = catBy[p.category] || { name: '', keywords: '' };
       var n = norm(p.name);
-      var t = [p.name, p.brand, alias[norm(p.brand)] || '', c.name, c.keywords, p.keywords || '', 'اصلي original'];
+      var t = [p.name, p.brand, alias[norm(p.brand)] || '', c.name, p.keywords || '', 'اصلي original'];
       var ht = [];
-      if (p.brand) ht.push(p.brand);
+      if (p.brand) ht.push(p.brand.replace(/ /g, '_'));
       if (c.name) ht.push(c.name.replace(/ /g, '_'));
       KW.forEach(function (k) {
-        if (n.indexOf(norm(k[0])) > -1) { t.push(k[1]); if (ht.indexOf(k[2]) < 0) ht.push(k[2]); }
+        if (n.indexOf(norm(k[0])) > -1) { t.push(k[1]); t.push(k[0]); var tg = k[0].replace(/ /g, '_'); if (ht.indexOf(tg) < 0) ht.push(tg); }
       });
       var b = p.badgeKind;
       if (b === 'new') t.push('جديد new وصل حديثا');
