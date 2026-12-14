@@ -145,13 +145,6 @@
         "enabled": true
       },
       {
-        "id": "games",
-        "type": "category",
-        "value": "games",
-        "title": "الألعاب",
-        "enabled": true
-      },
-      {
         "id": "rand",
         "type": "random",
         "title": "اقتراحات لك",
