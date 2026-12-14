@@ -1,6 +1,6 @@
 {
-  "rev": "cbbc336c2b24",
-  "generatedAt": "2026-12-14T22:52:36.276Z",
+  "rev": "279f57b978e4",
+  "generatedAt": "2026-12-14T23:11:18.642Z",
   "categories": [
     {
       "slug": "laptops",
@@ -76,7 +76,7 @@
           ],
           "order": 17,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.892Z"
+          "updatedAt": "2026-12-14T23:11:18.407Z"
         },
         {
           "id": "laptops/hp-650-g3",
@@ -141,7 +141,7 @@
           ],
           "order": 16,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.891Z"
+          "updatedAt": "2026-12-14T23:11:18.407Z"
         },
         {
           "id": "laptops/dell-5490",
@@ -206,7 +206,7 @@
           ],
           "order": 15,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.891Z"
+          "updatedAt": "2026-12-14T23:11:18.406Z"
         },
         {
           "id": "laptops/dell-5400",
@@ -271,7 +271,7 @@
           ],
           "order": 14,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.890Z"
+          "updatedAt": "2026-12-14T23:11:18.406Z"
         },
         {
           "id": "laptops/hp-645-g4",
@@ -337,7 +337,7 @@
           ],
           "order": 13,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.888Z"
+          "updatedAt": "2026-12-14T23:11:18.406Z"
         },
         {
           "id": "laptops/dell-5500",
@@ -402,7 +402,7 @@
           ],
           "order": 12,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.888Z"
+          "updatedAt": "2026-12-14T23:11:18.406Z"
         },
         {
           "id": "laptops/hp-elitebook-745-g6",
@@ -467,7 +467,7 @@
           ],
           "order": 11,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.887Z"
+          "updatedAt": "2026-12-14T23:11:18.405Z"
         },
         {
           "id": "laptops/dell-5500-touch",
@@ -536,7 +536,7 @@
           ],
           "order": 10,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.886Z"
+          "updatedAt": "2026-12-14T23:11:18.405Z"
         },
         {
           "id": "laptops/dell-7390-x360",
@@ -601,7 +601,7 @@
           ],
           "order": 9,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.886Z"
+          "updatedAt": "2026-12-14T23:11:18.405Z"
         },
         {
           "id": "laptops/dell-5511",
@@ -666,7 +666,7 @@
           ],
           "order": 8,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.885Z"
+          "updatedAt": "2026-12-14T23:11:18.405Z"
         },
         {
           "id": "laptops/hp-450-g6",
@@ -731,7 +731,7 @@
           ],
           "order": 7,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.884Z"
+          "updatedAt": "2026-12-14T23:11:18.404Z"
         },
         {
           "id": "laptops/hp-850-g6",
@@ -796,7 +796,7 @@
           ],
           "order": 6,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.884Z"
+          "updatedAt": "2026-12-14T23:11:18.404Z"
         },
         {
           "id": "laptops/hp-elitebook-845-g7-ryzen-3",
@@ -862,7 +862,7 @@
           ],
           "order": 5,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.882Z"
+          "updatedAt": "2026-12-14T23:11:18.403Z"
         },
         {
           "id": "laptops/dell-latitude-5310",
@@ -927,7 +927,7 @@
           ],
           "order": 4,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.882Z"
+          "updatedAt": "2026-12-14T23:11:18.403Z"
         },
         {
           "id": "laptops/hp-zbook-g3",
@@ -996,7 +996,7 @@
           ],
           "order": 3,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.881Z"
+          "updatedAt": "2026-12-14T23:11:18.403Z"
         },
         {
           "id": "laptops/hp-845-g8",
@@ -1061,7 +1061,7 @@
           ],
           "order": 2,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.880Z"
+          "updatedAt": "2026-12-14T23:11:18.402Z"
         },
         {
           "id": "laptops/hp-elitebook-855-g8",
@@ -1126,7 +1126,7 @@
           ],
           "order": 1,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.880Z"
+          "updatedAt": "2026-12-14T23:11:18.402Z"
         }
       ]
     },
@@ -1200,7 +1200,7 @@
           ],
           "order": 23,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.896Z"
+          "updatedAt": "2026-12-14T23:11:18.408Z"
         },
         {
           "id": "desktops/hp-600-800-400-g2-d",
@@ -1261,7 +1261,7 @@
           ],
           "order": 22,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.895Z"
+          "updatedAt": "2026-12-14T23:11:18.408Z"
         },
         {
           "id": "desktops/hp-600-g1-twr",
@@ -1322,7 +1322,7 @@
           ],
           "order": 21,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.895Z"
+          "updatedAt": "2026-12-14T23:11:18.408Z"
         },
         {
           "id": "desktops/hp-800-g2-twr",
@@ -1383,7 +1383,7 @@
           ],
           "order": 20,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.894Z"
+          "updatedAt": "2026-12-14T23:11:18.407Z"
         },
         {
           "id": "desktops/hp-z240-t",
@@ -1444,7 +1444,7 @@
           ],
           "order": 19,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.893Z"
+          "updatedAt": "2026-12-14T23:11:18.407Z"
         },
         {
           "id": "desktops/bluechip-desktop",
@@ -1507,7 +1507,7 @@
           "images": [],
           "order": 18,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.893Z"
+          "updatedAt": "2026-12-14T23:11:18.407Z"
         }
       ]
     },
@@ -1559,7 +1559,7 @@
           "images": [],
           "order": 79,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.908Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "accessories/sup-zero-5-zr5500",
@@ -1594,7 +1594,7 @@
           "images": [],
           "order": 78,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.908Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "accessories/sup-zero-5inch-5800-bt",
@@ -1625,11 +1625,13 @@
           "stock": null,
           "keywords": "5800 5inch bt sup zero أصناف تانية اكسسوار ملحق accessory سبيكر sup zero 5 بوصة 5800 بلوتوث مركز الجزيرة",
           "legacyId": 77,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/sup-zero-5inch-5800-bt/img1.jpg",
+          "images": [
+            "products/accessories/sup-zero-5inch-5800-bt/img1.jpg"
+          ],
           "order": 77,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.908Z"
+          "updatedAt": "2026-12-14T23:11:18.415Z"
         },
         {
           "id": "accessories/pad-mouse-normal-f3",
@@ -1664,7 +1666,7 @@
           "images": [],
           "order": 76,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.908Z"
+          "updatedAt": "2026-12-14T23:11:18.415Z"
         },
         {
           "id": "accessories/akai-oil",
@@ -1703,7 +1705,7 @@
           "images": [],
           "order": 75,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.908Z"
+          "updatedAt": "2026-12-14T23:11:18.415Z"
         },
         {
           "id": "accessories/gamepad-playstation-4",
@@ -1734,11 +1736,13 @@
           "stock": null,
           "keywords": "gamepad playstion أصناف تانية اكسسوار ملحق accessory دراع تحكم playstation 4 مركز الجزيرة",
           "legacyId": 74,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/gamepad-playstation-4/img1.jpg",
+          "images": [
+            "products/accessories/gamepad-playstation-4/img1.jpg"
+          ],
           "order": 74,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.908Z"
+          "updatedAt": "2026-12-14T23:11:18.415Z"
         },
         {
           "id": "accessories/cashier-scaner-syble-6258",
@@ -1769,11 +1773,13 @@
           "stock": null,
           "keywords": "6258 casher scaner syble أصناف تانية اكسسوار ملحق accessory سكانر كاشير syble 6258 مركز الجزيرة",
           "legacyId": 73,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/cashier-scaner-syble-6258/img1.jpg",
+          "images": [
+            "products/accessories/cashier-scaner-syble-6258/img1.jpg"
+          ],
           "order": 73,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.907Z"
+          "updatedAt": "2026-12-14T23:11:18.415Z"
         },
         {
           "id": "accessories/aula-gaming-s606",
@@ -1804,11 +1810,13 @@
           "stock": null,
           "keywords": "aula aula gaming s606 gaming s606 أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
           "legacyId": 72,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/aula-gaming-s606/img1.jpg",
+          "images": [
+            "products/accessories/aula-gaming-s606/img1.jpg"
+          ],
           "order": 72,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.907Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/laptop-cooling-pad-gamma",
@@ -1847,7 +1855,7 @@
           "images": [],
           "order": 71,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.907Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/skins-lap-shfaf",
@@ -1882,7 +1890,7 @@
           "images": [],
           "order": 70,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.907Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/gamepad-normal-smile-black",
@@ -1917,7 +1925,7 @@
           "images": [],
           "order": 69,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.907Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/laptop-skin",
@@ -1952,7 +1960,7 @@
           "images": [],
           "order": 68,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.907Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/kybwrd-awrgynal-2",
@@ -1987,7 +1995,7 @@
           "images": [],
           "order": 67,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.906Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/hp-h100-gaming",
@@ -2022,11 +2030,13 @@
           "stock": null,
           "keywords": "gaming h100 hp hp h100 جيمنج أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
           "legacyId": 66,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/hp-h100-gaming/img1.jpg",
+          "images": [
+            "products/accessories/hp-h100-gaming/img1.jpg"
+          ],
           "order": 66,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.906Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/mic",
@@ -2061,7 +2071,7 @@
           "images": [],
           "order": 65,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.906Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/paper-7-9cm",
@@ -2096,7 +2106,7 @@
           "images": [],
           "order": 64,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.906Z"
+          "updatedAt": "2026-12-14T23:11:18.414Z"
         },
         {
           "id": "accessories/cooler-big-injection",
@@ -2131,7 +2141,7 @@
           "images": [],
           "order": 63,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.906Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/pad-mouse-wolf",
@@ -2166,7 +2176,7 @@
           "images": [],
           "order": 62,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.906Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/pad-mouse-gaming-30-80",
@@ -2201,7 +2211,7 @@
           "images": [],
           "order": 61,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.905Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/pad-mouse-normal",
@@ -2236,7 +2246,7 @@
           "images": [],
           "order": 60,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.905Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/sticker-leather-keyboard-black",
@@ -2271,7 +2281,7 @@
           "images": [],
           "order": 59,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.905Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/stand-lap-metal",
@@ -2306,7 +2316,7 @@
           "images": [],
           "order": 58,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.905Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/gamepad-normal",
@@ -2341,7 +2351,7 @@
           "images": [],
           "order": 57,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.905Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/gamepad-vibration",
@@ -2376,7 +2386,7 @@
           "images": [],
           "order": 56,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.905Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/gamepad-turbo-pointpt600d",
@@ -2411,7 +2421,7 @@
           "images": [],
           "order": 55,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.904Z"
+          "updatedAt": "2026-12-14T23:11:18.413Z"
         },
         {
           "id": "accessories/headphone-gh10",
@@ -2442,11 +2452,13 @@
           "stock": null,
           "keywords": "gh10 headphone أصناف تانية اكسسوار ملحق accessory مركز الجزيرة هيدفون gh10",
           "legacyId": 54,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/headphone-gh10/img1.jpg",
+          "images": [
+            "products/accessories/headphone-gh10/img1.jpg"
+          ],
           "order": 54,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.904Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/foam",
@@ -2481,7 +2493,7 @@
           "images": [],
           "order": 53,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.904Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/cleaner-3-1-big",
@@ -2516,7 +2528,7 @@
           "images": [],
           "order": 52,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.904Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/akai",
@@ -2551,7 +2563,7 @@
           "images": [],
           "order": 51,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.904Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/pointgamingheadsetpt-05",
@@ -2590,7 +2602,7 @@
           "images": [],
           "order": 50,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.904Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/sub-zero-zr-4800",
@@ -2631,7 +2643,7 @@
           ],
           "order": 49,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.903Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/speaker-point-bt-pt1400",
@@ -2670,13 +2682,11 @@
           "stock": null,
           "keywords": "bt point pt1400 spk سبيكر point بلوتوث pt1400 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
           "legacyId": 48,
-          "image": "products/accessories/speaker-point-bt-pt1400/img1.jpg",
-          "images": [
-            "products/accessories/speaker-point-bt-pt1400/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 48,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.903Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/sub-zero-zr-4810",
@@ -2717,7 +2727,7 @@
           ],
           "order": 47,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.903Z"
+          "updatedAt": "2026-12-14T23:11:18.412Z"
         },
         {
           "id": "accessories/sub-zero-6-inch-6500-bl-led",
@@ -2758,7 +2768,7 @@
           ],
           "order": 46,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.903Z"
+          "updatedAt": "2026-12-14T23:11:18.411Z"
         },
         {
           "id": "accessories/speaker-hp-original",
@@ -2797,13 +2807,11 @@
           "stock": null,
           "keywords": "hp orignal spk سبيكر hp أصلي سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
           "legacyId": 45,
-          "image": "products/accessories/speaker-hp-original/img1.jpg",
-          "images": [
-            "products/accessories/speaker-hp-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 45,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.902Z"
+          "updatedAt": "2026-12-14T23:11:18.411Z"
         },
         {
           "id": "accessories/speaker-hp-8570p",
@@ -2842,13 +2850,11 @@
           "stock": null,
           "keywords": "8570p hp spk سبيكر سماعة صوتيات speaker sound سبيكر لابتوب hp 8570p سبيكر وصوتيات مركز الجزيرة",
           "legacyId": 44,
-          "image": "products/accessories/speaker-hp-8570p/img1.jpg",
-          "images": [
-            "products/accessories/speaker-hp-8570p/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 44,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.902Z"
+          "updatedAt": "2026-12-14T23:11:18.411Z"
         },
         {
           "id": "accessories/speaker-crash-usb-x5",
@@ -2889,7 +2895,7 @@
           ],
           "order": 43,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.902Z"
+          "updatedAt": "2026-12-14T23:11:18.411Z"
         },
         {
           "id": "accessories/speaker-vovo",
@@ -2928,13 +2934,11 @@
           "stock": null,
           "keywords": "speaker vovo سبيكر vovo سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
           "legacyId": 42,
-          "image": "products/accessories/speaker-vovo/img1.jpg",
-          "images": [
-            "products/accessories/speaker-vovo/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 42,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.902Z"
+          "updatedAt": "2026-12-14T23:11:18.411Z"
         },
         {
           "id": "accessories/speaker-kisonli-v410",
@@ -2979,7 +2983,7 @@
           ],
           "order": 41,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.901Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/speaker-point-pt-610",
@@ -3014,13 +3018,11 @@
           "stock": null,
           "keywords": "point pt-610 speaker سبيكر point pt-610 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
           "legacyId": 40,
-          "image": "products/accessories/speaker-point-pt-610/img1.jpg",
-          "images": [
-            "products/accessories/speaker-point-pt-610/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 40,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.901Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/speaker-smile-bt-mic-b003",
@@ -3055,13 +3057,11 @@
           "stock": null,
           "keywords": "b003 bt mic smile speaker سبيكر smile بلوتوث بمايك b003 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
           "legacyId": 39,
-          "image": "products/accessories/speaker-smile-bt-mic-b003/img1.jpg",
-          "images": [
-            "products/accessories/speaker-smile-bt-mic-b003/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 39,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.900Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/keyboard-wireless-pt-704",
@@ -3096,13 +3096,11 @@
           "stock": null,
           "keywords": "kb pt-704 wirless كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد وايرلس pt-704 مركز الجزيرة",
           "legacyId": 38,
-          "image": "products/accessories/keyboard-wireless-pt-704/img1.jpg",
-          "images": [
-            "products/accessories/keyboard-wireless-pt-704/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 38,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.900Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/keyboard-aula-gaming-f3057",
@@ -3141,13 +3139,11 @@
           "stock": null,
           "keywords": "aula f3057 gaming kb كيبورد كيبورد aula gaming f3057 كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
           "legacyId": 37,
-          "image": "products/accessories/keyboard-aula-gaming-f3057/img1.jpg",
-          "images": [
-            "products/accessories/keyboard-aula-gaming-f3057/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 37,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.900Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/keyboard-gaming-original",
@@ -3182,13 +3178,11 @@
           "stock": null,
           "keywords": "gaming kb orignal كيبورد كيبورد جيمنج أصلي كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
           "legacyId": 36,
-          "image": "products/accessories/keyboard-gaming-original/img1.jpg",
-          "images": [
-            "products/accessories/keyboard-gaming-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 36,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.899Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/keyboard-original",
@@ -3223,13 +3217,11 @@
           "stock": null,
           "keywords": "kb orignal كيبورد كيبورد أصلي كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
           "legacyId": 35,
-          "image": "products/accessories/keyboard-original/img1.jpg",
-          "images": [
-            "products/accessories/keyboard-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 35,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.899Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/keyboard-mini",
@@ -3264,13 +3256,11 @@
           "stock": null,
           "keywords": "kb mini كيبورد كيبورد mini كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
           "legacyId": 34,
-          "image": "products/accessories/keyboard-mini/img1.jpg",
-          "images": [
-            "products/accessories/keyboard-mini/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 34,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.899Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/keyboard-pt-70",
@@ -3305,13 +3295,11 @@
           "stock": null,
           "keywords": "kb pt-70 كيبورد كيبورد pt-70 كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
           "legacyId": 33,
-          "image": "products/accessories/keyboard-pt-70/img1.jpg",
-          "images": [
-            "products/accessories/keyboard-pt-70/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 33,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.899Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/keyboard-star",
@@ -3350,13 +3338,11 @@
           "stock": null,
           "keywords": "kb kb star star كيبورد كيبورد star كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
           "legacyId": 32,
-          "image": "products/accessories/keyboard-star/img1.jpg",
-          "images": [
-            "products/accessories/keyboard-star/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 32,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.898Z"
+          "updatedAt": "2026-12-14T23:11:18.410Z"
         },
         {
           "id": "accessories/mouse-wireless-m256",
@@ -3395,7 +3381,7 @@
           "images": [],
           "order": 31,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.898Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         },
         {
           "id": "accessories/mouse-vertical-pt-x5-wireless",
@@ -3434,7 +3420,7 @@
           "images": [],
           "order": 30,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.898Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         },
         {
           "id": "accessories/mouse-wireless-gamma",
@@ -3477,7 +3463,7 @@
           "images": [],
           "order": 29,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.897Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         },
         {
           "id": "accessories/mouse-wireless-hp-w10",
@@ -3516,11 +3502,13 @@
           "stock": null,
           "keywords": "hp mouse w10 wireless ماوس ماوس ماوسات فأرة مؤشر mouse mice ماوس وايرلس hp w10 مركز الجزيرة",
           "legacyId": 28,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/mouse-wireless-hp-w10/img1.jpg",
+          "images": [
+            "products/accessories/mouse-wireless-hp-w10/img1.jpg"
+          ],
           "order": 28,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.897Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         },
         {
           "id": "accessories/mouse-gaming-m100",
@@ -3559,7 +3547,7 @@
           "images": [],
           "order": 27,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.897Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         },
         {
           "id": "accessories/mouse-margo-301",
@@ -3598,11 +3586,13 @@
           "stock": null,
           "keywords": "301 margo mouse ماوس ماوس margo 301 ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
           "legacyId": 26,
-          "image": null,
-          "images": [],
+          "image": "products/accessories/mouse-margo-301/img1.jpg",
+          "images": [
+            "products/accessories/mouse-margo-301/img1.jpg"
+          ],
           "order": 26,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.897Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         },
         {
           "id": "accessories/mouse-aula-gaming-s20",
@@ -3645,7 +3635,7 @@
           "images": [],
           "order": 25,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.897Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         },
         {
           "id": "accessories/mouse-original",
@@ -3684,7 +3674,7 @@
           "images": [],
           "order": 24,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.897Z"
+          "updatedAt": "2026-12-14T23:11:18.409Z"
         }
       ]
     },
@@ -3736,7 +3726,7 @@
           "images": [],
           "order": 101,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.915Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "storage/hdd-256gbssd-m2-tested",
@@ -3771,13 +3761,11 @@
           "stock": null,
           "keywords": "256gbssd-m2-tested SSD hdd- ssd هارد صلابة تخزين مركز الجزيرة هارد ssd 256 جيجا m.2 مجرب",
           "legacyId": 100,
-          "image": "products/storage/hdd-256gbssd-m2-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-256gbssd-m2-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 100,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.915Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "storage/hdd-128gbssd-m2-tested",
@@ -3812,13 +3800,11 @@
           "stock": null,
           "keywords": "128gbssd-m2-tested SSD hdd- ssd هارد صلابة تخزين مركز الجزيرة هارد ssd 128 جيجا m.2 مجرب",
           "legacyId": 99,
-          "image": "products/storage/hdd-128gbssd-m2-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-128gbssd-m2-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 99,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.915Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "storage/hdd-256gb-ssd-tested",
@@ -3853,13 +3839,11 @@
           "stock": null,
           "keywords": "256gb SSD hdd- ssd هارد صلابة تخزين ssd-tested مركز الجزيرة هارد ssd 256 جيجا مجرب",
           "legacyId": 98,
-          "image": "products/storage/hdd-256gb-ssd-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-256gb-ssd-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 98,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.914Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "storage/hdd-128gb-ssd-2-5-tested",
@@ -3894,13 +3878,11 @@
           "stock": null,
           "keywords": "-tested 128gb SSD hdd- ssd هارد صلابة تخزين ssd-2 مركز الجزيرة هارد ssd 128 جيجا 2.5 بوصة مجرب",
           "legacyId": 97,
-          "image": "products/storage/hdd-128gb-ssd-2-5-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-128gb-ssd-2-5-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 97,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.914Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "storage/hdd-160gb-pc",
@@ -3935,13 +3917,11 @@
           "stock": null,
           "keywords": "160gb hdd pc مركز الجزيرة هارد تخزين hdd hard disk هارد كمبيوتر 160 جيجا هاردات",
           "legacyId": 96,
-          "image": "products/storage/hdd-160gb-pc/img1.jpg",
-          "images": [
-            "products/storage/hdd-160gb-pc/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 96,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.913Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "storage/hdd-250gb",
@@ -3976,13 +3956,11 @@
           "stock": null,
           "keywords": "250gb hdd مركز الجزيرة هارد 250 جيجا هارد تخزين hdd hard disk هاردات",
           "legacyId": 95,
-          "image": "products/storage/hdd-250gb/img1.jpg",
-          "images": [
-            "products/storage/hdd-250gb/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 95,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.912Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/hdd-1tb-tested",
@@ -4017,13 +3995,11 @@
           "stock": null,
           "keywords": "1tb-tested hdd- مركز الجزيرة هارد 1 تيرا مجرب هارد تخزين hdd hard disk هاردات",
           "legacyId": 94,
-          "image": "products/storage/hdd-1tb-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-1tb-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 94,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.912Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/hdd-500gb-lap-tested",
@@ -4058,13 +4034,11 @@
           "stock": null,
           "keywords": "500gb-lap-tested hdd- مركز الجزيرة هارد تخزين hdd hard disk هارد لابتوب 500 جيجا مجرب هاردات",
           "legacyId": 93,
-          "image": "products/storage/hdd-500gb-lap-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-500gb-lap-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 93,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.912Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/hdd-320gb-lap-tested",
@@ -4099,13 +4073,11 @@
           "stock": null,
           "keywords": "-tested 320gb-lap hdd- مركز الجزيرة هارد تخزين hdd hard disk هارد لابتوب 320 جيجا مجرب هاردات",
           "legacyId": 92,
-          "image": "products/storage/hdd-320gb-lap-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-320gb-lap-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 92,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.912Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/hdd-500gb-tested",
@@ -4140,13 +4112,11 @@
           "stock": null,
           "keywords": "500gb-tested hdd- مركز الجزيرة هارد 500 جيجا مجرب هارد تخزين hdd hard disk هاردات",
           "legacyId": 91,
-          "image": "products/storage/hdd-500gb-tested/img1.jpg",
-          "images": [
-            "products/storage/hdd-500gb-tested/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 91,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.911Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/rack-hard-type-c",
@@ -4181,13 +4151,11 @@
           "stock": null,
           "keywords": "hard rack type راك هارد type-c مركز الجزيرة هارد خارجي راك case هاردات خارجية وراكات",
           "legacyId": 90,
-          "image": "products/storage/rack-hard-type-c/img1.jpg",
-          "images": [
-            "products/storage/rack-hard-type-c/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 90,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.911Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/rack-hdd-2-5-usb3-0-wd",
@@ -4226,13 +4194,11 @@
           "stock": null,
           "keywords": "hdd rack usb3 wd راك هارد 2.5 بوصة usb 3.0 wd مركز الجزيرة هارد خارجي راك case هاردات خارجية وراكات",
           "legacyId": 89,
-          "image": "products/storage/rack-hdd-2-5-usb3-0-wd/img1.jpg",
-          "images": [
-            "products/storage/rack-hdd-2-5-usb3-0-wd/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 89,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.910Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/usb-flash-8gb",
@@ -4267,7 +4233,7 @@
           "images": [],
           "order": 88,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.910Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/usb-flash-4gb",
@@ -4302,7 +4268,7 @@
           "images": [],
           "order": 87,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.910Z"
+          "updatedAt": "2026-12-14T23:11:18.417Z"
         },
         {
           "id": "storage/usb-flash-king-stone-128gb",
@@ -4333,11 +4299,13 @@
           "stock": null,
           "keywords": "usbf-king-stone-128gb أصناف تانية اكسسوار ملحق accessory فلاشة usb king-stone 128 جيجا مركز الجزيرة",
           "legacyId": 86,
-          "image": null,
-          "images": [],
+          "image": "products/storage/usb-flash-king-stone-128gb/img1.jpg",
+          "images": [
+            "products/storage/usb-flash-king-stone-128gb/img1.jpg"
+          ],
           "order": 86,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.910Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "storage/caddy-12-7mm",
@@ -4372,7 +4340,7 @@
           "images": [],
           "order": 85,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.909Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "storage/caddy-9-5mm",
@@ -4407,7 +4375,7 @@
           "images": [],
           "order": 84,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.909Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "storage/usb-flash-32gb",
@@ -4442,7 +4410,7 @@
           "images": [],
           "order": 83,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.909Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "storage/usb-flash-16gb",
@@ -4477,7 +4445,7 @@
           "images": [],
           "order": 82,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.909Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "storage/usb-flash-64gb",
@@ -4512,7 +4480,7 @@
           "images": [],
           "order": 81,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.909Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         },
         {
           "id": "storage/usb-flash-king-stone-64gb",
@@ -4547,7 +4515,7 @@
           "images": [],
           "order": 80,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.909Z"
+          "updatedAt": "2026-12-14T23:11:18.416Z"
         }
       ]
     },
@@ -4599,7 +4567,7 @@
           "images": [],
           "order": 125,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.921Z"
+          "updatedAt": "2026-12-14T23:11:18.421Z"
         },
         {
           "id": "chargers/cable-charge-acer-sony-samsun-lenovo",
@@ -4638,7 +4606,7 @@
           "images": [],
           "order": 124,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.921Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/cable-charge-hp-toshiba",
@@ -4681,7 +4649,7 @@
           "images": [],
           "order": 123,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.921Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/cable-power-lap-new",
@@ -4720,7 +4688,7 @@
           "images": [],
           "order": 122,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.920Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/cable-power-new",
@@ -4759,7 +4727,7 @@
           "images": [],
           "order": 121,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.920Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/cable-power-lap-original",
@@ -4798,7 +4766,7 @@
           "images": [],
           "order": 120,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.920Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/cable-power-original",
@@ -4837,7 +4805,7 @@
           "images": [],
           "order": 119,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.920Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/powersupply-hp7600",
@@ -4872,7 +4840,7 @@
           "images": [],
           "order": 118,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.920Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/powersupply-original-600-800-z240-t",
@@ -4907,7 +4875,7 @@
           "images": [],
           "order": 117,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.920Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/power-supply-original-500-600-700w",
@@ -4942,7 +4910,7 @@
           "images": [],
           "order": 116,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.919Z"
+          "updatedAt": "2026-12-14T23:11:18.420Z"
         },
         {
           "id": "chargers/power-hp7900",
@@ -4977,7 +4945,7 @@
           "images": [],
           "order": 115,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.918Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/dc-male",
@@ -5012,7 +4980,7 @@
           "images": [],
           "order": 114,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.918Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/electricity-4-port-1-5m-start",
@@ -5047,7 +5015,7 @@
           "images": [],
           "order": 113,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.918Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/powersupply-original",
@@ -5082,7 +5050,7 @@
           "images": [],
           "order": 112,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.918Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/powersupply-12v-10a",
@@ -5117,7 +5085,7 @@
           "images": [],
           "order": 111,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.918Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/powersupply12v-20apoint",
@@ -5152,7 +5120,7 @@
           "images": [],
           "order": 110,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.918Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/charger-dell-original",
@@ -5191,13 +5159,11 @@
           "stock": null,
           "keywords": "charger dell orignal شاحن dell أصلي شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
           "legacyId": 109,
-          "image": "products/chargers/charger-dell-original/img1.jpg",
-          "images": [
-            "products/chargers/charger-dell-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 109,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.917Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/charger-dell-tybe-c",
@@ -5236,13 +5202,11 @@
           "stock": null,
           "keywords": "charger dell tybe شاحن dell type-c شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
           "legacyId": 108,
-          "image": "products/chargers/charger-dell-tybe-c/img1.jpg",
-          "images": [
-            "products/chargers/charger-dell-tybe-c/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 108,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.917Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/adapter-12v-2a-original",
@@ -5277,13 +5241,11 @@
           "stock": null,
           "keywords": "12v 2a adapter orignal شاحن محول باور charger adapter شواحن ومحولات محول 12 فولت 2 أمبير أصلي مركز الجزيرة",
           "legacyId": 107,
-          "image": "products/chargers/adapter-12v-2a-original/img1.jpg",
-          "images": [
-            "products/chargers/adapter-12v-2a-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 107,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.917Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/charger-laptop-mtadd",
@@ -5318,13 +5280,11 @@
           "stock": null,
           "keywords": "charger laptop شاحن لابتوب متعدد شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
           "legacyId": 106,
-          "image": "products/chargers/charger-laptop-mtadd/img1.jpg",
-          "images": [
-            "products/chargers/charger-laptop-mtadd/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 106,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.917Z"
+          "updatedAt": "2026-12-14T23:11:18.419Z"
         },
         {
           "id": "chargers/charger-acer-samsung",
@@ -5359,13 +5319,11 @@
           "stock": null,
           "keywords": "acer charger samsung شاحن acer/samsung شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
           "legacyId": 105,
-          "image": "products/chargers/charger-acer-samsung/img1.jpg",
-          "images": [
-            "products/chargers/charger-acer-samsung/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 105,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.916Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "chargers/charger-hp-original",
@@ -5404,13 +5362,11 @@
           "stock": null,
           "keywords": "charger hp orignal شاحن hp أصلي شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
           "legacyId": 104,
-          "image": "products/chargers/charger-hp-original/img1.jpg",
-          "images": [
-            "products/chargers/charger-hp-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 104,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.916Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "chargers/charger-toshiba-new",
@@ -5445,13 +5401,11 @@
           "stock": null,
           "keywords": "charger new toshiba شاحن toshiba جديد شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
           "legacyId": 103,
-          "image": "products/chargers/charger-toshiba-new/img1.jpg",
-          "images": [
-            "products/chargers/charger-toshiba-new/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 103,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.916Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         },
         {
           "id": "chargers/adapter-12v-2a-new",
@@ -5486,13 +5440,11 @@
           "stock": null,
           "keywords": "12v 2a adapter new شاحن محول باور charger adapter شواحن ومحولات محول 12 فولت 2 أمبير جديد مركز الجزيرة",
           "legacyId": 102,
-          "image": "products/chargers/adapter-12v-2a-new/img1.jpg",
-          "images": [
-            "products/chargers/adapter-12v-2a-new/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 102,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.915Z"
+          "updatedAt": "2026-12-14T23:11:18.418Z"
         }
       ]
     },
@@ -5540,13 +5492,11 @@
           "stock": null,
           "keywords": "174 1m cable camera rj كابل كاميرا 1 متر rj 174 كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 176,
-          "image": "products/cables/1m-cable-camera-rj-174/img1.jpg",
-          "images": [
-            "products/cables/1m-cable-camera-rj-174/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 176,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.931Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/switsh-8port-nets",
@@ -5581,7 +5531,7 @@
           "images": [],
           "order": 175,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.931Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/tybe-c-to-hd",
@@ -5616,7 +5566,7 @@
           "images": [],
           "order": 174,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.931Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/roter-vdsl-vodafone-orange",
@@ -5651,7 +5601,7 @@
           "images": [],
           "order": 173,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.930Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/otg-phone",
@@ -5686,7 +5636,7 @@
           "images": [],
           "order": 172,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.930Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/ueb-extion-10m",
@@ -5721,7 +5671,7 @@
           "images": [],
           "order": 171,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.930Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/connecor-hd",
@@ -5756,7 +5706,7 @@
           "images": [],
           "order": 170,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.930Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/bluetooth",
@@ -5791,7 +5741,7 @@
           "images": [],
           "order": 169,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.930Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/connector-wire-network",
@@ -5826,7 +5776,7 @@
           "images": [],
           "order": 168,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.930Z"
+          "updatedAt": "2026-12-14T23:11:18.427Z"
         },
         {
           "id": "cables/roter-vdsl-we",
@@ -5861,7 +5811,7 @@
           "images": [],
           "order": 167,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.929Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/bnc",
@@ -5896,7 +5846,7 @@
           "images": [],
           "order": 166,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.929Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/hub-usb",
@@ -5931,7 +5881,7 @@
           "images": [],
           "order": 165,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.929Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/crimping-tool",
@@ -5966,7 +5916,7 @@
           "images": [],
           "order": 164,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.929Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/usb-hd-vedio-caputer",
@@ -6001,7 +5951,7 @@
           "images": [],
           "order": 163,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.929Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/splitter-hdmi-4-port",
@@ -6036,7 +5986,7 @@
           "images": [],
           "order": 162,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.929Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/net-splitter",
@@ -6071,7 +6021,7 @@
           "images": [],
           "order": 161,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.929Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/extender-hd30m",
@@ -6106,7 +6056,7 @@
           "images": [],
           "order": 160,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.928Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/cat6-1m",
@@ -6141,7 +6091,7 @@
           "images": [],
           "order": 159,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.928Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/cable-1m-original",
@@ -6180,7 +6130,7 @@
           "images": [],
           "order": 158,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.928Z"
+          "updatedAt": "2026-12-14T23:11:18.426Z"
         },
         {
           "id": "cables/lan-wf-pci-lap",
@@ -6219,7 +6169,7 @@
           "images": [],
           "order": 157,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.928Z"
+          "updatedAt": "2026-12-14T23:11:18.425Z"
         },
         {
           "id": "cables/cable-sound-usb",
@@ -6258,7 +6208,7 @@
           "images": [],
           "order": 156,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.928Z"
+          "updatedAt": "2026-12-14T23:11:18.425Z"
         },
         {
           "id": "cables/audio-converter-cable",
@@ -6297,7 +6247,7 @@
           "images": [],
           "order": 155,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.928Z"
+          "updatedAt": "2026-12-14T23:11:18.425Z"
         },
         {
           "id": "cables/cable-printer-5m",
@@ -6336,7 +6286,7 @@
           "images": [],
           "order": 154,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.928Z"
+          "updatedAt": "2026-12-14T23:11:18.425Z"
         },
         {
           "id": "cables/cable-hdmi-to-dvi",
@@ -6375,7 +6325,7 @@
           "images": [],
           "order": 153,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.927Z"
+          "updatedAt": "2026-12-14T23:11:18.425Z"
         },
         {
           "id": "cables/cable-hd-original",
@@ -6414,7 +6364,7 @@
           "images": [],
           "order": 152,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.927Z"
+          "updatedAt": "2026-12-14T23:11:18.425Z"
         },
         {
           "id": "cables/cat5-15-m",
@@ -6453,7 +6403,7 @@
           "images": [],
           "order": 151,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.927Z"
+          "updatedAt": "2026-12-14T23:11:18.424Z"
         },
         {
           "id": "cables/cat5-10-m",
@@ -6492,7 +6442,7 @@
           "images": [],
           "order": 150,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.926Z"
+          "updatedAt": "2026-12-14T23:11:18.424Z"
         },
         {
           "id": "cables/cable-audio-1-1",
@@ -6531,7 +6481,7 @@
           "images": [],
           "order": 149,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.926Z"
+          "updatedAt": "2026-12-14T23:11:18.424Z"
         },
         {
           "id": "cables/cable-aux-2-1",
@@ -6570,7 +6520,7 @@
           "images": [],
           "order": 148,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.926Z"
+          "updatedAt": "2026-12-14T23:11:18.424Z"
         },
         {
           "id": "cables/cable-telephone",
@@ -6609,7 +6559,7 @@
           "images": [],
           "order": 147,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.926Z"
+          "updatedAt": "2026-12-14T23:11:18.424Z"
         },
         {
           "id": "cables/cable-usb-extension-1-5m",
@@ -6648,7 +6598,7 @@
           "images": [],
           "order": 146,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.926Z"
+          "updatedAt": "2026-12-14T23:11:18.424Z"
         },
         {
           "id": "cables/lan-usb",
@@ -6687,7 +6637,7 @@
           "images": [],
           "order": 145,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.926Z"
+          "updatedAt": "2026-12-14T23:11:18.424Z"
         },
         {
           "id": "cables/lan-usb-wf-nano",
@@ -6726,7 +6676,7 @@
           "images": [],
           "order": 144,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.926Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/lan-usb-wf-pc-tv-max",
@@ -6765,7 +6715,7 @@
           "images": [],
           "order": 143,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.925Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/cat5-1m",
@@ -6804,7 +6754,7 @@
           "images": [],
           "order": 142,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.925Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/cable-usb-extension-3m",
@@ -6843,7 +6793,7 @@
           "images": [],
           "order": 141,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.925Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/cable-printer-3m",
@@ -6882,7 +6832,7 @@
           "images": [],
           "order": 140,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.925Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/cable-printer-1-5m-original",
@@ -6921,7 +6871,7 @@
           "images": [],
           "order": 139,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.925Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/cable-printer-1-5m",
@@ -6960,7 +6910,7 @@
           "images": [],
           "order": 138,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.924Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/cable-hd-5m",
@@ -6999,7 +6949,7 @@
           "images": [],
           "order": 137,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.924Z"
+          "updatedAt": "2026-12-14T23:11:18.423Z"
         },
         {
           "id": "cables/cable-hd-3m",
@@ -7038,7 +6988,7 @@
           "images": [],
           "order": 136,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.924Z"
+          "updatedAt": "2026-12-14T23:11:18.422Z"
         },
         {
           "id": "cables/cable-display-to-hd",
@@ -7077,7 +7027,7 @@
           "images": [],
           "order": 135,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.924Z"
+          "updatedAt": "2026-12-14T23:11:18.422Z"
         },
         {
           "id": "cables/cable-display-original",
@@ -7116,7 +7066,7 @@
           "images": [],
           "order": 134,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.924Z"
+          "updatedAt": "2026-12-14T23:11:18.422Z"
         },
         {
           "id": "cables/extender-vga-60m",
@@ -7151,13 +7101,11 @@
           "stock": null,
           "keywords": "60m extender vga اكستندر vga 60 متر كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 133,
-          "image": "products/cables/extender-vga-60m/img1.jpg",
-          "images": [
-            "products/cables/extender-vga-60m/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 133,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.924Z"
+          "updatedAt": "2026-12-14T23:11:18.422Z"
         },
         {
           "id": "cables/vga-8pin",
@@ -7192,13 +7140,11 @@
           "stock": null,
           "keywords": "8pin vga كابل vga 8 بن كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 132,
-          "image": "products/cables/vga-8pin/img1.jpg",
-          "images": [
-            "products/cables/vga-8pin/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 132,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.923Z"
+          "updatedAt": "2026-12-14T23:11:18.422Z"
         },
         {
           "id": "cables/vga-to-hdtv",
@@ -7233,13 +7179,11 @@
           "stock": null,
           "keywords": "hdtv to vga كابل vga إلى hdtv كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 131,
-          "image": "products/cables/vga-to-hdtv/img1.jpg",
-          "images": [
-            "products/cables/vga-to-hdtv/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 131,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.923Z"
+          "updatedAt": "2026-12-14T23:11:18.421Z"
         },
         {
           "id": "cables/cable-vga-5m-new",
@@ -7274,13 +7218,11 @@
           "stock": null,
           "keywords": "5m cable new vga كابل vga 5 متر جديد كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 130,
-          "image": "products/cables/cable-vga-5m-new/img1.jpg",
-          "images": [
-            "products/cables/cable-vga-5m-new/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 130,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.923Z"
+          "updatedAt": "2026-12-14T23:11:18.421Z"
         },
         {
           "id": "cables/cable-display-to-vga",
@@ -7315,13 +7257,11 @@
           "stock": null,
           "keywords": "cable display to vga كابل displayport إلى vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 129,
-          "image": "products/cables/cable-display-to-vga/img1.jpg",
-          "images": [
-            "products/cables/cable-display-to-vga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 129,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.923Z"
+          "updatedAt": "2026-12-14T23:11:18.421Z"
         },
         {
           "id": "cables/cable-hd-to-vga",
@@ -7356,13 +7296,11 @@
           "stock": null,
           "keywords": "cable hd to vga كابل hdmi إلى vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 128,
-          "image": "products/cables/cable-hd-to-vga/img1.jpg",
-          "images": [
-            "products/cables/cable-hd-to-vga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 128,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.922Z"
+          "updatedAt": "2026-12-14T23:11:18.421Z"
         },
         {
           "id": "cables/cable-vga-new",
@@ -7397,13 +7335,11 @@
           "stock": null,
           "keywords": "cable new vga كابل vga جديد كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 127,
-          "image": "products/cables/cable-vga-new/img1.jpg",
-          "images": [
-            "products/cables/cable-vga-new/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 127,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.922Z"
+          "updatedAt": "2026-12-14T23:11:18.421Z"
         },
         {
           "id": "cables/cable-vga-original",
@@ -7438,13 +7374,11 @@
           "stock": null,
           "keywords": "cable orignal vga كابل vga أصلي كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
           "legacyId": 126,
-          "image": "products/cables/cable-vga-original/img1.jpg",
-          "images": [
-            "products/cables/cable-vga-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 126,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.921Z"
+          "updatedAt": "2026-12-14T23:11:18.421Z"
         }
       ]
     },
@@ -7492,13 +7426,11 @@
           "stock": null,
           "keywords": "15 frameless nt screen slim small شاشات لابتوب شاشة لابتوب 15.6 بوصة سليم nt صغيرة بدون إطار شاشة لابتوب lcd display مركز الجزيرة",
           "legacyId": 187,
-          "image": "products/monitors/screen-15-6-slim-small-nt-frameless/img1.jpg",
-          "images": [
-            "products/monitors/screen-15-6-slim-small-nt-frameless/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 187,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.937Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "monitors/screen-15-6-slim-40pin-used-original",
@@ -7533,13 +7465,11 @@
           "stock": null,
           "keywords": "15 40pin orignal screen slim used شاشات لابتوب شاشة لابتوب 15.6 بوصة سليم 40 بن مستعملة/أصلية شاشة لابتوب lcd display مركز الجزيرة",
           "legacyId": 186,
-          "image": "products/monitors/screen-15-6-slim-40pin-used-original/img1.jpg",
-          "images": [
-            "products/monitors/screen-15-6-slim-40pin-used-original/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 186,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.937Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "monitors/screen-14-led-30pin",
@@ -7574,13 +7504,11 @@
           "stock": null,
           "keywords": "14 30pin led screen شاشات لابتوب شاشة لابتوب 14 بوصة led 30 بن شاشة لابتوب lcd display مركز الجزيرة",
           "legacyId": 185,
-          "image": "products/monitors/screen-14-led-30pin/img1.jpg",
-          "images": [
-            "products/monitors/screen-14-led-30pin/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 185,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.936Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "monitors/screen-14-1-slim-40pin",
@@ -7615,13 +7543,11 @@
           "stock": null,
           "keywords": "14 40pin screen slim شاشات لابتوب شاشة لابتوب 14.1 بوصة سليم 40 بن شاشة لابتوب lcd display مركز الجزيرة",
           "legacyId": 184,
-          "image": "products/monitors/screen-14-1-slim-40pin/img1.jpg",
-          "images": [
-            "products/monitors/screen-14-1-slim-40pin/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 184,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.936Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         },
         {
           "id": "monitors/screen-15-6-slim-30pin-fhd",
@@ -7656,13 +7582,11 @@
           "stock": null,
           "keywords": "15 30pin fhd screen slim شاشات لابتوب شاشة لابتوب 15.6 بوصة fhd سليم 30 بن شاشة لابتوب lcd display مركز الجزيرة",
           "legacyId": 183,
-          "image": "products/monitors/screen-15-6-slim-30pin-fhd/img1.jpg",
-          "images": [
-            "products/monitors/screen-15-6-slim-30pin-fhd/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 183,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.936Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         },
         {
           "id": "monitors/screen-15-6-led-normal",
@@ -7697,13 +7621,11 @@
           "stock": null,
           "keywords": "15 led normal screen شاشات لابتوب شاشة لابتوب 15.6 بوصة led عادية شاشة لابتوب lcd display مركز الجزيرة",
           "legacyId": 182,
-          "image": "products/monitors/screen-15-6-led-normal/img1.jpg",
-          "images": [
-            "products/monitors/screen-15-6-led-normal/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 182,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.936Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         },
         {
           "id": "monitors/screen-15-6-hd-slim-30pin",
@@ -7738,13 +7660,11 @@
           "stock": null,
           "keywords": "15 30pin hd screen slim شاشات لابتوب شاشة لابتوب 15.6 بوصة hd سليم 30 بن شاشة لابتوب lcd display مركز الجزيرة",
           "legacyId": 181,
-          "image": "products/monitors/screen-15-6-hd-slim-30pin/img1.jpg",
-          "images": [
-            "products/monitors/screen-15-6-hd-slim-30pin/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 181,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.935Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         },
         {
           "id": "monitors/screen-22-hp-dell",
@@ -7779,13 +7699,11 @@
           "stock": null,
           "keywords": "22 dell hp screen شاشات كمبيوتر شاشة 22 بوصة hp/dell شاشة مونيتور monitor screen مركز الجزيرة",
           "legacyId": 180,
-          "image": "products/monitors/screen-22-hp-dell/img1.jpg",
-          "images": [
-            "products/monitors/screen-22-hp-dell/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 180,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.935Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         },
         {
           "id": "monitors/screen-24-dell-hdmi",
@@ -7820,13 +7738,11 @@
           "stock": null,
           "keywords": "24 dell hdmi screen شاشات كمبيوتر شاشة dell 24 بوصة hdmi شاشة مونيتور monitor screen مركز الجزيرة",
           "legacyId": 179,
-          "image": "products/monitors/screen-24-dell-hdmi/img1.jpg",
-          "images": [
-            "products/monitors/screen-24-dell-hdmi/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 179,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.934Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         },
         {
           "id": "monitors/screen-hp-23-7",
@@ -7865,13 +7781,11 @@
           "stock": null,
           "keywords": "23 hp screen شاشات كمبيوتر شاشة hp 23.7 بوصة شاشة مونيتور monitor screen مركز الجزيرة",
           "legacyId": 178,
-          "image": "products/monitors/screen-hp-23-7/img1.jpg",
-          "images": [
-            "products/monitors/screen-hp-23-7/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 178,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.932Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         },
         {
           "id": "monitors/screen-24-hp-dell-black-frmaless",
@@ -7906,13 +7820,11 @@
           "stock": null,
           "keywords": "24 black dell frmaless hp screen شاشات كمبيوتر شاشة 24 بوصة hp/dell سوداء فريم ليس شاشة مونيتور monitor screen مركز الجزيرة",
           "legacyId": 177,
-          "image": "products/monitors/screen-24-hp-dell-black-frmaless/img1.jpg",
-          "images": [
-            "products/monitors/screen-24-hp-dell-black-frmaless/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 177,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.932Z"
+          "updatedAt": "2026-12-14T23:11:18.428Z"
         }
       ]
     },
@@ -7960,13 +7872,11 @@
           "stock": null,
           "keywords": "2gb k2000 nv quadro vga كابل vga شاشة توصيل كابلات VGA كارت شاشة nvidia quadro k2000 2 جيجا مركز الجزيرة",
           "legacyId": 233,
-          "image": "products/laptop-parts/vga-2gb-nv-quadro-k2000/img1.jpg",
-          "images": [
-            "products/laptop-parts/vga-2gb-nv-quadro-k2000/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 233,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.950Z"
+          "updatedAt": "2026-12-14T23:11:18.436Z"
         },
         {
           "id": "laptop-parts/socket-cable-dell-15",
@@ -8009,7 +7919,7 @@
           "images": [],
           "order": 232,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.950Z"
+          "updatedAt": "2026-12-14T23:11:18.436Z"
         },
         {
           "id": "laptop-parts/socket-cable-hp-pavilon-15",
@@ -8052,7 +7962,7 @@
           "images": [],
           "order": 231,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.950Z"
+          "updatedAt": "2026-12-14T23:11:18.436Z"
         },
         {
           "id": "laptop-parts/bt-dell-latudi-5570",
@@ -8097,7 +8007,7 @@
           ],
           "order": 230,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.950Z"
+          "updatedAt": "2026-12-14T23:11:18.435Z"
         },
         {
           "id": "laptop-parts/bt-dell-5010-5110",
@@ -8142,7 +8052,7 @@
           ],
           "order": 229,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.949Z"
+          "updatedAt": "2026-12-14T23:11:18.435Z"
         },
         {
           "id": "laptop-parts/bt-dell-n5010",
@@ -8181,13 +8091,11 @@
           "stock": null,
           "keywords": "bt dell n5010 بطاريات لابتوب بطارية بطاريات لابتوب battery بطارية لابتوب dell n5010 مركز الجزيرة",
           "legacyId": 228,
-          "image": "products/laptop-parts/bt-dell-n5010/img1.jpg",
-          "images": [
-            "products/laptop-parts/bt-dell-n5010/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 228,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.949Z"
+          "updatedAt": "2026-12-14T23:11:18.435Z"
         },
         {
           "id": "laptop-parts/bt-dell-5580-giknx",
@@ -8232,7 +8140,7 @@
           ],
           "order": 227,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.949Z"
+          "updatedAt": "2026-12-14T23:11:18.435Z"
         },
         {
           "id": "laptop-parts/bt-hp640g1-ca06",
@@ -8273,7 +8181,7 @@
           ],
           "order": 226,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.949Z"
+          "updatedAt": "2026-12-14T23:11:18.435Z"
         },
         {
           "id": "laptop-parts/bt-hp840-745-g3",
@@ -8314,7 +8222,7 @@
           ],
           "order": 225,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.948Z"
+          "updatedAt": "2026-12-14T23:11:18.435Z"
         },
         {
           "id": "laptop-parts/bt-dell-3521",
@@ -8359,7 +8267,7 @@
           ],
           "order": 224,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.948Z"
+          "updatedAt": "2026-12-14T23:11:18.434Z"
         },
         {
           "id": "laptop-parts/bt-hp-4530s",
@@ -8394,13 +8302,11 @@
           "stock": null,
           "keywords": "4530s bt hp بطاريات لابتوب بطارية بطاريات لابتوب battery بطارية لابتوب hp 4530s مركز الجزيرة",
           "legacyId": 223,
-          "image": "products/laptop-parts/bt-hp-4530s/img1.jpg",
-          "images": [
-            "products/laptop-parts/bt-hp-4530s/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 223,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.948Z"
+          "updatedAt": "2026-12-14T23:11:18.434Z"
         },
         {
           "id": "laptop-parts/bt-hp640-650g5",
@@ -8441,7 +8347,7 @@
           ],
           "order": 222,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.948Z"
+          "updatedAt": "2026-12-14T23:11:18.434Z"
         },
         {
           "id": "laptop-parts/bt-hp650-640g2",
@@ -8482,7 +8388,7 @@
           ],
           "order": 221,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.947Z"
+          "updatedAt": "2026-12-14T23:11:18.434Z"
         },
         {
           "id": "laptop-parts/hdd-connector-cable-hp-dell",
@@ -8517,13 +8423,11 @@
           "stock": null,
           "keywords": "cable connector dell hdd hp كابل توصيل هارد hp/dell مركز الجزيرة هارد تخزين hdd hard disk هاردات",
           "legacyId": 220,
-          "image": "products/laptop-parts/hdd-connector-cable-hp-dell/img1.jpg",
-          "images": [
-            "products/laptop-parts/hdd-connector-cable-hp-dell/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 220,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.946Z"
+          "updatedAt": "2026-12-14T23:11:18.434Z"
         },
         {
           "id": "laptop-parts/keyboard-dell-latudio-5570-backlight",
@@ -8562,13 +8466,11 @@
           "stock": null,
           "keywords": "5570 backlight dell kb latudio كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell latitude 5570 بإضاءة مركز الجزيرة",
           "legacyId": 219,
-          "image": "products/laptop-parts/keyboard-dell-latudio-5570-backlight/img1.jpg",
-          "images": [
-            "products/laptop-parts/keyboard-dell-latudio-5570-backlight/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 219,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.946Z"
+          "updatedAt": "2026-12-14T23:11:18.434Z"
         },
         {
           "id": "laptop-parts/keyboard-hp-pavilion-15-a",
@@ -8607,13 +8509,11 @@
           "stock": null,
           "keywords": "15-a hp kb pavilion كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب hp pavilion 15-a مركز الجزيرة",
           "legacyId": 218,
-          "image": "products/laptop-parts/keyboard-hp-pavilion-15-a/img1.jpg",
-          "images": [
-            "products/laptop-parts/keyboard-hp-pavilion-15-a/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 218,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.945Z"
+          "updatedAt": "2026-12-14T23:11:18.433Z"
         },
         {
           "id": "laptop-parts/keyboard-lenovo-ideapad-320-15-330-15-520",
@@ -8654,7 +8554,7 @@
           ],
           "order": 217,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.944Z"
+          "updatedAt": "2026-12-14T23:11:18.433Z"
         },
         {
           "id": "laptop-parts/keyboard-hp-640-g2",
@@ -8699,7 +8599,7 @@
           ],
           "order": 216,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.944Z"
+          "updatedAt": "2026-12-14T23:11:18.433Z"
         },
         {
           "id": "laptop-parts/keyboard-hp650g2-g3",
@@ -8740,7 +8640,7 @@
           ],
           "order": 215,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.944Z"
+          "updatedAt": "2026-12-14T23:11:18.433Z"
         },
         {
           "id": "laptop-parts/keyboard-dell-e6440",
@@ -8785,7 +8685,7 @@
           ],
           "order": 214,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.944Z"
+          "updatedAt": "2026-12-14T23:11:18.432Z"
         },
         {
           "id": "laptop-parts/keyboard-dell-3521",
@@ -8830,7 +8730,7 @@
           ],
           "order": 213,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.943Z"
+          "updatedAt": "2026-12-14T23:11:18.432Z"
         },
         {
           "id": "laptop-parts/keyboard-dell-3542",
@@ -8869,13 +8769,11 @@
           "stock": null,
           "keywords": "3542 dell kb كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell 3542 مركز الجزيرة",
           "legacyId": 212,
-          "image": "products/laptop-parts/keyboard-dell-3542/img1.jpg",
-          "images": [
-            "products/laptop-parts/keyboard-dell-3542/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 212,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.943Z"
+          "updatedAt": "2026-12-14T23:11:18.432Z"
         },
         {
           "id": "laptop-parts/keyboard-toshiba-c850",
@@ -8916,7 +8814,7 @@
           ],
           "order": 211,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.943Z"
+          "updatedAt": "2026-12-14T23:11:18.432Z"
         },
         {
           "id": "laptop-parts/keyboard-toshiba-c50",
@@ -8957,7 +8855,7 @@
           ],
           "order": 210,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.943Z"
+          "updatedAt": "2026-12-14T23:11:18.432Z"
         },
         {
           "id": "laptop-parts/keyboard-hp8470-6470-8460p",
@@ -8998,7 +8896,7 @@
           ],
           "order": 209,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.942Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/keyboard-dell-6430",
@@ -9033,13 +8931,11 @@
           "stock": null,
           "keywords": "6430 dell kb كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell 6430 مركز الجزيرة",
           "legacyId": 208,
-          "image": "products/laptop-parts/keyboard-dell-6430/img1.jpg",
-          "images": [
-            "products/laptop-parts/keyboard-dell-6430/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 208,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.942Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/keyboard-dell-5110",
@@ -9078,13 +8974,11 @@
           "stock": null,
           "keywords": "5110 dell kb كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell 5110 مركز الجزيرة",
           "legacyId": 207,
-          "image": "products/laptop-parts/keyboard-dell-5110/img1.jpg",
-          "images": [
-            "products/laptop-parts/keyboard-dell-5110/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 207,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.942Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/ram-16gb-ddr4-lap",
@@ -9119,13 +9013,11 @@
           "stock": null,
           "keywords": "16gb ddr4 lap ram رام 16 جيجا ddr4 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
           "legacyId": 206,
-          "image": "products/laptop-parts/ram-16gb-ddr4-lap/img1.jpg",
-          "images": [
-            "products/laptop-parts/ram-16gb-ddr4-lap/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 206,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.941Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/ram-2gb-ddr3",
@@ -9160,13 +9052,11 @@
           "stock": null,
           "keywords": "2gb ddr3 ram رام 2 جيجا ddr3 رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
           "legacyId": 205,
-          "image": "products/laptop-parts/ram-2gb-ddr3/img1.jpg",
-          "images": [
-            "products/laptop-parts/ram-2gb-ddr3/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 205,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.941Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/ram-2gb-ddr3-lap",
@@ -9201,13 +9091,11 @@
           "stock": null,
           "keywords": "2gb ddr3 lap ram رام 2 جيجا ddr3 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
           "legacyId": 204,
-          "image": "products/laptop-parts/ram-2gb-ddr3-lap/img1.jpg",
-          "images": [
-            "products/laptop-parts/ram-2gb-ddr3-lap/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 204,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.941Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/ram-4gb-ddr3-lap",
@@ -9242,13 +9130,11 @@
           "stock": null,
           "keywords": "4gb ddr3 lap ram رام 4 جيجا ddr3 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
           "legacyId": 203,
-          "image": "products/laptop-parts/ram-4gb-ddr3-lap/img1.jpg",
-          "images": [
-            "products/laptop-parts/ram-4gb-ddr3-lap/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 203,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.940Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/socket-hp745g3-840g5",
@@ -9283,7 +9169,7 @@
           "images": [],
           "order": 202,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.940Z"
+          "updatedAt": "2026-12-14T23:11:18.431Z"
         },
         {
           "id": "laptop-parts/dell-5537-flata",
@@ -9322,7 +9208,7 @@
           "images": [],
           "order": 201,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.940Z"
+          "updatedAt": "2026-12-14T23:11:18.430Z"
         },
         {
           "id": "laptop-parts/converter-hard-lap-dell",
@@ -9361,7 +9247,7 @@
           "images": [],
           "order": 200,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.940Z"
+          "updatedAt": "2026-12-14T23:11:18.430Z"
         },
         {
           "id": "laptop-parts/case-atx-original-fargha",
@@ -9396,7 +9282,7 @@
           "images": [],
           "order": 199,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.939Z"
+          "updatedAt": "2026-12-14T23:11:18.430Z"
         },
         {
           "id": "laptop-parts/mb-hp-5850",
@@ -9435,7 +9321,7 @@
           "images": [],
           "order": 198,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.939Z"
+          "updatedAt": "2026-12-14T23:11:18.430Z"
         },
         {
           "id": "laptop-parts/hanger-dell-latudio-5530",
@@ -9474,7 +9360,7 @@
           "images": [],
           "order": 197,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.939Z"
+          "updatedAt": "2026-12-14T23:11:18.430Z"
         },
         {
           "id": "laptop-parts/fan-hp-mini",
@@ -9513,7 +9399,7 @@
           "images": [],
           "order": 196,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.939Z"
+          "updatedAt": "2026-12-14T23:11:18.430Z"
         },
         {
           "id": "laptop-parts/converter-hp-envy",
@@ -9552,7 +9438,7 @@
           "images": [],
           "order": 195,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.938Z"
+          "updatedAt": "2026-12-14T23:11:18.430Z"
         },
         {
           "id": "laptop-parts/cd-drive",
@@ -9587,7 +9473,7 @@
           "images": [],
           "order": 194,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.938Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "laptop-parts/cpu-ci5th2",
@@ -9622,7 +9508,7 @@
           "images": [],
           "order": 193,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.938Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "laptop-parts/fan-dell-6430",
@@ -9657,7 +9543,7 @@
           "images": [],
           "order": 192,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.938Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "laptop-parts/fan-hp-15-a",
@@ -9696,7 +9582,7 @@
           "images": [],
           "order": 191,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.938Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "laptop-parts/cpu-i3th2",
@@ -9731,7 +9617,7 @@
           "images": [],
           "order": 190,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.938Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "laptop-parts/mb-gen2",
@@ -9766,7 +9652,7 @@
           "images": [],
           "order": 189,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.937Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         },
         {
           "id": "laptop-parts/fan-used-cpu-power",
@@ -9801,7 +9687,7 @@
           "images": [],
           "order": 188,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.937Z"
+          "updatedAt": "2026-12-14T23:11:18.429Z"
         }
       ]
     },
@@ -9849,13 +9735,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة خارجية 2 ميجا ألوان بدون مايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 244,
-          "image": "products/cameras/kamyra-kharga-alwan-bdwn-mayk-2-myga/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-kharga-alwan-bdwn-mayk-2-myga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 244,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.953Z"
+          "updatedAt": "2026-12-14T23:11:18.437Z"
         },
         {
           "id": "cameras/kamyra-dakhla-alwan-mayk-2-myga",
@@ -9890,13 +9774,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة داخلية 2 ميجا ألوان بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 243,
-          "image": "products/cameras/kamyra-dakhla-alwan-mayk-2-myga/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-dakhla-alwan-mayk-2-myga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 243,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.953Z"
+          "updatedAt": "2026-12-14T23:11:18.437Z"
         },
         {
           "id": "cameras/kamyra-kharga-alwan-mayk-5-myga",
@@ -9931,13 +9813,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة خارجية 5 ميجا ألوان بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 242,
-          "image": "products/cameras/kamyra-kharga-alwan-mayk-5-myga/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-kharga-alwan-mayk-5-myga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 242,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.953Z"
+          "updatedAt": "2026-12-14T23:11:18.437Z"
         },
         {
           "id": "cameras/kamyra-dakhla-aadya-mayk-2-myga",
@@ -9972,13 +9852,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة داخلية عادية 2 ميجا بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 241,
-          "image": "products/cameras/kamyra-dakhla-aadya-mayk-2-myga/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-dakhla-aadya-mayk-2-myga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 241,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.952Z"
+          "updatedAt": "2026-12-14T23:11:18.437Z"
         },
         {
           "id": "cameras/kamyra-dakhla-aadya-bdwn-mayk-2-myga",
@@ -10013,13 +9891,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة داخلية عادية 2 ميجا بدون مايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 240,
-          "image": "products/cameras/kamyra-dakhla-aadya-bdwn-mayk-2-myga/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-dakhla-aadya-bdwn-mayk-2-myga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 240,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.952Z"
+          "updatedAt": "2026-12-14T23:11:18.437Z"
         },
         {
           "id": "cameras/kamyra-kharga-alwan-mayk-5-myga-astbaad",
@@ -10054,13 +9930,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة خارجية 5 ميجا ألوان بمايك (استبعاد) كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 239,
-          "image": "products/cameras/kamyra-kharga-alwan-mayk-5-myga-astbaad/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-kharga-alwan-mayk-5-myga-astbaad/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 239,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.952Z"
+          "updatedAt": "2026-12-14T23:11:18.437Z"
         },
         {
           "id": "cameras/kamyra-kharga-aadya-mayk-2-myga",
@@ -10095,13 +9969,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة خارجية عادية 2 ميجا بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 238,
-          "image": "products/cameras/kamyra-kharga-aadya-mayk-2-myga/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-kharga-aadya-mayk-2-myga/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 238,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.952Z"
+          "updatedAt": "2026-12-14T23:11:18.437Z"
         },
         {
           "id": "cameras/kamyra-kharga-2-myga-alwan-mayk",
@@ -10136,13 +10008,11 @@
           "stock": null,
           "keywords": "كاميرا مراقبة خارجية 2 ميجا ألوان بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
           "legacyId": 237,
-          "image": "products/cameras/kamyra-kharga-2-myga-alwan-mayk/img1.jpg",
-          "images": [
-            "products/cameras/kamyra-kharga-2-myga-alwan-mayk/img1.jpg"
-          ],
+          "image": null,
+          "images": [],
           "order": 237,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.951Z"
+          "updatedAt": "2026-12-14T23:11:18.436Z"
         },
         {
           "id": "cameras/da-fa-ar-8-bwrt-2-myga",
@@ -10177,7 +10047,7 @@
           "images": [],
           "order": 236,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.951Z"
+          "updatedAt": "2026-12-14T23:11:18.436Z"
         },
         {
           "id": "cameras/da-fa-ar-8-bwrt-5-myga",
@@ -10212,7 +10082,7 @@
           "images": [],
           "order": 235,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.951Z"
+          "updatedAt": "2026-12-14T23:11:18.436Z"
         },
         {
           "id": "cameras/da-fa-ar-4-bwrt-5-myga",
@@ -10247,7 +10117,7 @@
           "images": [],
           "order": 234,
           "theme": null,
-          "updatedAt": "2026-12-14T22:52:35.951Z"
+          "updatedAt": "2026-12-14T23:11:18.436Z"
         }
       ]
     }
@@ -10316,7 +10186,7 @@
       ],
       "order": 17,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.892Z"
+      "updatedAt": "2026-12-14T23:11:18.407Z"
     },
     {
       "id": "laptops/hp-650-g3",
@@ -10381,7 +10251,7 @@
       ],
       "order": 16,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.891Z"
+      "updatedAt": "2026-12-14T23:11:18.407Z"
     },
     {
       "id": "laptops/dell-5490",
@@ -10446,7 +10316,7 @@
       ],
       "order": 15,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.891Z"
+      "updatedAt": "2026-12-14T23:11:18.406Z"
     },
     {
       "id": "laptops/dell-5400",
@@ -10511,7 +10381,7 @@
       ],
       "order": 14,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.890Z"
+      "updatedAt": "2026-12-14T23:11:18.406Z"
     },
     {
       "id": "laptops/hp-645-g4",
@@ -10577,7 +10447,7 @@
       ],
       "order": 13,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.888Z"
+      "updatedAt": "2026-12-14T23:11:18.406Z"
     },
     {
       "id": "laptops/dell-5500",
@@ -10642,7 +10512,7 @@
       ],
       "order": 12,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.888Z"
+      "updatedAt": "2026-12-14T23:11:18.406Z"
     },
     {
       "id": "laptops/hp-elitebook-745-g6",
@@ -10707,7 +10577,7 @@
       ],
       "order": 11,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.887Z"
+      "updatedAt": "2026-12-14T23:11:18.405Z"
     },
     {
       "id": "laptops/dell-5500-touch",
@@ -10776,7 +10646,7 @@
       ],
       "order": 10,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.886Z"
+      "updatedAt": "2026-12-14T23:11:18.405Z"
     },
     {
       "id": "laptops/dell-7390-x360",
@@ -10841,7 +10711,7 @@
       ],
       "order": 9,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.886Z"
+      "updatedAt": "2026-12-14T23:11:18.405Z"
     },
     {
       "id": "laptops/dell-5511",
@@ -10906,7 +10776,7 @@
       ],
       "order": 8,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.885Z"
+      "updatedAt": "2026-12-14T23:11:18.405Z"
     },
     {
       "id": "laptops/hp-450-g6",
@@ -10971,7 +10841,7 @@
       ],
       "order": 7,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.884Z"
+      "updatedAt": "2026-12-14T23:11:18.404Z"
     },
     {
       "id": "laptops/hp-850-g6",
@@ -11036,7 +10906,7 @@
       ],
       "order": 6,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.884Z"
+      "updatedAt": "2026-12-14T23:11:18.404Z"
     },
     {
       "id": "laptops/hp-elitebook-845-g7-ryzen-3",
@@ -11102,7 +10972,7 @@
       ],
       "order": 5,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.882Z"
+      "updatedAt": "2026-12-14T23:11:18.403Z"
     },
     {
       "id": "laptops/dell-latitude-5310",
@@ -11167,7 +11037,7 @@
       ],
       "order": 4,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.882Z"
+      "updatedAt": "2026-12-14T23:11:18.403Z"
     },
     {
       "id": "laptops/hp-zbook-g3",
@@ -11236,7 +11106,7 @@
       ],
       "order": 3,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.881Z"
+      "updatedAt": "2026-12-14T23:11:18.403Z"
     },
     {
       "id": "laptops/hp-845-g8",
@@ -11301,7 +11171,7 @@
       ],
       "order": 2,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.880Z"
+      "updatedAt": "2026-12-14T23:11:18.402Z"
     },
     {
       "id": "laptops/hp-elitebook-855-g8",
@@ -11366,7 +11236,7 @@
       ],
       "order": 1,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.880Z"
+      "updatedAt": "2026-12-14T23:11:18.402Z"
     },
     {
       "id": "desktops/hp-600-800-400-g1-d",
@@ -11427,7 +11297,7 @@
       ],
       "order": 23,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.896Z"
+      "updatedAt": "2026-12-14T23:11:18.408Z"
     },
     {
       "id": "desktops/hp-600-800-400-g2-d",
@@ -11488,7 +11358,7 @@
       ],
       "order": 22,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.895Z"
+      "updatedAt": "2026-12-14T23:11:18.408Z"
     },
     {
       "id": "desktops/hp-600-g1-twr",
@@ -11549,7 +11419,7 @@
       ],
       "order": 21,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.895Z"
+      "updatedAt": "2026-12-14T23:11:18.408Z"
     },
     {
       "id": "desktops/hp-800-g2-twr",
@@ -11610,7 +11480,7 @@
       ],
       "order": 20,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.894Z"
+      "updatedAt": "2026-12-14T23:11:18.407Z"
     },
     {
       "id": "desktops/hp-z240-t",
@@ -11671,7 +11541,7 @@
       ],
       "order": 19,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.893Z"
+      "updatedAt": "2026-12-14T23:11:18.407Z"
     },
     {
       "id": "desktops/bluechip-desktop",
@@ -11734,7 +11604,7 @@
       "images": [],
       "order": 18,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.893Z"
+      "updatedAt": "2026-12-14T23:11:18.407Z"
     },
     {
       "id": "accessories/sup-gamma-gt410",
@@ -11773,7 +11643,7 @@
       "images": [],
       "order": 79,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.908Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "accessories/sup-zero-5-zr5500",
@@ -11808,7 +11678,7 @@
       "images": [],
       "order": 78,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.908Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "accessories/sup-zero-5inch-5800-bt",
@@ -11839,11 +11709,13 @@
       "stock": null,
       "keywords": "5800 5inch bt sup zero أصناف تانية اكسسوار ملحق accessory سبيكر sup zero 5 بوصة 5800 بلوتوث مركز الجزيرة",
       "legacyId": 77,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/sup-zero-5inch-5800-bt/img1.jpg",
+      "images": [
+        "products/accessories/sup-zero-5inch-5800-bt/img1.jpg"
+      ],
       "order": 77,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.908Z"
+      "updatedAt": "2026-12-14T23:11:18.415Z"
     },
     {
       "id": "accessories/pad-mouse-normal-f3",
@@ -11878,7 +11750,7 @@
       "images": [],
       "order": 76,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.908Z"
+      "updatedAt": "2026-12-14T23:11:18.415Z"
     },
     {
       "id": "accessories/akai-oil",
@@ -11917,7 +11789,7 @@
       "images": [],
       "order": 75,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.908Z"
+      "updatedAt": "2026-12-14T23:11:18.415Z"
     },
     {
       "id": "accessories/gamepad-playstation-4",
@@ -11948,11 +11820,13 @@
       "stock": null,
       "keywords": "gamepad playstion أصناف تانية اكسسوار ملحق accessory دراع تحكم playstation 4 مركز الجزيرة",
       "legacyId": 74,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/gamepad-playstation-4/img1.jpg",
+      "images": [
+        "products/accessories/gamepad-playstation-4/img1.jpg"
+      ],
       "order": 74,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.908Z"
+      "updatedAt": "2026-12-14T23:11:18.415Z"
     },
     {
       "id": "accessories/cashier-scaner-syble-6258",
@@ -11983,11 +11857,13 @@
       "stock": null,
       "keywords": "6258 casher scaner syble أصناف تانية اكسسوار ملحق accessory سكانر كاشير syble 6258 مركز الجزيرة",
       "legacyId": 73,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/cashier-scaner-syble-6258/img1.jpg",
+      "images": [
+        "products/accessories/cashier-scaner-syble-6258/img1.jpg"
+      ],
       "order": 73,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.907Z"
+      "updatedAt": "2026-12-14T23:11:18.415Z"
     },
     {
       "id": "accessories/aula-gaming-s606",
@@ -12018,11 +11894,13 @@
       "stock": null,
       "keywords": "aula aula gaming s606 gaming s606 أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
       "legacyId": 72,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/aula-gaming-s606/img1.jpg",
+      "images": [
+        "products/accessories/aula-gaming-s606/img1.jpg"
+      ],
       "order": 72,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.907Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/laptop-cooling-pad-gamma",
@@ -12061,7 +11939,7 @@
       "images": [],
       "order": 71,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.907Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/skins-lap-shfaf",
@@ -12096,7 +11974,7 @@
       "images": [],
       "order": 70,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.907Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/gamepad-normal-smile-black",
@@ -12131,7 +12009,7 @@
       "images": [],
       "order": 69,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.907Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/laptop-skin",
@@ -12166,7 +12044,7 @@
       "images": [],
       "order": 68,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.907Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/kybwrd-awrgynal-2",
@@ -12201,7 +12079,7 @@
       "images": [],
       "order": 67,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.906Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/hp-h100-gaming",
@@ -12236,11 +12114,13 @@
       "stock": null,
       "keywords": "gaming h100 hp hp h100 جيمنج أصناف تانية اكسسوار ملحق accessory مركز الجزيرة",
       "legacyId": 66,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/hp-h100-gaming/img1.jpg",
+      "images": [
+        "products/accessories/hp-h100-gaming/img1.jpg"
+      ],
       "order": 66,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.906Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/mic",
@@ -12275,7 +12155,7 @@
       "images": [],
       "order": 65,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.906Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/paper-7-9cm",
@@ -12310,7 +12190,7 @@
       "images": [],
       "order": 64,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.906Z"
+      "updatedAt": "2026-12-14T23:11:18.414Z"
     },
     {
       "id": "accessories/cooler-big-injection",
@@ -12345,7 +12225,7 @@
       "images": [],
       "order": 63,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.906Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/pad-mouse-wolf",
@@ -12380,7 +12260,7 @@
       "images": [],
       "order": 62,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.906Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/pad-mouse-gaming-30-80",
@@ -12415,7 +12295,7 @@
       "images": [],
       "order": 61,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.905Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/pad-mouse-normal",
@@ -12450,7 +12330,7 @@
       "images": [],
       "order": 60,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.905Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/sticker-leather-keyboard-black",
@@ -12485,7 +12365,7 @@
       "images": [],
       "order": 59,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.905Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/stand-lap-metal",
@@ -12520,7 +12400,7 @@
       "images": [],
       "order": 58,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.905Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/gamepad-normal",
@@ -12555,7 +12435,7 @@
       "images": [],
       "order": 57,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.905Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/gamepad-vibration",
@@ -12590,7 +12470,7 @@
       "images": [],
       "order": 56,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.905Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/gamepad-turbo-pointpt600d",
@@ -12625,7 +12505,7 @@
       "images": [],
       "order": 55,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.904Z"
+      "updatedAt": "2026-12-14T23:11:18.413Z"
     },
     {
       "id": "accessories/headphone-gh10",
@@ -12656,11 +12536,13 @@
       "stock": null,
       "keywords": "gh10 headphone أصناف تانية اكسسوار ملحق accessory مركز الجزيرة هيدفون gh10",
       "legacyId": 54,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/headphone-gh10/img1.jpg",
+      "images": [
+        "products/accessories/headphone-gh10/img1.jpg"
+      ],
       "order": 54,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.904Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/foam",
@@ -12695,7 +12577,7 @@
       "images": [],
       "order": 53,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.904Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/cleaner-3-1-big",
@@ -12730,7 +12612,7 @@
       "images": [],
       "order": 52,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.904Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/akai",
@@ -12765,7 +12647,7 @@
       "images": [],
       "order": 51,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.904Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/pointgamingheadsetpt-05",
@@ -12804,7 +12686,7 @@
       "images": [],
       "order": 50,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.904Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/sub-zero-zr-4800",
@@ -12845,7 +12727,7 @@
       ],
       "order": 49,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.903Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/speaker-point-bt-pt1400",
@@ -12884,13 +12766,11 @@
       "stock": null,
       "keywords": "bt point pt1400 spk سبيكر point بلوتوث pt1400 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
       "legacyId": 48,
-      "image": "products/accessories/speaker-point-bt-pt1400/img1.jpg",
-      "images": [
-        "products/accessories/speaker-point-bt-pt1400/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 48,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.903Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/sub-zero-zr-4810",
@@ -12931,7 +12811,7 @@
       ],
       "order": 47,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.903Z"
+      "updatedAt": "2026-12-14T23:11:18.412Z"
     },
     {
       "id": "accessories/sub-zero-6-inch-6500-bl-led",
@@ -12972,7 +12852,7 @@
       ],
       "order": 46,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.903Z"
+      "updatedAt": "2026-12-14T23:11:18.411Z"
     },
     {
       "id": "accessories/speaker-hp-original",
@@ -13011,13 +12891,11 @@
       "stock": null,
       "keywords": "hp orignal spk سبيكر hp أصلي سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
       "legacyId": 45,
-      "image": "products/accessories/speaker-hp-original/img1.jpg",
-      "images": [
-        "products/accessories/speaker-hp-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 45,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.902Z"
+      "updatedAt": "2026-12-14T23:11:18.411Z"
     },
     {
       "id": "accessories/speaker-hp-8570p",
@@ -13056,13 +12934,11 @@
       "stock": null,
       "keywords": "8570p hp spk سبيكر سماعة صوتيات speaker sound سبيكر لابتوب hp 8570p سبيكر وصوتيات مركز الجزيرة",
       "legacyId": 44,
-      "image": "products/accessories/speaker-hp-8570p/img1.jpg",
-      "images": [
-        "products/accessories/speaker-hp-8570p/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 44,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.902Z"
+      "updatedAt": "2026-12-14T23:11:18.411Z"
     },
     {
       "id": "accessories/speaker-crash-usb-x5",
@@ -13103,7 +12979,7 @@
       ],
       "order": 43,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.902Z"
+      "updatedAt": "2026-12-14T23:11:18.411Z"
     },
     {
       "id": "accessories/speaker-vovo",
@@ -13142,13 +13018,11 @@
       "stock": null,
       "keywords": "speaker vovo سبيكر vovo سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
       "legacyId": 42,
-      "image": "products/accessories/speaker-vovo/img1.jpg",
-      "images": [
-        "products/accessories/speaker-vovo/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 42,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.902Z"
+      "updatedAt": "2026-12-14T23:11:18.411Z"
     },
     {
       "id": "accessories/speaker-kisonli-v410",
@@ -13193,7 +13067,7 @@
       ],
       "order": 41,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.901Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/speaker-point-pt-610",
@@ -13228,13 +13102,11 @@
       "stock": null,
       "keywords": "point pt-610 speaker سبيكر point pt-610 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
       "legacyId": 40,
-      "image": "products/accessories/speaker-point-pt-610/img1.jpg",
-      "images": [
-        "products/accessories/speaker-point-pt-610/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 40,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.901Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/speaker-smile-bt-mic-b003",
@@ -13269,13 +13141,11 @@
       "stock": null,
       "keywords": "b003 bt mic smile speaker سبيكر smile بلوتوث بمايك b003 سبيكر سماعة صوتيات speaker sound سبيكر وصوتيات مركز الجزيرة",
       "legacyId": 39,
-      "image": "products/accessories/speaker-smile-bt-mic-b003/img1.jpg",
-      "images": [
-        "products/accessories/speaker-smile-bt-mic-b003/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 39,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.900Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/keyboard-wireless-pt-704",
@@ -13310,13 +13180,11 @@
       "stock": null,
       "keywords": "kb pt-704 wirless كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد وايرلس pt-704 مركز الجزيرة",
       "legacyId": 38,
-      "image": "products/accessories/keyboard-wireless-pt-704/img1.jpg",
-      "images": [
-        "products/accessories/keyboard-wireless-pt-704/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 38,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.900Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/keyboard-aula-gaming-f3057",
@@ -13355,13 +13223,11 @@
       "stock": null,
       "keywords": "aula f3057 gaming kb كيبورد كيبورد aula gaming f3057 كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
       "legacyId": 37,
-      "image": "products/accessories/keyboard-aula-gaming-f3057/img1.jpg",
-      "images": [
-        "products/accessories/keyboard-aula-gaming-f3057/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 37,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.900Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/keyboard-gaming-original",
@@ -13396,13 +13262,11 @@
       "stock": null,
       "keywords": "gaming kb orignal كيبورد كيبورد جيمنج أصلي كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
       "legacyId": 36,
-      "image": "products/accessories/keyboard-gaming-original/img1.jpg",
-      "images": [
-        "products/accessories/keyboard-gaming-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 36,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.899Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/keyboard-original",
@@ -13437,13 +13301,11 @@
       "stock": null,
       "keywords": "kb orignal كيبورد كيبورد أصلي كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
       "legacyId": 35,
-      "image": "products/accessories/keyboard-original/img1.jpg",
-      "images": [
-        "products/accessories/keyboard-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 35,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.899Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/keyboard-mini",
@@ -13478,13 +13340,11 @@
       "stock": null,
       "keywords": "kb mini كيبورد كيبورد mini كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
       "legacyId": 34,
-      "image": "products/accessories/keyboard-mini/img1.jpg",
-      "images": [
-        "products/accessories/keyboard-mini/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 34,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.899Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/keyboard-pt-70",
@@ -13519,13 +13379,11 @@
       "stock": null,
       "keywords": "kb pt-70 كيبورد كيبورد pt-70 كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
       "legacyId": 33,
-      "image": "products/accessories/keyboard-pt-70/img1.jpg",
-      "images": [
-        "products/accessories/keyboard-pt-70/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 33,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.899Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/keyboard-star",
@@ -13564,13 +13422,11 @@
       "stock": null,
       "keywords": "kb kb star star كيبورد كيبورد star كيبورد كيبوردات لوحة مفاتيح keyboard مركز الجزيرة",
       "legacyId": 32,
-      "image": "products/accessories/keyboard-star/img1.jpg",
-      "images": [
-        "products/accessories/keyboard-star/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 32,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.898Z"
+      "updatedAt": "2026-12-14T23:11:18.410Z"
     },
     {
       "id": "accessories/mouse-wireless-m256",
@@ -13609,7 +13465,7 @@
       "images": [],
       "order": 31,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.898Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "accessories/mouse-vertical-pt-x5-wireless",
@@ -13648,7 +13504,7 @@
       "images": [],
       "order": 30,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.898Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "accessories/mouse-wireless-gamma",
@@ -13691,7 +13547,7 @@
       "images": [],
       "order": 29,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.897Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "accessories/mouse-wireless-hp-w10",
@@ -13730,11 +13586,13 @@
       "stock": null,
       "keywords": "hp mouse w10 wireless ماوس ماوس ماوسات فأرة مؤشر mouse mice ماوس وايرلس hp w10 مركز الجزيرة",
       "legacyId": 28,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/mouse-wireless-hp-w10/img1.jpg",
+      "images": [
+        "products/accessories/mouse-wireless-hp-w10/img1.jpg"
+      ],
       "order": 28,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.897Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "accessories/mouse-gaming-m100",
@@ -13773,7 +13631,7 @@
       "images": [],
       "order": 27,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.897Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "accessories/mouse-margo-301",
@@ -13812,11 +13670,13 @@
       "stock": null,
       "keywords": "301 margo mouse ماوس ماوس margo 301 ماوس ماوسات فأرة مؤشر mouse mice مركز الجزيرة",
       "legacyId": 26,
-      "image": null,
-      "images": [],
+      "image": "products/accessories/mouse-margo-301/img1.jpg",
+      "images": [
+        "products/accessories/mouse-margo-301/img1.jpg"
+      ],
       "order": 26,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.897Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "accessories/mouse-aula-gaming-s20",
@@ -13859,7 +13719,7 @@
       "images": [],
       "order": 25,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.897Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "accessories/mouse-original",
@@ -13898,7 +13758,7 @@
       "images": [],
       "order": 24,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.897Z"
+      "updatedAt": "2026-12-14T23:11:18.409Z"
     },
     {
       "id": "storage/cable-usb-to-sata",
@@ -13937,7 +13797,7 @@
       "images": [],
       "order": 101,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.915Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "storage/hdd-256gbssd-m2-tested",
@@ -13972,13 +13832,11 @@
       "stock": null,
       "keywords": "256gbssd-m2-tested SSD hdd- ssd هارد صلابة تخزين مركز الجزيرة هارد ssd 256 جيجا m.2 مجرب",
       "legacyId": 100,
-      "image": "products/storage/hdd-256gbssd-m2-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-256gbssd-m2-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 100,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.915Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "storage/hdd-128gbssd-m2-tested",
@@ -14013,13 +13871,11 @@
       "stock": null,
       "keywords": "128gbssd-m2-tested SSD hdd- ssd هارد صلابة تخزين مركز الجزيرة هارد ssd 128 جيجا m.2 مجرب",
       "legacyId": 99,
-      "image": "products/storage/hdd-128gbssd-m2-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-128gbssd-m2-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 99,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.915Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "storage/hdd-256gb-ssd-tested",
@@ -14054,13 +13910,11 @@
       "stock": null,
       "keywords": "256gb SSD hdd- ssd هارد صلابة تخزين ssd-tested مركز الجزيرة هارد ssd 256 جيجا مجرب",
       "legacyId": 98,
-      "image": "products/storage/hdd-256gb-ssd-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-256gb-ssd-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 98,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.914Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "storage/hdd-128gb-ssd-2-5-tested",
@@ -14095,13 +13949,11 @@
       "stock": null,
       "keywords": "-tested 128gb SSD hdd- ssd هارد صلابة تخزين ssd-2 مركز الجزيرة هارد ssd 128 جيجا 2.5 بوصة مجرب",
       "legacyId": 97,
-      "image": "products/storage/hdd-128gb-ssd-2-5-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-128gb-ssd-2-5-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 97,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.914Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "storage/hdd-160gb-pc",
@@ -14136,13 +13988,11 @@
       "stock": null,
       "keywords": "160gb hdd pc مركز الجزيرة هارد تخزين hdd hard disk هارد كمبيوتر 160 جيجا هاردات",
       "legacyId": 96,
-      "image": "products/storage/hdd-160gb-pc/img1.jpg",
-      "images": [
-        "products/storage/hdd-160gb-pc/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 96,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.913Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "storage/hdd-250gb",
@@ -14177,13 +14027,11 @@
       "stock": null,
       "keywords": "250gb hdd مركز الجزيرة هارد 250 جيجا هارد تخزين hdd hard disk هاردات",
       "legacyId": 95,
-      "image": "products/storage/hdd-250gb/img1.jpg",
-      "images": [
-        "products/storage/hdd-250gb/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 95,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.912Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/hdd-1tb-tested",
@@ -14218,13 +14066,11 @@
       "stock": null,
       "keywords": "1tb-tested hdd- مركز الجزيرة هارد 1 تيرا مجرب هارد تخزين hdd hard disk هاردات",
       "legacyId": 94,
-      "image": "products/storage/hdd-1tb-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-1tb-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 94,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.912Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/hdd-500gb-lap-tested",
@@ -14259,13 +14105,11 @@
       "stock": null,
       "keywords": "500gb-lap-tested hdd- مركز الجزيرة هارد تخزين hdd hard disk هارد لابتوب 500 جيجا مجرب هاردات",
       "legacyId": 93,
-      "image": "products/storage/hdd-500gb-lap-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-500gb-lap-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 93,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.912Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/hdd-320gb-lap-tested",
@@ -14300,13 +14144,11 @@
       "stock": null,
       "keywords": "-tested 320gb-lap hdd- مركز الجزيرة هارد تخزين hdd hard disk هارد لابتوب 320 جيجا مجرب هاردات",
       "legacyId": 92,
-      "image": "products/storage/hdd-320gb-lap-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-320gb-lap-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 92,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.912Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/hdd-500gb-tested",
@@ -14341,13 +14183,11 @@
       "stock": null,
       "keywords": "500gb-tested hdd- مركز الجزيرة هارد 500 جيجا مجرب هارد تخزين hdd hard disk هاردات",
       "legacyId": 91,
-      "image": "products/storage/hdd-500gb-tested/img1.jpg",
-      "images": [
-        "products/storage/hdd-500gb-tested/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 91,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.911Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/rack-hard-type-c",
@@ -14382,13 +14222,11 @@
       "stock": null,
       "keywords": "hard rack type راك هارد type-c مركز الجزيرة هارد خارجي راك case هاردات خارجية وراكات",
       "legacyId": 90,
-      "image": "products/storage/rack-hard-type-c/img1.jpg",
-      "images": [
-        "products/storage/rack-hard-type-c/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 90,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.911Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/rack-hdd-2-5-usb3-0-wd",
@@ -14427,13 +14265,11 @@
       "stock": null,
       "keywords": "hdd rack usb3 wd راك هارد 2.5 بوصة usb 3.0 wd مركز الجزيرة هارد خارجي راك case هاردات خارجية وراكات",
       "legacyId": 89,
-      "image": "products/storage/rack-hdd-2-5-usb3-0-wd/img1.jpg",
-      "images": [
-        "products/storage/rack-hdd-2-5-usb3-0-wd/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 89,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.910Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/usb-flash-8gb",
@@ -14468,7 +14304,7 @@
       "images": [],
       "order": 88,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.910Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/usb-flash-4gb",
@@ -14503,7 +14339,7 @@
       "images": [],
       "order": 87,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.910Z"
+      "updatedAt": "2026-12-14T23:11:18.417Z"
     },
     {
       "id": "storage/usb-flash-king-stone-128gb",
@@ -14534,11 +14370,13 @@
       "stock": null,
       "keywords": "usbf-king-stone-128gb أصناف تانية اكسسوار ملحق accessory فلاشة usb king-stone 128 جيجا مركز الجزيرة",
       "legacyId": 86,
-      "image": null,
-      "images": [],
+      "image": "products/storage/usb-flash-king-stone-128gb/img1.jpg",
+      "images": [
+        "products/storage/usb-flash-king-stone-128gb/img1.jpg"
+      ],
       "order": 86,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.910Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "storage/caddy-12-7mm",
@@ -14573,7 +14411,7 @@
       "images": [],
       "order": 85,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.909Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "storage/caddy-9-5mm",
@@ -14608,7 +14446,7 @@
       "images": [],
       "order": 84,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.909Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "storage/usb-flash-32gb",
@@ -14643,7 +14481,7 @@
       "images": [],
       "order": 83,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.909Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "storage/usb-flash-16gb",
@@ -14678,7 +14516,7 @@
       "images": [],
       "order": 82,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.909Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "storage/usb-flash-64gb",
@@ -14713,7 +14551,7 @@
       "images": [],
       "order": 81,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.909Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "storage/usb-flash-king-stone-64gb",
@@ -14748,7 +14586,7 @@
       "images": [],
       "order": 80,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.909Z"
+      "updatedAt": "2026-12-14T23:11:18.416Z"
     },
     {
       "id": "chargers/cable-power-caset",
@@ -14787,7 +14625,7 @@
       "images": [],
       "order": 125,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.921Z"
+      "updatedAt": "2026-12-14T23:11:18.421Z"
     },
     {
       "id": "chargers/cable-charge-acer-sony-samsun-lenovo",
@@ -14826,7 +14664,7 @@
       "images": [],
       "order": 124,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.921Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/cable-charge-hp-toshiba",
@@ -14869,7 +14707,7 @@
       "images": [],
       "order": 123,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.921Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/cable-power-lap-new",
@@ -14908,7 +14746,7 @@
       "images": [],
       "order": 122,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.920Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/cable-power-new",
@@ -14947,7 +14785,7 @@
       "images": [],
       "order": 121,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.920Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/cable-power-lap-original",
@@ -14986,7 +14824,7 @@
       "images": [],
       "order": 120,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.920Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/cable-power-original",
@@ -15025,7 +14863,7 @@
       "images": [],
       "order": 119,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.920Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/powersupply-hp7600",
@@ -15060,7 +14898,7 @@
       "images": [],
       "order": 118,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.920Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/powersupply-original-600-800-z240-t",
@@ -15095,7 +14933,7 @@
       "images": [],
       "order": 117,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.920Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/power-supply-original-500-600-700w",
@@ -15130,7 +14968,7 @@
       "images": [],
       "order": 116,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.919Z"
+      "updatedAt": "2026-12-14T23:11:18.420Z"
     },
     {
       "id": "chargers/power-hp7900",
@@ -15165,7 +15003,7 @@
       "images": [],
       "order": 115,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.918Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/dc-male",
@@ -15200,7 +15038,7 @@
       "images": [],
       "order": 114,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.918Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/electricity-4-port-1-5m-start",
@@ -15235,7 +15073,7 @@
       "images": [],
       "order": 113,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.918Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/powersupply-original",
@@ -15270,7 +15108,7 @@
       "images": [],
       "order": 112,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.918Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/powersupply-12v-10a",
@@ -15305,7 +15143,7 @@
       "images": [],
       "order": 111,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.918Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/powersupply12v-20apoint",
@@ -15340,7 +15178,7 @@
       "images": [],
       "order": 110,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.918Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/charger-dell-original",
@@ -15379,13 +15217,11 @@
       "stock": null,
       "keywords": "charger dell orignal شاحن dell أصلي شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
       "legacyId": 109,
-      "image": "products/chargers/charger-dell-original/img1.jpg",
-      "images": [
-        "products/chargers/charger-dell-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 109,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.917Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/charger-dell-tybe-c",
@@ -15424,13 +15260,11 @@
       "stock": null,
       "keywords": "charger dell tybe شاحن dell type-c شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
       "legacyId": 108,
-      "image": "products/chargers/charger-dell-tybe-c/img1.jpg",
-      "images": [
-        "products/chargers/charger-dell-tybe-c/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 108,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.917Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/adapter-12v-2a-original",
@@ -15465,13 +15299,11 @@
       "stock": null,
       "keywords": "12v 2a adapter orignal شاحن محول باور charger adapter شواحن ومحولات محول 12 فولت 2 أمبير أصلي مركز الجزيرة",
       "legacyId": 107,
-      "image": "products/chargers/adapter-12v-2a-original/img1.jpg",
-      "images": [
-        "products/chargers/adapter-12v-2a-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 107,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.917Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/charger-laptop-mtadd",
@@ -15506,13 +15338,11 @@
       "stock": null,
       "keywords": "charger laptop شاحن لابتوب متعدد شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
       "legacyId": 106,
-      "image": "products/chargers/charger-laptop-mtadd/img1.jpg",
-      "images": [
-        "products/chargers/charger-laptop-mtadd/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 106,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.917Z"
+      "updatedAt": "2026-12-14T23:11:18.419Z"
     },
     {
       "id": "chargers/charger-acer-samsung",
@@ -15547,13 +15377,11 @@
       "stock": null,
       "keywords": "acer charger samsung شاحن acer/samsung شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
       "legacyId": 105,
-      "image": "products/chargers/charger-acer-samsung/img1.jpg",
-      "images": [
-        "products/chargers/charger-acer-samsung/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 105,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.916Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "chargers/charger-hp-original",
@@ -15592,13 +15420,11 @@
       "stock": null,
       "keywords": "charger hp orignal شاحن hp أصلي شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
       "legacyId": 104,
-      "image": "products/chargers/charger-hp-original/img1.jpg",
-      "images": [
-        "products/chargers/charger-hp-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 104,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.916Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "chargers/charger-toshiba-new",
@@ -15633,13 +15459,11 @@
       "stock": null,
       "keywords": "charger new toshiba شاحن toshiba جديد شاحن محول باور charger adapter شواحن ومحولات مركز الجزيرة",
       "legacyId": 103,
-      "image": "products/chargers/charger-toshiba-new/img1.jpg",
-      "images": [
-        "products/chargers/charger-toshiba-new/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 103,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.916Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "chargers/adapter-12v-2a-new",
@@ -15674,13 +15498,11 @@
       "stock": null,
       "keywords": "12v 2a adapter new شاحن محول باور charger adapter شواحن ومحولات محول 12 فولت 2 أمبير جديد مركز الجزيرة",
       "legacyId": 102,
-      "image": "products/chargers/adapter-12v-2a-new/img1.jpg",
-      "images": [
-        "products/chargers/adapter-12v-2a-new/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 102,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.915Z"
+      "updatedAt": "2026-12-14T23:11:18.418Z"
     },
     {
       "id": "cables/1m-cable-camera-rj-174",
@@ -15715,13 +15537,11 @@
       "stock": null,
       "keywords": "174 1m cable camera rj كابل كاميرا 1 متر rj 174 كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 176,
-      "image": "products/cables/1m-cable-camera-rj-174/img1.jpg",
-      "images": [
-        "products/cables/1m-cable-camera-rj-174/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 176,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.931Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/switsh-8port-nets",
@@ -15756,7 +15576,7 @@
       "images": [],
       "order": 175,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.931Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/tybe-c-to-hd",
@@ -15791,7 +15611,7 @@
       "images": [],
       "order": 174,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.931Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/roter-vdsl-vodafone-orange",
@@ -15826,7 +15646,7 @@
       "images": [],
       "order": 173,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.930Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/otg-phone",
@@ -15861,7 +15681,7 @@
       "images": [],
       "order": 172,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.930Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/ueb-extion-10m",
@@ -15896,7 +15716,7 @@
       "images": [],
       "order": 171,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.930Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/connecor-hd",
@@ -15931,7 +15751,7 @@
       "images": [],
       "order": 170,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.930Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/bluetooth",
@@ -15966,7 +15786,7 @@
       "images": [],
       "order": 169,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.930Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/connector-wire-network",
@@ -16001,7 +15821,7 @@
       "images": [],
       "order": 168,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.930Z"
+      "updatedAt": "2026-12-14T23:11:18.427Z"
     },
     {
       "id": "cables/roter-vdsl-we",
@@ -16036,7 +15856,7 @@
       "images": [],
       "order": 167,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.929Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/bnc",
@@ -16071,7 +15891,7 @@
       "images": [],
       "order": 166,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.929Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/hub-usb",
@@ -16106,7 +15926,7 @@
       "images": [],
       "order": 165,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.929Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/crimping-tool",
@@ -16141,7 +15961,7 @@
       "images": [],
       "order": 164,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.929Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/usb-hd-vedio-caputer",
@@ -16176,7 +15996,7 @@
       "images": [],
       "order": 163,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.929Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/splitter-hdmi-4-port",
@@ -16211,7 +16031,7 @@
       "images": [],
       "order": 162,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.929Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/net-splitter",
@@ -16246,7 +16066,7 @@
       "images": [],
       "order": 161,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.929Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/extender-hd30m",
@@ -16281,7 +16101,7 @@
       "images": [],
       "order": 160,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.928Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/cat6-1m",
@@ -16316,7 +16136,7 @@
       "images": [],
       "order": 159,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.928Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/cable-1m-original",
@@ -16355,7 +16175,7 @@
       "images": [],
       "order": 158,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.928Z"
+      "updatedAt": "2026-12-14T23:11:18.426Z"
     },
     {
       "id": "cables/lan-wf-pci-lap",
@@ -16394,7 +16214,7 @@
       "images": [],
       "order": 157,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.928Z"
+      "updatedAt": "2026-12-14T23:11:18.425Z"
     },
     {
       "id": "cables/cable-sound-usb",
@@ -16433,7 +16253,7 @@
       "images": [],
       "order": 156,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.928Z"
+      "updatedAt": "2026-12-14T23:11:18.425Z"
     },
     {
       "id": "cables/audio-converter-cable",
@@ -16472,7 +16292,7 @@
       "images": [],
       "order": 155,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.928Z"
+      "updatedAt": "2026-12-14T23:11:18.425Z"
     },
     {
       "id": "cables/cable-printer-5m",
@@ -16511,7 +16331,7 @@
       "images": [],
       "order": 154,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.928Z"
+      "updatedAt": "2026-12-14T23:11:18.425Z"
     },
     {
       "id": "cables/cable-hdmi-to-dvi",
@@ -16550,7 +16370,7 @@
       "images": [],
       "order": 153,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.927Z"
+      "updatedAt": "2026-12-14T23:11:18.425Z"
     },
     {
       "id": "cables/cable-hd-original",
@@ -16589,7 +16409,7 @@
       "images": [],
       "order": 152,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.927Z"
+      "updatedAt": "2026-12-14T23:11:18.425Z"
     },
     {
       "id": "cables/cat5-15-m",
@@ -16628,7 +16448,7 @@
       "images": [],
       "order": 151,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.927Z"
+      "updatedAt": "2026-12-14T23:11:18.424Z"
     },
     {
       "id": "cables/cat5-10-m",
@@ -16667,7 +16487,7 @@
       "images": [],
       "order": 150,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.926Z"
+      "updatedAt": "2026-12-14T23:11:18.424Z"
     },
     {
       "id": "cables/cable-audio-1-1",
@@ -16706,7 +16526,7 @@
       "images": [],
       "order": 149,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.926Z"
+      "updatedAt": "2026-12-14T23:11:18.424Z"
     },
     {
       "id": "cables/cable-aux-2-1",
@@ -16745,7 +16565,7 @@
       "images": [],
       "order": 148,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.926Z"
+      "updatedAt": "2026-12-14T23:11:18.424Z"
     },
     {
       "id": "cables/cable-telephone",
@@ -16784,7 +16604,7 @@
       "images": [],
       "order": 147,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.926Z"
+      "updatedAt": "2026-12-14T23:11:18.424Z"
     },
     {
       "id": "cables/cable-usb-extension-1-5m",
@@ -16823,7 +16643,7 @@
       "images": [],
       "order": 146,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.926Z"
+      "updatedAt": "2026-12-14T23:11:18.424Z"
     },
     {
       "id": "cables/lan-usb",
@@ -16862,7 +16682,7 @@
       "images": [],
       "order": 145,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.926Z"
+      "updatedAt": "2026-12-14T23:11:18.424Z"
     },
     {
       "id": "cables/lan-usb-wf-nano",
@@ -16901,7 +16721,7 @@
       "images": [],
       "order": 144,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.926Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/lan-usb-wf-pc-tv-max",
@@ -16940,7 +16760,7 @@
       "images": [],
       "order": 143,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.925Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/cat5-1m",
@@ -16979,7 +16799,7 @@
       "images": [],
       "order": 142,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.925Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/cable-usb-extension-3m",
@@ -17018,7 +16838,7 @@
       "images": [],
       "order": 141,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.925Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/cable-printer-3m",
@@ -17057,7 +16877,7 @@
       "images": [],
       "order": 140,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.925Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/cable-printer-1-5m-original",
@@ -17096,7 +16916,7 @@
       "images": [],
       "order": 139,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.925Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/cable-printer-1-5m",
@@ -17135,7 +16955,7 @@
       "images": [],
       "order": 138,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.924Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/cable-hd-5m",
@@ -17174,7 +16994,7 @@
       "images": [],
       "order": 137,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.924Z"
+      "updatedAt": "2026-12-14T23:11:18.423Z"
     },
     {
       "id": "cables/cable-hd-3m",
@@ -17213,7 +17033,7 @@
       "images": [],
       "order": 136,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.924Z"
+      "updatedAt": "2026-12-14T23:11:18.422Z"
     },
     {
       "id": "cables/cable-display-to-hd",
@@ -17252,7 +17072,7 @@
       "images": [],
       "order": 135,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.924Z"
+      "updatedAt": "2026-12-14T23:11:18.422Z"
     },
     {
       "id": "cables/cable-display-original",
@@ -17291,7 +17111,7 @@
       "images": [],
       "order": 134,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.924Z"
+      "updatedAt": "2026-12-14T23:11:18.422Z"
     },
     {
       "id": "cables/extender-vga-60m",
@@ -17326,13 +17146,11 @@
       "stock": null,
       "keywords": "60m extender vga اكستندر vga 60 متر كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 133,
-      "image": "products/cables/extender-vga-60m/img1.jpg",
-      "images": [
-        "products/cables/extender-vga-60m/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 133,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.924Z"
+      "updatedAt": "2026-12-14T23:11:18.422Z"
     },
     {
       "id": "cables/vga-8pin",
@@ -17367,13 +17185,11 @@
       "stock": null,
       "keywords": "8pin vga كابل vga 8 بن كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 132,
-      "image": "products/cables/vga-8pin/img1.jpg",
-      "images": [
-        "products/cables/vga-8pin/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 132,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.923Z"
+      "updatedAt": "2026-12-14T23:11:18.422Z"
     },
     {
       "id": "cables/vga-to-hdtv",
@@ -17408,13 +17224,11 @@
       "stock": null,
       "keywords": "hdtv to vga كابل vga إلى hdtv كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 131,
-      "image": "products/cables/vga-to-hdtv/img1.jpg",
-      "images": [
-        "products/cables/vga-to-hdtv/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 131,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.923Z"
+      "updatedAt": "2026-12-14T23:11:18.421Z"
     },
     {
       "id": "cables/cable-vga-5m-new",
@@ -17449,13 +17263,11 @@
       "stock": null,
       "keywords": "5m cable new vga كابل vga 5 متر جديد كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 130,
-      "image": "products/cables/cable-vga-5m-new/img1.jpg",
-      "images": [
-        "products/cables/cable-vga-5m-new/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 130,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.923Z"
+      "updatedAt": "2026-12-14T23:11:18.421Z"
     },
     {
       "id": "cables/cable-display-to-vga",
@@ -17490,13 +17302,11 @@
       "stock": null,
       "keywords": "cable display to vga كابل displayport إلى vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 129,
-      "image": "products/cables/cable-display-to-vga/img1.jpg",
-      "images": [
-        "products/cables/cable-display-to-vga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 129,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.923Z"
+      "updatedAt": "2026-12-14T23:11:18.421Z"
     },
     {
       "id": "cables/cable-hd-to-vga",
@@ -17531,13 +17341,11 @@
       "stock": null,
       "keywords": "cable hd to vga كابل hdmi إلى vga كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 128,
-      "image": "products/cables/cable-hd-to-vga/img1.jpg",
-      "images": [
-        "products/cables/cable-hd-to-vga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 128,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.922Z"
+      "updatedAt": "2026-12-14T23:11:18.421Z"
     },
     {
       "id": "cables/cable-vga-new",
@@ -17572,13 +17380,11 @@
       "stock": null,
       "keywords": "cable new vga كابل vga جديد كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 127,
-      "image": "products/cables/cable-vga-new/img1.jpg",
-      "images": [
-        "products/cables/cable-vga-new/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 127,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.922Z"
+      "updatedAt": "2026-12-14T23:11:18.421Z"
     },
     {
       "id": "cables/cable-vga-original",
@@ -17613,13 +17419,11 @@
       "stock": null,
       "keywords": "cable orignal vga كابل vga أصلي كابل vga شاشة توصيل كابلات VGA مركز الجزيرة",
       "legacyId": 126,
-      "image": "products/cables/cable-vga-original/img1.jpg",
-      "images": [
-        "products/cables/cable-vga-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 126,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.921Z"
+      "updatedAt": "2026-12-14T23:11:18.421Z"
     },
     {
       "id": "monitors/screen-15-6-slim-small-nt-frameless",
@@ -17654,13 +17458,11 @@
       "stock": null,
       "keywords": "15 frameless nt screen slim small شاشات لابتوب شاشة لابتوب 15.6 بوصة سليم nt صغيرة بدون إطار شاشة لابتوب lcd display مركز الجزيرة",
       "legacyId": 187,
-      "image": "products/monitors/screen-15-6-slim-small-nt-frameless/img1.jpg",
-      "images": [
-        "products/monitors/screen-15-6-slim-small-nt-frameless/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 187,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.937Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "monitors/screen-15-6-slim-40pin-used-original",
@@ -17695,13 +17497,11 @@
       "stock": null,
       "keywords": "15 40pin orignal screen slim used شاشات لابتوب شاشة لابتوب 15.6 بوصة سليم 40 بن مستعملة/أصلية شاشة لابتوب lcd display مركز الجزيرة",
       "legacyId": 186,
-      "image": "products/monitors/screen-15-6-slim-40pin-used-original/img1.jpg",
-      "images": [
-        "products/monitors/screen-15-6-slim-40pin-used-original/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 186,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.937Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "monitors/screen-14-led-30pin",
@@ -17736,13 +17536,11 @@
       "stock": null,
       "keywords": "14 30pin led screen شاشات لابتوب شاشة لابتوب 14 بوصة led 30 بن شاشة لابتوب lcd display مركز الجزيرة",
       "legacyId": 185,
-      "image": "products/monitors/screen-14-led-30pin/img1.jpg",
-      "images": [
-        "products/monitors/screen-14-led-30pin/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 185,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.936Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "monitors/screen-14-1-slim-40pin",
@@ -17777,13 +17575,11 @@
       "stock": null,
       "keywords": "14 40pin screen slim شاشات لابتوب شاشة لابتوب 14.1 بوصة سليم 40 بن شاشة لابتوب lcd display مركز الجزيرة",
       "legacyId": 184,
-      "image": "products/monitors/screen-14-1-slim-40pin/img1.jpg",
-      "images": [
-        "products/monitors/screen-14-1-slim-40pin/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 184,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.936Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "monitors/screen-15-6-slim-30pin-fhd",
@@ -17818,13 +17614,11 @@
       "stock": null,
       "keywords": "15 30pin fhd screen slim شاشات لابتوب شاشة لابتوب 15.6 بوصة fhd سليم 30 بن شاشة لابتوب lcd display مركز الجزيرة",
       "legacyId": 183,
-      "image": "products/monitors/screen-15-6-slim-30pin-fhd/img1.jpg",
-      "images": [
-        "products/monitors/screen-15-6-slim-30pin-fhd/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 183,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.936Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "monitors/screen-15-6-led-normal",
@@ -17859,13 +17653,11 @@
       "stock": null,
       "keywords": "15 led normal screen شاشات لابتوب شاشة لابتوب 15.6 بوصة led عادية شاشة لابتوب lcd display مركز الجزيرة",
       "legacyId": 182,
-      "image": "products/monitors/screen-15-6-led-normal/img1.jpg",
-      "images": [
-        "products/monitors/screen-15-6-led-normal/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 182,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.936Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "monitors/screen-15-6-hd-slim-30pin",
@@ -17900,13 +17692,11 @@
       "stock": null,
       "keywords": "15 30pin hd screen slim شاشات لابتوب شاشة لابتوب 15.6 بوصة hd سليم 30 بن شاشة لابتوب lcd display مركز الجزيرة",
       "legacyId": 181,
-      "image": "products/monitors/screen-15-6-hd-slim-30pin/img1.jpg",
-      "images": [
-        "products/monitors/screen-15-6-hd-slim-30pin/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 181,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.935Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "monitors/screen-22-hp-dell",
@@ -17941,13 +17731,11 @@
       "stock": null,
       "keywords": "22 dell hp screen شاشات كمبيوتر شاشة 22 بوصة hp/dell شاشة مونيتور monitor screen مركز الجزيرة",
       "legacyId": 180,
-      "image": "products/monitors/screen-22-hp-dell/img1.jpg",
-      "images": [
-        "products/monitors/screen-22-hp-dell/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 180,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.935Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "monitors/screen-24-dell-hdmi",
@@ -17982,13 +17770,11 @@
       "stock": null,
       "keywords": "24 dell hdmi screen شاشات كمبيوتر شاشة dell 24 بوصة hdmi شاشة مونيتور monitor screen مركز الجزيرة",
       "legacyId": 179,
-      "image": "products/monitors/screen-24-dell-hdmi/img1.jpg",
-      "images": [
-        "products/monitors/screen-24-dell-hdmi/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 179,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.934Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "monitors/screen-hp-23-7",
@@ -18027,13 +17813,11 @@
       "stock": null,
       "keywords": "23 hp screen شاشات كمبيوتر شاشة hp 23.7 بوصة شاشة مونيتور monitor screen مركز الجزيرة",
       "legacyId": 178,
-      "image": "products/monitors/screen-hp-23-7/img1.jpg",
-      "images": [
-        "products/monitors/screen-hp-23-7/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 178,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.932Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "monitors/screen-24-hp-dell-black-frmaless",
@@ -18068,13 +17852,11 @@
       "stock": null,
       "keywords": "24 black dell frmaless hp screen شاشات كمبيوتر شاشة 24 بوصة hp/dell سوداء فريم ليس شاشة مونيتور monitor screen مركز الجزيرة",
       "legacyId": 177,
-      "image": "products/monitors/screen-24-hp-dell-black-frmaless/img1.jpg",
-      "images": [
-        "products/monitors/screen-24-hp-dell-black-frmaless/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 177,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.932Z"
+      "updatedAt": "2026-12-14T23:11:18.428Z"
     },
     {
       "id": "laptop-parts/vga-2gb-nv-quadro-k2000",
@@ -18109,13 +17891,11 @@
       "stock": null,
       "keywords": "2gb k2000 nv quadro vga كابل vga شاشة توصيل كابلات VGA كارت شاشة nvidia quadro k2000 2 جيجا مركز الجزيرة",
       "legacyId": 233,
-      "image": "products/laptop-parts/vga-2gb-nv-quadro-k2000/img1.jpg",
-      "images": [
-        "products/laptop-parts/vga-2gb-nv-quadro-k2000/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 233,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.950Z"
+      "updatedAt": "2026-12-14T23:11:18.436Z"
     },
     {
       "id": "laptop-parts/socket-cable-dell-15",
@@ -18158,7 +17938,7 @@
       "images": [],
       "order": 232,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.950Z"
+      "updatedAt": "2026-12-14T23:11:18.436Z"
     },
     {
       "id": "laptop-parts/socket-cable-hp-pavilon-15",
@@ -18201,7 +17981,7 @@
       "images": [],
       "order": 231,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.950Z"
+      "updatedAt": "2026-12-14T23:11:18.436Z"
     },
     {
       "id": "laptop-parts/bt-dell-latudi-5570",
@@ -18246,7 +18026,7 @@
       ],
       "order": 230,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.950Z"
+      "updatedAt": "2026-12-14T23:11:18.435Z"
     },
     {
       "id": "laptop-parts/bt-dell-5010-5110",
@@ -18291,7 +18071,7 @@
       ],
       "order": 229,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.949Z"
+      "updatedAt": "2026-12-14T23:11:18.435Z"
     },
     {
       "id": "laptop-parts/bt-dell-n5010",
@@ -18330,13 +18110,11 @@
       "stock": null,
       "keywords": "bt dell n5010 بطاريات لابتوب بطارية بطاريات لابتوب battery بطارية لابتوب dell n5010 مركز الجزيرة",
       "legacyId": 228,
-      "image": "products/laptop-parts/bt-dell-n5010/img1.jpg",
-      "images": [
-        "products/laptop-parts/bt-dell-n5010/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 228,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.949Z"
+      "updatedAt": "2026-12-14T23:11:18.435Z"
     },
     {
       "id": "laptop-parts/bt-dell-5580-giknx",
@@ -18381,7 +18159,7 @@
       ],
       "order": 227,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.949Z"
+      "updatedAt": "2026-12-14T23:11:18.435Z"
     },
     {
       "id": "laptop-parts/bt-hp640g1-ca06",
@@ -18422,7 +18200,7 @@
       ],
       "order": 226,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.949Z"
+      "updatedAt": "2026-12-14T23:11:18.435Z"
     },
     {
       "id": "laptop-parts/bt-hp840-745-g3",
@@ -18463,7 +18241,7 @@
       ],
       "order": 225,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.948Z"
+      "updatedAt": "2026-12-14T23:11:18.435Z"
     },
     {
       "id": "laptop-parts/bt-dell-3521",
@@ -18508,7 +18286,7 @@
       ],
       "order": 224,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.948Z"
+      "updatedAt": "2026-12-14T23:11:18.434Z"
     },
     {
       "id": "laptop-parts/bt-hp-4530s",
@@ -18543,13 +18321,11 @@
       "stock": null,
       "keywords": "4530s bt hp بطاريات لابتوب بطارية بطاريات لابتوب battery بطارية لابتوب hp 4530s مركز الجزيرة",
       "legacyId": 223,
-      "image": "products/laptop-parts/bt-hp-4530s/img1.jpg",
-      "images": [
-        "products/laptop-parts/bt-hp-4530s/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 223,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.948Z"
+      "updatedAt": "2026-12-14T23:11:18.434Z"
     },
     {
       "id": "laptop-parts/bt-hp640-650g5",
@@ -18590,7 +18366,7 @@
       ],
       "order": 222,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.948Z"
+      "updatedAt": "2026-12-14T23:11:18.434Z"
     },
     {
       "id": "laptop-parts/bt-hp650-640g2",
@@ -18631,7 +18407,7 @@
       ],
       "order": 221,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.947Z"
+      "updatedAt": "2026-12-14T23:11:18.434Z"
     },
     {
       "id": "laptop-parts/hdd-connector-cable-hp-dell",
@@ -18666,13 +18442,11 @@
       "stock": null,
       "keywords": "cable connector dell hdd hp كابل توصيل هارد hp/dell مركز الجزيرة هارد تخزين hdd hard disk هاردات",
       "legacyId": 220,
-      "image": "products/laptop-parts/hdd-connector-cable-hp-dell/img1.jpg",
-      "images": [
-        "products/laptop-parts/hdd-connector-cable-hp-dell/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 220,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.946Z"
+      "updatedAt": "2026-12-14T23:11:18.434Z"
     },
     {
       "id": "laptop-parts/keyboard-dell-latudio-5570-backlight",
@@ -18711,13 +18485,11 @@
       "stock": null,
       "keywords": "5570 backlight dell kb latudio كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell latitude 5570 بإضاءة مركز الجزيرة",
       "legacyId": 219,
-      "image": "products/laptop-parts/keyboard-dell-latudio-5570-backlight/img1.jpg",
-      "images": [
-        "products/laptop-parts/keyboard-dell-latudio-5570-backlight/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 219,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.946Z"
+      "updatedAt": "2026-12-14T23:11:18.434Z"
     },
     {
       "id": "laptop-parts/keyboard-hp-pavilion-15-a",
@@ -18756,13 +18528,11 @@
       "stock": null,
       "keywords": "15-a hp kb pavilion كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب hp pavilion 15-a مركز الجزيرة",
       "legacyId": 218,
-      "image": "products/laptop-parts/keyboard-hp-pavilion-15-a/img1.jpg",
-      "images": [
-        "products/laptop-parts/keyboard-hp-pavilion-15-a/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 218,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.945Z"
+      "updatedAt": "2026-12-14T23:11:18.433Z"
     },
     {
       "id": "laptop-parts/keyboard-lenovo-ideapad-320-15-330-15-520",
@@ -18803,7 +18573,7 @@
       ],
       "order": 217,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.944Z"
+      "updatedAt": "2026-12-14T23:11:18.433Z"
     },
     {
       "id": "laptop-parts/keyboard-hp-640-g2",
@@ -18848,7 +18618,7 @@
       ],
       "order": 216,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.944Z"
+      "updatedAt": "2026-12-14T23:11:18.433Z"
     },
     {
       "id": "laptop-parts/keyboard-hp650g2-g3",
@@ -18889,7 +18659,7 @@
       ],
       "order": 215,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.944Z"
+      "updatedAt": "2026-12-14T23:11:18.433Z"
     },
     {
       "id": "laptop-parts/keyboard-dell-e6440",
@@ -18934,7 +18704,7 @@
       ],
       "order": 214,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.944Z"
+      "updatedAt": "2026-12-14T23:11:18.432Z"
     },
     {
       "id": "laptop-parts/keyboard-dell-3521",
@@ -18979,7 +18749,7 @@
       ],
       "order": 213,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.943Z"
+      "updatedAt": "2026-12-14T23:11:18.432Z"
     },
     {
       "id": "laptop-parts/keyboard-dell-3542",
@@ -19018,13 +18788,11 @@
       "stock": null,
       "keywords": "3542 dell kb كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell 3542 مركز الجزيرة",
       "legacyId": 212,
-      "image": "products/laptop-parts/keyboard-dell-3542/img1.jpg",
-      "images": [
-        "products/laptop-parts/keyboard-dell-3542/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 212,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.943Z"
+      "updatedAt": "2026-12-14T23:11:18.432Z"
     },
     {
       "id": "laptop-parts/keyboard-toshiba-c850",
@@ -19065,7 +18833,7 @@
       ],
       "order": 211,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.943Z"
+      "updatedAt": "2026-12-14T23:11:18.432Z"
     },
     {
       "id": "laptop-parts/keyboard-toshiba-c50",
@@ -19106,7 +18874,7 @@
       ],
       "order": 210,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.943Z"
+      "updatedAt": "2026-12-14T23:11:18.432Z"
     },
     {
       "id": "laptop-parts/keyboard-hp8470-6470-8460p",
@@ -19147,7 +18915,7 @@
       ],
       "order": 209,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.942Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/keyboard-dell-6430",
@@ -19182,13 +18950,11 @@
       "stock": null,
       "keywords": "6430 dell kb كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell 6430 مركز الجزيرة",
       "legacyId": 208,
-      "image": "products/laptop-parts/keyboard-dell-6430/img1.jpg",
-      "images": [
-        "products/laptop-parts/keyboard-dell-6430/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 208,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.942Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/keyboard-dell-5110",
@@ -19227,13 +18993,11 @@
       "stock": null,
       "keywords": "5110 dell kb كيبورد كيبورد كيبوردات لوحة مفاتيح keyboard كيبورد لابتوب dell 5110 مركز الجزيرة",
       "legacyId": 207,
-      "image": "products/laptop-parts/keyboard-dell-5110/img1.jpg",
-      "images": [
-        "products/laptop-parts/keyboard-dell-5110/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 207,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.942Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/ram-16gb-ddr4-lap",
@@ -19268,13 +19032,11 @@
       "stock": null,
       "keywords": "16gb ddr4 lap ram رام 16 جيجا ddr4 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
       "legacyId": 206,
-      "image": "products/laptop-parts/ram-16gb-ddr4-lap/img1.jpg",
-      "images": [
-        "products/laptop-parts/ram-16gb-ddr4-lap/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 206,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.941Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/ram-2gb-ddr3",
@@ -19309,13 +19071,11 @@
       "stock": null,
       "keywords": "2gb ddr3 ram رام 2 جيجا ddr3 رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
       "legacyId": 205,
-      "image": "products/laptop-parts/ram-2gb-ddr3/img1.jpg",
-      "images": [
-        "products/laptop-parts/ram-2gb-ddr3/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 205,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.941Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/ram-2gb-ddr3-lap",
@@ -19350,13 +19110,11 @@
       "stock": null,
       "keywords": "2gb ddr3 lap ram رام 2 جيجا ddr3 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
       "legacyId": 204,
-      "image": "products/laptop-parts/ram-2gb-ddr3-lap/img1.jpg",
-      "images": [
-        "products/laptop-parts/ram-2gb-ddr3-lap/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 204,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.941Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/ram-4gb-ddr3-lap",
@@ -19391,13 +19149,11 @@
       "stock": null,
       "keywords": "4gb ddr3 lap ram رام 4 جيجا ddr3 لابتوب رام ميموري ذاكرة ram memory رامات مركز الجزيرة",
       "legacyId": 203,
-      "image": "products/laptop-parts/ram-4gb-ddr3-lap/img1.jpg",
-      "images": [
-        "products/laptop-parts/ram-4gb-ddr3-lap/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 203,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.940Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/socket-hp745g3-840g5",
@@ -19432,7 +19188,7 @@
       "images": [],
       "order": 202,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.940Z"
+      "updatedAt": "2026-12-14T23:11:18.431Z"
     },
     {
       "id": "laptop-parts/dell-5537-flata",
@@ -19471,7 +19227,7 @@
       "images": [],
       "order": 201,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.940Z"
+      "updatedAt": "2026-12-14T23:11:18.430Z"
     },
     {
       "id": "laptop-parts/converter-hard-lap-dell",
@@ -19510,7 +19266,7 @@
       "images": [],
       "order": 200,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.940Z"
+      "updatedAt": "2026-12-14T23:11:18.430Z"
     },
     {
       "id": "laptop-parts/case-atx-original-fargha",
@@ -19545,7 +19301,7 @@
       "images": [],
       "order": 199,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.939Z"
+      "updatedAt": "2026-12-14T23:11:18.430Z"
     },
     {
       "id": "laptop-parts/mb-hp-5850",
@@ -19584,7 +19340,7 @@
       "images": [],
       "order": 198,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.939Z"
+      "updatedAt": "2026-12-14T23:11:18.430Z"
     },
     {
       "id": "laptop-parts/hanger-dell-latudio-5530",
@@ -19623,7 +19379,7 @@
       "images": [],
       "order": 197,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.939Z"
+      "updatedAt": "2026-12-14T23:11:18.430Z"
     },
     {
       "id": "laptop-parts/fan-hp-mini",
@@ -19662,7 +19418,7 @@
       "images": [],
       "order": 196,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.939Z"
+      "updatedAt": "2026-12-14T23:11:18.430Z"
     },
     {
       "id": "laptop-parts/converter-hp-envy",
@@ -19701,7 +19457,7 @@
       "images": [],
       "order": 195,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.938Z"
+      "updatedAt": "2026-12-14T23:11:18.430Z"
     },
     {
       "id": "laptop-parts/cd-drive",
@@ -19736,7 +19492,7 @@
       "images": [],
       "order": 194,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.938Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "laptop-parts/cpu-ci5th2",
@@ -19771,7 +19527,7 @@
       "images": [],
       "order": 193,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.938Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "laptop-parts/fan-dell-6430",
@@ -19806,7 +19562,7 @@
       "images": [],
       "order": 192,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.938Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "laptop-parts/fan-hp-15-a",
@@ -19845,7 +19601,7 @@
       "images": [],
       "order": 191,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.938Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "laptop-parts/cpu-i3th2",
@@ -19880,7 +19636,7 @@
       "images": [],
       "order": 190,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.938Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "laptop-parts/mb-gen2",
@@ -19915,7 +19671,7 @@
       "images": [],
       "order": 189,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.937Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "laptop-parts/fan-used-cpu-power",
@@ -19950,7 +19706,7 @@
       "images": [],
       "order": 188,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.937Z"
+      "updatedAt": "2026-12-14T23:11:18.429Z"
     },
     {
       "id": "cameras/kamyra-kharga-alwan-bdwn-mayk-2-myga",
@@ -19985,13 +19741,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة خارجية 2 ميجا ألوان بدون مايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 244,
-      "image": "products/cameras/kamyra-kharga-alwan-bdwn-mayk-2-myga/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-kharga-alwan-bdwn-mayk-2-myga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 244,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.953Z"
+      "updatedAt": "2026-12-14T23:11:18.437Z"
     },
     {
       "id": "cameras/kamyra-dakhla-alwan-mayk-2-myga",
@@ -20026,13 +19780,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة داخلية 2 ميجا ألوان بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 243,
-      "image": "products/cameras/kamyra-dakhla-alwan-mayk-2-myga/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-dakhla-alwan-mayk-2-myga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 243,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.953Z"
+      "updatedAt": "2026-12-14T23:11:18.437Z"
     },
     {
       "id": "cameras/kamyra-kharga-alwan-mayk-5-myga",
@@ -20067,13 +19819,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة خارجية 5 ميجا ألوان بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 242,
-      "image": "products/cameras/kamyra-kharga-alwan-mayk-5-myga/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-kharga-alwan-mayk-5-myga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 242,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.953Z"
+      "updatedAt": "2026-12-14T23:11:18.437Z"
     },
     {
       "id": "cameras/kamyra-dakhla-aadya-mayk-2-myga",
@@ -20108,13 +19858,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة داخلية عادية 2 ميجا بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 241,
-      "image": "products/cameras/kamyra-dakhla-aadya-mayk-2-myga/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-dakhla-aadya-mayk-2-myga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 241,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.952Z"
+      "updatedAt": "2026-12-14T23:11:18.437Z"
     },
     {
       "id": "cameras/kamyra-dakhla-aadya-bdwn-mayk-2-myga",
@@ -20149,13 +19897,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة داخلية عادية 2 ميجا بدون مايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 240,
-      "image": "products/cameras/kamyra-dakhla-aadya-bdwn-mayk-2-myga/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-dakhla-aadya-bdwn-mayk-2-myga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 240,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.952Z"
+      "updatedAt": "2026-12-14T23:11:18.437Z"
     },
     {
       "id": "cameras/kamyra-kharga-alwan-mayk-5-myga-astbaad",
@@ -20190,13 +19936,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة خارجية 5 ميجا ألوان بمايك (استبعاد) كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 239,
-      "image": "products/cameras/kamyra-kharga-alwan-mayk-5-myga-astbaad/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-kharga-alwan-mayk-5-myga-astbaad/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 239,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.952Z"
+      "updatedAt": "2026-12-14T23:11:18.437Z"
     },
     {
       "id": "cameras/kamyra-kharga-aadya-mayk-2-myga",
@@ -20231,13 +19975,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة خارجية عادية 2 ميجا بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 238,
-      "image": "products/cameras/kamyra-kharga-aadya-mayk-2-myga/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-kharga-aadya-mayk-2-myga/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 238,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.952Z"
+      "updatedAt": "2026-12-14T23:11:18.437Z"
     },
     {
       "id": "cameras/kamyra-kharga-2-myga-alwan-mayk",
@@ -20272,13 +20014,11 @@
       "stock": null,
       "keywords": "كاميرا مراقبة خارجية 2 ميجا ألوان بمايك كاميرا مراقبة سيستم cctv camera كاميرات مراقبة مركز الجزيرة",
       "legacyId": 237,
-      "image": "products/cameras/kamyra-kharga-2-myga-alwan-mayk/img1.jpg",
-      "images": [
-        "products/cameras/kamyra-kharga-2-myga-alwan-mayk/img1.jpg"
-      ],
+      "image": null,
+      "images": [],
       "order": 237,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.951Z"
+      "updatedAt": "2026-12-14T23:11:18.436Z"
     },
     {
       "id": "cameras/da-fa-ar-8-bwrt-2-myga",
@@ -20313,7 +20053,7 @@
       "images": [],
       "order": 236,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.951Z"
+      "updatedAt": "2026-12-14T23:11:18.436Z"
     },
     {
       "id": "cameras/da-fa-ar-8-bwrt-5-myga",
@@ -20348,7 +20088,7 @@
       "images": [],
       "order": 235,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.951Z"
+      "updatedAt": "2026-12-14T23:11:18.436Z"
     },
     {
       "id": "cameras/da-fa-ar-4-bwrt-5-myga",
@@ -20383,7 +20123,7 @@
       "images": [],
       "order": 234,
       "theme": null,
-      "updatedAt": "2026-12-14T22:52:35.951Z"
+      "updatedAt": "2026-12-14T23:11:18.436Z"
     }
   ]
 }
