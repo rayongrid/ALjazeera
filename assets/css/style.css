@@ -652,3 +652,14 @@ body.no-browse #cats,body.no-browse a[href$="/store/"]{display:none!important}
 /* أيقونات التواصل في التذييل: توسيط تام داخل الدائرة */
 #fsoc a,.fsoc a{display:grid!important;place-items:center;width:44px;height:44px;padding:0!important;border-radius:50%;line-height:1}
 #fsoc a i,.fsoc a i{display:block;line-height:1;font-size:21px;margin:0!important;transform:none!important}
+
+/* ---- عنوان الصفحة الواحد: عنصر العنوان الخاص بالعرض النشط يصبح h1 عند البناء، والبقية بنفس الشكل دون أن تكون عناوين ---- */
+.vt{font:700 clamp(20px,3vw,28px)/1.4 Cairo,sans-serif;color:var(--ink)}
+.mnb .mnbt{font:700 22px Cairo,sans-serif;color:#0F2A4A}
+.nsj .nsjt{font-size:1.05em}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* «نتائج قريبة»: عنوان البحث المرن قبل شبكة النتائج */
+.nearh{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#FFF6E9;border:1px solid #FFD9A6;color:#5A3B12;border-radius:18px 18px 18px 6px;padding:10px 14px;font:500 13.5px/1.75 Cairo,sans-serif}
+.nearh i{color:#F28C38;font-size:19px}
+.nearh b{font-size:15px}
+.nearh span{flex:1 1 100%;color:#6B4A1E}

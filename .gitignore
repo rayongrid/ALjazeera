@@ -3,6 +3,8 @@ node_modules/
 data/env.json
 # ملفات تُولَّد تلقائيًا بـ npm run build (عند النشر وفي برنامج الإدارة) — لا تُرفع إلى المستودع
 data/products.json
+data/index.json
+data/cat/
 product/
 store/
 about/
@@ -17,3 +19,4 @@ robots.txt
 .tmp
 *.tmp
 data/status.json
+offline/

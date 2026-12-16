@@ -27,7 +27,12 @@ var cat = function (id) { return CATS.filter(function (c) { return c.slug == id;
 var pid = function (id) { return BY[id]; };
 var purl = function (p) { return B + "/product/" + p.id.split("/").map(encodeURIComponent).join("/") + "/"; };
 var digits = function (s) { return String(s || "").replace(/\D/g, ""); };
-function waNum() { return digits(cfg.whatsapp); }
+// رقم واتساب المنتج/التصنيف إن وُجد، وإلا الرقم العام للمتجر
+function waNum(p) {
+  var n = p && p.whatsapp ? digits(p.whatsapp) : "";
+  if (!n && p && p.categoryWhatsapp) n = digits(p.categoryWhatsapp);
+  return n || digits(cfg.whatsapp);
+}
 /* رسالة واتساب للمنتج: الاسم + الكود + السعر + أهم المواصفات + الرابط */
 function prodMsg(p, ask) {
   var L = [ask ? "أرغب في معرفة سعر المنتج التالي:" : p.inStock ? "أرغب في طلب المنتج التالي:" : "أرغب في معرفة موعد توفر المنتج التالي:", "", "🛍️ *" + p.name + "*", "🔖 الكود: " + p.id];
@@ -100,7 +105,7 @@ function priceHTML(p, big) {
   var modes = p.priceMode, parts = [];
   if (can("prices") && modes.indexOf("price") > -1 && p.price) parts.push('<div class="price">' + money(p.price) + (p.oldPrice ? "<s>" + money(p.oldPrice) + "</s>" : "") + "</div>");
   if (modes.indexOf("text") > -1 && p.priceText) parts.push('<div class="ptx">' + esc(p.priceText) + "</div>");
-  if (!parts.length) parts.push('<a class="ask" href="' + wa(prodMsg(p, true), waNum()) + '" target="_blank" rel="noopener">استفسر عن السعر</a>');
+  if (!parts.length) parts.push('<a class="ask" href="' + wa(prodMsg(p, true), waNum(p)) + '" target="_blank" rel="noopener">استفسر عن السعر</a>');
   return parts.join("");
 }
 function card(p) {
@@ -123,7 +128,7 @@ function card(p) {
     '<a class="pic' + (p.image ? " has" : "") + '" href="' + purl(p) + '" tabindex="-1" aria-hidden="true" style="--a:' + t[0] + ";--b:" + t[1] + '">' + picInner(p) + "</a>" +
     '<div class="meta">' + esc(p.brand) + '</div><h3><a href="' + purl(p) + '">' + q + "</a></h3>" + priceHTML(p) +
     '<div class="acts"><button class="btn add" data-a="' + id + '"' + (p.inStock ? "" : " disabled") + '><span class="n"><i class="ti ti-shopping-bag"></i>أضف للسلة</span><span class="y"><i class="ti ti-check"></i>تمت الإضافة</span></button>' +
-    '<a class="btn now" href="' + wa(prodMsg(p), waNum()) + '" target="_blank" rel="noopener" aria-label="اطلب عبر واتساب"><i class="ti ti-brand-whatsapp"></i></a></div></article>';
+    '<a class="btn now" href="' + wa(prodMsg(p), waNum(p)) + '" target="_blank" rel="noopener" aria-label="اطلب عبر واتساب"><i class="ti ti-brand-whatsapp"></i></a></div></article>';
 }
 // صور المنتج: إن فشل تحميل الصورة نعود إلى الأيقونة بهدوء
 document.addEventListener("error", function (e) {
@@ -225,9 +230,27 @@ function chips() {
   $("#act").innerHTML = h; var n = nFil(); $("#fn").textContent = n; $("#fn").classList.toggle("z", !n);
 }
 $("#act").onclick = function (e) { var b = e.target.closest("[data-x]"); if (!b) return; var k = b.dataset.x; if (k == "p") { A.pf = ""; A.pt = ""; } else if (k == "sets") { A.cs = ""; A.bs = ""; } else A[k] = D[k]; N = 12; draw(); };
+// مطابقة مرنة (OR) بنفس الفلاتر غير النصية: تُعرض تحت عنوان «نتائج قريبة» بدل صفحة فاضية
+function nearList(q) {
+  if (!q || !can("search")) return [];
+  var pool = P.filter(function (p) {
+    return (A.c == "all" || p.category == A.c) && inSets(p) && (!A.b || p.brand == A.b) && (!A.st || p.inStock) &&
+      (!A.pf || (p.price && p.price >= +A.pf)) && (!A.pt || (p.price && p.price <= +A.pt)) && (!A.k || inK(p, A.k));
+  });
+  return window.ALJSearch.relaxed ? window.ALJSearch.relaxed(pool, q) : [];
+}
 function draw() {
   var r = list(); syncUI(); card.q = A.q && A.q.charAt(0) != "#" ? A.q : "";
-  $("#gd").innerHTML = r.length ? r.slice(0, N).map(card).join("") : '<div class="empty"><i class="ti ti-search" style="font-size:32px"></i><p>لا توجد نتائج مطابقة. جرّب كلمة أخرى أو استفسر عبر واتساب.</p>' + dymHtml(r) + '<button class="btn b2" type="button" id="clr">مسح البحث والفلاتر</button></div>';
+  var rel = !r.length && A.q ? nearList(A.q) : [], html;
+  if (r.length) html = r.slice(0, N).map(card).join("");
+  else if (rel.length) {
+    card.q = A.q;
+    html = '<div class="nearh"><i class="ti ti-zoom-question"></i><b>نتائج قريبة</b><span>مفيش نتائج مطابقة لكل كلمات البحث، دي أقرب المنتجات لـ «' + esc(A.q) + '»</span></div>' +
+      rel.slice(0, N).map(card).join("") +
+      '<div class="empty" style="grid-column:1/-1"><p>لو مش لاقي اللي بتدور عليه، كلّمنا على واتساب ونوفّره لك.</p>' + dymHtml(r) + '<button class="btn b2" type="button" id="clr">مسح البحث والفلاتر</button></div>';
+    card.q = "";
+  } else html = '<div class="empty"><i class="ti ti-search" style="font-size:32px"></i><p>لا توجد نتائج مطابقة. جرّب كلمة أخرى أو استفسر عبر واتساب.</p>' + dymHtml(r) + '<button class="btn b2" type="button" id="clr">مسح البحث والفلاتر</button></div>';
+  $("#gd").innerHTML = html;
   card.q = "";
   $("#mo").style.display = r.length > N ? "inline-flex" : "none"; $("#rc").textContent = r.length + " منتج";
   $("#stt").textContent = A.c != "all" ? cat(A.c).name : "كل المنتجات";
@@ -250,17 +273,25 @@ function doSearch(v, fresh) {
 $("#hs").onsubmit = function (e) { e.preventDefault(); doSearch($("#q").value); document.activeElement.blur(); };
 function dymHtml(r) { if (r.length || !A.q) return ""; var d = window.ALJSearch.dym(A.q);
   if (d) return '<p>هل تقصد: <button class="dyb" type="button" data-dy="' + esc(d) + '">' + esc(d) + "</button> ؟</p>";
-  var sg = CATS.slice(1, 7).map(function (c) { return c.name; }).concat(["ماوس", "شاحن", "كيبورد", "سماعة"]).filter(function (x, i, l) { return l.indexOf(x) == i; }).slice(0, 8);
+  // اقتراحات من أسماء الماركات وكلمات المنتجات فقط — أسماء التصنيفات لا تظهر هنا
+  var sg = brs.slice(0, 5).concat(POP).filter(function (x, i, l) { return x && l.indexOf(x) == i; }).slice(0, 8);
   return "<p>جرّب البحث عن:</p><p>" + sg.map(function (x) { return '<button class="dyb" type="button" data-dy="' + esc(x) + '">' + esc(x) + "</button> "; }).join("") + "</p>"; }
 function htFilter(list) {
   var h = cfg.hashtags || {}, hid = (h.hidden || []).map(String), ord = (h.order || []).map(String);
   return list.filter(function (t) { return hid.indexOf(t) < 0; }).sort(function (x, y) { var i = ord.indexOf(x), j = ord.indexOf(y); return (i < 0 ? 999 : i) - (j < 0 ? 999 : j); });
 }
+// شارة هاشتاج: عزل ثنائي الاتجاه حتى لا تظهر «HP#» مقلوبة داخل صفحة عربية
+function tagHTML(t, withSpan) {
+  var s = String(t == null ? "" : t);
+  // وسوم لاتينية: عزل LTR حتى لا تنقلب إلى «HP#» داخل صفحة عربية. العربية تبقى كما كانت بالضبط.
+  if (/[A-Za-z]/.test(s) && !/[\u0600-\u06FF]/.test(s)) return '<bdi class="tg ltr" dir="ltr"><span>#</span>' + esc(s) + "</bdi>";
+  return (withSpan ? "<span>#</span>" : "#") + esc(s);
+}
 function htags(r) {
   var el = $("#htg"), c = {}; if (r.length < 2) { el.innerHTML = ""; return; }
   r.forEach(function (p) { p.ht.forEach(function (t) { c[t] = (c[t] || 0) + 1; }); });
   var cur = norm((A.q || "").replace(/^#/, "")).replace(/_/g, " "), o = Object.keys(c).filter(function (t) { return c[t] < r.length || r.length < 4; }).sort(function (a, b) { return c[b] - c[a]; }); o = htFilter(o).slice(0, 10);
-  el.innerHTML = o.map(function (t) { return '<button type="button"' + (norm(t.replace(/_/g, " ")) == cur ? ' class="on"' : "") + ' data-ht="' + esc(t) + '"><span>#</span>' + esc(t) + "</button>"; }).join("");
+  el.innerHTML = o.map(function (t) { return '<button type="button"' + (norm(t.replace(/_/g, " ")) == cur ? ' class="on"' : "") + ' data-ht="' + esc(t) + '">' + tagHTML(t, 1) + "</button>"; }).join("");
 }
 $("#htg").onclick = function (e) { var b = e.target.closest("[data-ht]"); if (!b) return; A.q = b.classList.contains("on") ? "" : "#" + b.dataset.ht; N = 12; $("#q").value = A.q; draw(); };
 
@@ -383,10 +414,36 @@ bindRails(document);
 addEventListener("resize",function(){document.querySelectorAll(".rs").forEach(arr)});
 
 /* ---------- نافذة عامة + المقارنة + التكبير ---------- */
-function openModal(html, cls) { var m = $("#mdl"); $("#mdb").innerHTML = html; $("#mdb").className = "mdb " + (cls || ""); m.hidden = false; document.body.classList.add("mo"); }
+var mdlLast = null; // العنصر الذي فُتحت منه النافذة (لإعادة التركيز إليه عند الإغلاق)
+function focusables(root) {
+  return [].filter.call(root.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])'), function (e) { return e.offsetWidth || e.offsetHeight || e.getClientRects().length; });
+}
+function openModal(html, cls) {
+  var m = $("#mdl");
+  if (m.hidden) mdlLast = document.activeElement; // نتذكر المشغّل قبل الفتح فقط
+  $("#mdb").innerHTML = html; $("#mdb").className = "mdb " + (cls || ""); m.hidden = false; document.body.classList.add("mo");
+  var f = focusables($("#mdb"))[0] || $("#mdb");
+  try { f.focus({ preventScroll: true }); } catch (e) { }
+}
 var cmpOpen = false;
-function closeModal() { $("#mdl").hidden = true; $("#mdb").innerHTML = ""; document.body.classList.remove("mo"); if (cmpOpen) { cmpOpen = false; ST.cmp = []; sv("alj_cmp", ST.cmp); cmpUI(); } }
+function closeModal() {
+  var m = $("#mdl"); if (m.hidden) return;
+  m.hidden = true; $("#mdb").innerHTML = ""; document.body.classList.remove("mo");
+  if (cmpOpen) { cmpOpen = false; ST.cmp = []; sv("alj_cmp", ST.cmp); cmpUI(); }
+  // إعادة التركيز إلى المشغّل (أو المحتوى) حتى لا يضيع مكان المستخدم بلوحة المفاتيح
+  var back = mdlLast && document.contains(mdlLast) ? mdlLast : $("#top");
+  mdlLast = null;
+  try { if (back) back.focus({ preventScroll: true }); } catch (e) { }
+}
 $("#mdl").addEventListener("click", function (e) { if (e.target.id == "mdl" || e.target.closest("[data-mclose]")) closeModal(); });
+// حصر التركيز داخل النافذة (Tab / Shift+Tab) — مع بقاء Escape للإغلاق
+$("#mdl").addEventListener("keydown", function (e) {
+  if (e.key !== "Tab" || $("#mdl").hidden) return;
+  var f = focusables($("#mdb")); if (!f.length) { e.preventDefault(); $("#mdb").focus(); return; }
+  var first = f[0], last = f[f.length - 1], cur = document.activeElement;
+  if (e.shiftKey) { if (cur === first || !$("#mdb").contains(cur)) { e.preventDefault(); last.focus(); } }
+  else if (cur === last || !$("#mdb").contains(cur)) { e.preventDefault(); first.focus(); }
+});
 function openCompare() {
   var L = ST.cmp.map(pid).filter(Boolean);
   if (L.length < 2) { toast("اختر منتجين على الأقل للمقارنة"); return; }
@@ -406,6 +463,26 @@ $("#cmpx").onclick = function () { ST.cmp = []; sv("alj_cmp", ST.cmp); cmpUI(); 
 $("#mdb").addEventListener("click", function (e) { var r = e.target.closest("[data-cr]"); if (r) { toggleCmp(r.dataset.cr); if (ST.cmp.length > 1) openCompare(); else closeModal(); } });
 
 /* ---------- صفحة المنتج ---------- */
+// تفاصيل المنتج (وصف/مواصفات/صور/تنسيق) تُحمَّل من حمولة تصنيفه مرة واحدة لكل تصنيف في الجلسة
+function ensureFull(id, cb) {
+  var p = pid(id); if (!p) return cb(null);
+  if (p.full) return cb(p);
+  var fn = window.ALJ_CAT_READY;
+  if (!fn) return cb(p);
+  fn(p.category).then(function (j) {
+    (j && j.products || []).forEach(function (f) {
+      var t = BY[f.id]; if (!t) return;
+      Object.keys(f).forEach(function (k) { t[k] = f[k]; });
+      t.full = 1;
+    });
+    cb(BY[id] || p);
+  }).catch(function () { cb(p); }); // فشل التحميل: نعرض ما في الفهرس الخفيف بدل صفحة فارغة
+}
+var prodReq = 0;
+function renderProduct(id) {
+  var n = ++prodReq;
+  ensureFull(id, function (p) { if (n === prodReq && p) prod(p); });
+}
 var pg = { id: null, i: 0 };
 function bdgs(p) {
   if (!p.inStock) return '<span class="bd bad">غير متوفر</span>';
@@ -426,6 +503,28 @@ function zoom(i) {
 $("#mdb").addEventListener("click", function (e) {
   var z = e.target.closest("[data-z]"); if (!z) return; var p = pid(pg.id), n = p.images.length; pg.i = (pg.i + (+z.dataset.z) + n) % n; $("#zmi").src = imgSrc(p.images[pg.i]); galTo(pg.i);
 });
+// سقف معقول لعنوان الصفحة (اسم منتج طويل كان يصنع عنوانًا بالعشرات من الكلمات)
+function tcap(s) { s = String(s || "").replace(/\s+/g, " ").trim(); return s.length <= 60 ? s : s.slice(0, 59).trimEnd() + "…"; }
+// وصف الصفحة الذي كتبه البناء: نحتفظ به كما هو على الصفحة المخدومة نفسها،
+// ونستخدم وصفًا حقيقيًا لكل نوع صفحة عند التنقل داخل الموقع (لا نضع العنوان مكان الوصف).
+var SERVED_PATH = null, SERVED_DESC = "";
+function captureServed() {
+  var m = document.querySelector('meta[name="description"]');
+  SERVED_DESC = m ? (m.getAttribute("content") || "") : "";
+  SERVED_PATH = (stripB(location.pathname).replace(/index\.html$/, "").replace(/\/+$/, "")) || "/";
+}
+function servedDesc(fallback) { return (SERVED_PATH !== null && stripB(location.pathname) === SERVED_PATH) ? SERVED_DESC : fallback; }
+// عنوان الصفحة الواحد: نرقّي عنوان العرض النشط إلى h1 ونُنزل الباقي (نفس ما فعله البناء في HTML)
+function syncHeadings(view) {
+  document.querySelectorAll("[data-vh]").forEach(function (el) {
+    var want = el.getAttribute("data-vh") === view ? "h1" : "div";
+    if (el.tagName.toLowerCase() === want) return;
+    var n = document.createElement(want), i;
+    for (i = 0; i < el.attributes.length; i++) n.setAttribute(el.attributes[i].name, el.attributes[i].value);
+    while (el.firstChild) n.appendChild(el.firstChild);
+    el.parentNode.replaceChild(n, el);
+  });
+}
 function setMeta(title, desc, img, url) {
   document.title = title;
   var set = function (sel, attr, val) { var m = document.querySelector(sel); if (m) m.setAttribute(attr, val); };
@@ -450,7 +549,7 @@ function prod(p) {
   var isf = ST.fav.indexOf(p.id) > -1, isc = ST.cmp.indexOf(p.id) > -1, id = esc(p.id);
   var msg = (p.inStock ? "أرغب في طلب: " : "أرغب في معرفة موعد توفر: ") + p.name + (hasPrice(p) ? " (" + money(p.price) + ")" : "") + "\n" + location.origin + u;
   $("#pdi").innerHTML = (p.brand ? '<a class="pdb" href="' + B + '/store/?brand=' + encodeURIComponent(p.brand) + '">' + esc(p.brand) + "</a>" : "") + "<h1>" + esc(p.name) + '</h1><div class="pdp">' + priceHTML(p, 1) + "</div>" +
-    '<div class="pht">' + htFilter(p.ht).map(function (h) { return '<a href="' + B + '/store/?q=' + encodeURIComponent("#" + h) + '">#' + esc(h) + "</a>"; }).join("") + "</div>" +
+    '<div class="pht">' + htFilter(p.ht).map(function (h) { return '<a href="' + B + '/store/?q=' + encodeURIComponent("#" + h) + '">' + tagHTML(h, 0) + "</a>"; }).join("") + "</div>" +
     '<div class="pact"><button class="btn add" data-a="' + id + '"' + (p.inStock ? "" : " disabled") + '><span class="n"><i class="ti ti-shopping-bag"></i>أضف للسلة</span><span class="y"><i class="ti ti-check"></i>تمت الإضافة</span></button>' +
     '<a class="btn now" href="' + wa(msg, waNum(p)) + '" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i>اطلب عبر واتساب</a>' +
     '<button class="heart' + (isf ? " on" : "") + '" data-f="' + id + '" aria-label="إضافة إلى المفضلة" aria-pressed="' + isf + '"><i class="ti ti-heart"></i></button>' +
@@ -471,7 +570,7 @@ function prod(p) {
   r.innerHTML = L.map(card).join(""); r.closest(".prel").hidden = !L.length; r.scrollLeft = 0; arr(r);
   var desc = (p.name + (p.brand ? " من " + p.brand : "") + (hasPrice(p) ? " بسعر " + money(p.price) : "") + ". اطلب الآن عبر واتساب من " + (cfg.siteName || "ALjazeera") + ".").slice(0, 160);
   var img = p.image && /\.(jpe?g|png)$/i.test(p.image) ? location.origin + imgSrc(p.image) : null;
-  setMeta(p.name + " | " + (cfg.siteName || "ALjazeera"), desc, img, location.origin + u);
+  setMeta(tcap(p.name + " | " + (cfg.siteName || "ALjazeera")), servedDesc(desc), img, location.origin + u);
   var ldp = { "@context": "https://schema.org", "@type": "Product", name: p.name, category: c.name, description: d.slice(0, 300), sku: skuOf(p), url: location.origin + u };
   if (p.brand) ldp.brand = { "@type": "Brand", name: p.brand };
   var im = p.images.filter(function (s) { return !/\.svg$/i.test(s); }).map(function (s) { return location.origin + imgSrc(s); }); if (im.length) ldp.image = im;
@@ -521,6 +620,7 @@ function parsePath() {
 }
 var VIEWS = ["home", "store", "service", "about", "terms", "cart", "product", "orders", "nf"];
 function route() {
+  if (!route.cap) { route.cap = 1; captureServed(); } // وصف الصفحة كما كتبه البناء، قبل أي تعديل
   var r = parsePath(); if ((r.v == "service" && !can("service")) || (r.v == "orders" && !can("orders")) || ((r.v == "store" || r.v == "product") && !can("browse"))) r = { v: "nf" };
   var v = r.v, vv = v == "favs" ? "cart" : v, nv = v == "product" ? "store" : v == "orders" ? "cart" : v;
   var NM = cfg.siteName || "ALjazeera";
@@ -535,14 +635,32 @@ function route() {
     VIEWS.forEach(function (n) { $("#v-" + n).hidden = n != vv; });
     document.body.classList.remove("fo"); $("#hd").classList.remove("hid"); bar(); sgHide();
     var u = location.origin + location.pathname;
-    if (v != "product") { clearLd(); setMeta(t, v == "home" ? ("متجر " + NM + ": " + (cfg.tagline || "") + ". اطلب عبر واتساب بدون تسجيل.") : t, null, u); if (v == "home" && ALJ.homeLd) setLd(ALJ.homeLd()); }
+    var DSC = {
+      home: "متجر " + NM + ": " + (cfg.tagline || "") + ". اطلب عبر واتساب بدون تسجيل.",
+      store: "تصفح كل منتجات " + NM + ": ماوس، كيبورد، شواحن، سماعات، تخزين وقطع غيار أصلية. اطلب عبر واتساب.",
+      service: "صيانة كمبيوتر ولابتوب: صف المشكلة وأرسلها عبر واتساب ونرد عليك بالتشخيص والتقدير قبل أي إصلاح.",
+      about: NM + " متجر إكسسوارات كمبيوتر ولابتوب أصلية في مصر، مع خدمة صيانة وطلب سهل عبر واتساب بدون تسجيل.",
+      terms: "الشروط والأحكام وسياسة الضمان والاستبدال والاسترجاع والخصوصية عند الطلب من " + NM + ".",
+      cart: "راجع المنتجات في سلتك، واختر التوصيل أو الاستلام من المحل، وأرسل طلبك عبر واتساب في خطوة واحدة.",
+      favs: "المنتجات التي أضفتها إلى المفضلة على هذا الجهاز، جاهزة للإضافة إلى السلة أو الطلب عبر واتساب.",
+      orders: "تابع الطلبات التي أرسلت من هذا الجهاز: المنتجات والإجمالي وحالة الطلب.",
+      nf: "الصفحة المطلوبة غير موجودة. تصفح المتجر أو ابحث عن المنتج الذي تريده."
+    };
+    if (v != "product") {
+      clearLd();
+      var dsc = (v == "store" && r.c != "all" && cat(r.c))
+        ? "تسوّق " + cat(r.c).name + " من " + NM + " — " + (cnts[r.c] || 0) + " منتجًا بأسعار معلنة، مع توصيل أو استلام من المحل والطلب عبر واتساب."
+        : (DSC[v] || DSC.home);
+      setMeta(tcap(t), servedDesc(dsc), null, u);
+      if (v == "home" && ALJ.homeLd) setLd(ALJ.homeLd());
+    }
     if (v == "store") draw(); if (v == "home") recRail();
     if (vv == "cart" && ALJ.renderCart) ALJ.renderCart(v == "favs" ? "fav" : "cart");
     if (v == "orders" && ALJ.renderOrders) ALJ.renderOrders();
     if (v == "service" && ALJ.hoursTick) ALJ.hoursTick();
-    if (v == "product") prod(pid(r.id));
+    if (v == "product") renderProduct(r.id);
     var cn = $("#cano"); if (cn && /^https?:/.test(location.origin)) cn.href = u;
-    cmpUI(); scrollTo(0, 0); hh(); if (route.n) $("#top").focus({ preventScroll: true }); route.n = 1;
+    cmpUI(); syncHeadings(v == "favs" ? "cart" : v); scrollTo(0, 0); hh(); if (route.n) $("#top").focus({ preventScroll: true }); route.n = 1;
     window.dispatchEvent(new Event("alj:route"));
   };
   if (route.f && window.requestAnimationFrame) requestAnimationFrame(rest); else { route.f = 1; rest(); }
@@ -689,7 +807,7 @@ ALJ.refresh = function (c, d) {
   var r = parsePath();
   if ((r.v == "service" && !can("service")) || (r.v == "orders" && !can("orders")) || ((r.v == "store" || r.v == "product") && !can("browse"))) { route(); return; }
   if (r.v == "store") draw();
-  else if (r.v == "product") { if (!BY[r.id]) route(); else if (JSON.stringify(BY[r.id]) != old) prod(pid(r.id)); }
+  else if (r.v == "product") { if (!BY[r.id]) route(); else if (JSON.stringify(BY[r.id]) != old) renderProduct(r.id); }
   else if (r.v == "cart" || r.v == "favs") { if (ALJ.renderCart) ALJ.renderCart(r.v == "favs" ? "fav" : "cart"); }
   else if (r.v == "orders" && ALJ.renderOrders) ALJ.renderOrders();
   cmpUI();

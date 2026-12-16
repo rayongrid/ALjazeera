@@ -62,6 +62,46 @@
     ['راوتر', 'router wifi واي فاي شبكه', 'router'], ['ماوس', 'mouse فاره', 'mouse'], ['كيبورد', 'keyboard لوحه مفاتيح', 'keyboard']
   ];
 
+  // مجموعات المرادفات: كل كلمات المجموعة تعني الشيء نفسه (عربي فصيح + مصري عامي + إنجليزي).
+  // التوسيع يعمل في الاتجاهين: كلمة في اسم المنتج تجلب باقي المجموعة، وكلمة في البحث تجلب باقي المجموعة.
+  var SYN = [
+    ['ماوس', 'ماوسه', 'مواس', 'فاره', 'mouse', 'ماوسات'],
+    ['كيبورد', 'لوحه', 'مفاتيح', 'keyboard', 'كيبوردات', 'كى بورد'],
+    ['لاسلكي', 'وايرلس', 'ويرليس', 'ويرهلس', 'wireless', 'بلوتوث', 'bluetooth', 'بلوتوثي'],
+    ['شاحن', 'شارجور', 'شارجر', 'charger', 'شواحن'],
+    ['ميموري', 'كارت', 'كارد', 'فلاشه', 'فلاش', 'sd', 'microsd', 'memory'],
+    ['رام', 'رامات', 'ram', 'ذاكره', 'ddr', 'ddr3', 'ddr4', 'ddr5'],
+    ['هارد', 'hdd', 'ssd', 'ديسك', 'disk', 'hard', 'اس اس دي', 'هاردات'],
+    ['سماعه', 'سماعات', 'هيدفون', 'هيدسيت', 'headphone', 'headset', 'earphone', 'ايربودز', 'earbuds'],
+    ['لابتوب', 'لاب', 'لاب توب', 'laptop', 'notebook', 'نوت بوك', 'محمول'],
+    ['حقيبه', 'شنطه', 'جنطه', 'bag', 'backpack'],
+    ['شاشه', 'شاشات', 'screen', 'display', 'monitor', 'مونيتور'],
+    ['كاميرا', 'كاميرات', 'webcam', 'camera', 'ويب كام', 'مراقبه'],
+    ['كابل', 'كيبل', 'cable', 'وصله', 'سلك', 'وصلات'],
+    ['مروحه', 'مراوح', 'fan', 'كولر', 'cooling', 'تبريد'],
+    ['معجون', 'paste', 'thermal', 'سيلكون', 'حراريه'],
+    ['اصلي', 'original', 'اوريجنال', 'اصليه'],
+    ['جديد', 'new', 'حديث', 'حديثا'],
+    ['توشيبا', 'toshiba'], ['لوجيتك', 'لوجيتيك', 'logitech'], ['سانديسك', 'sandisk'],
+    ['كينجستون', 'كنجستون', 'kingston'], ['انكر', 'anker'], ['باسيوس', 'بيسوس', 'baseus'],
+    ['يوجرين', 'اوجرين', 'ugreen'], ['هافيت', 'havit'], ['ريدراجون', 'ريد دراجون', 'redragon'],
+    ['تايب سي', 'typec', 'type c'],
+    ['اتش دي ام اي', 'hdmi'], ['راوتر', 'router', 'واي فاي', 'wifi', 'شبكه'],
+    ['بطاريه', 'بطاريات', 'battery']
+  ];
+  var SYNMAP = {};
+  var SHORT_OK = ['sd', 'usb', 'ram', 'hdd', 'ssd', 'ddr', 'hdmi', 'rgb']; // اختصارات قصيرة معروفة فقط
+  var okKey = function (k) { return k.length >= 3 || SHORT_OK.indexOf(k) > -1; };
+  SYN.forEach(function (g) {
+    var keys = [];
+    g.forEach(function (w) { tok(w).forEach(function (k) { if (okKey(k) && keys.indexOf(k) < 0) keys.push(k); }); });
+    keys.forEach(function (k) {
+      if (!SYNMAP[k]) SYNMAP[k] = [];
+      keys.forEach(function (x) { if (x !== k && SYNMAP[k].indexOf(x) < 0) SYNMAP[k].push(x); });
+    });
+  });
+  function expand(w) { return SYNMAP[w] ? [w].concat(SYNMAP[w]) : [w]; }
+
   var S = { P: [], V: {}, VK: [] };
 
   // تجهيز كل منتج للبحث: tk = كلمات البحث، ht = وسوم
@@ -88,18 +128,22 @@
       if (p.oldPrice) t.push('خصم عرض تخفيض اوفر sale offer discount ' + p.oldPrice);
       t.push(p.price ? 'جنيه egp ' + p.price : 'استفسر سعر');
       (p.specs || []).forEach(function (s) { t.push(s.label + ' ' + s.value); });
+      if (p.search) t.push(p.search); // نص المواصفات في الفهرس الخفيف (data/index.json)
       var seen = {}, tk = [];
+      // كلمات المنتج كما هي (بلا توسيع): التوسيع يقع على كلمات البحث وحدها حتى لا يتطابق كل منتج مع كل شيء
       tok(t.join(' ')).forEach(function (w) { if (!seen[w]) { seen[w] = 1; tk.push(w); } });
       p.tk = tk; p.ht = ht.slice(0, 8);
     });
 
+    // قاموس «هل تقصد؟»: أسماء المنتجات وماركاتها فقط — لا أسماء تصنيفات ولا كلمات بحث،
+    // حتى لا يقترح البحث اسم تصنيف مكان كلمة كتبها الزائر.
     S.P = products; S.V = {};
     products.forEach(function (p) {
       p.name.split(/\s+/).forEach(function (w) {
         var t = tok(w);
         if (t.length === 1 && t[0].length > 2 && !/\d/.test(t[0]) && !S.V[t[0]]) S.V[t[0]] = w;
       });
-      p.tk.forEach(function (t) { if (t.length > 2 && !/\d/.test(t) && !S.V[t]) S.V[t] = t; });
+      if (p.brand) tok(p.brand).forEach(function (b) { if (b.length > 2 && !/\d/.test(b) && !S.V[b]) S.V[b] = p.brand; });
     });
     S.VK = Object.keys(S.V);
   }
@@ -134,6 +178,8 @@
     if (!lim) return 0;
     for (i = 0; i < tk.length; i++) {
       t = tk[i];
+      // نفس الحرف الأول شرط لأي مطابقة تقريبية: يمنع «حقيبة» من مطابقة كلمات لا علاقة لها
+      if (t.charAt(0) !== w.charAt(0)) continue;
       if ((Math.abs(t.length - l) <= lim && lev(w, t, lim) <= lim) || (t.length > l && lev(w, t.slice(0, l), lim) <= lim)) return 1;
     }
     return 0;
@@ -142,16 +188,39 @@
     return tok(q).map(function (w) { return w.length > 4 && w.indexOf('ال') === 0 ? w.slice(2) : w; })
       .filter(function (w) { return w.length > 1; });
   }
+  // أفضل تطابق لكلمة بحث واحدة مع مرادفاتها (OR داخل الكلمة الواحدة)
+  function wbest(p, w) {
+    var xs = expand(w), best = 0;
+    for (var i = 0; i < xs.length; i++) { var x = wscore(p, xs[i]); if (x > best) best = x; }
+    return best;
+  }
+  // البحث الصارم: كل كلمة في الاستعلام لازم تلقى تطابقًا (هي أو أحد مرادفاتها)
   function score(p, Q) {
-    var s = 0;
-    for (var i = 0; i < Q.length; i++) { var x = wscore(p, Q[i]); if (!x) return 0; s += x; }
+    var s = 0, i, k;
+    for (i = 0; i < Q.length; i++) {
+      var x = wbest(p, Q[i]); if (!x) return 0; s += x;
+      // الكلمة نفسها كما كتبها الزائر تسبق مطابقة المرادف
+      if (wscore(p, Q[i])) s += 2;
+    }
     // الكلمة في أول الاسم أهم من اللي في وسطه: «لابتوب HP» تسبق «كيبورد لابتوب»
     var nt = tok(p.name);
-    for (var j = 0; j < Q.length; j++) {
-      var idx = nt.indexOf(Q[j]);
+    for (i = 0; i < Q.length; i++) {
+      var xs = expand(Q[i]), idx = -1;
+      for (k = 0; k < xs.length && idx < 0; k++) idx = nt.indexOf(xs[k]);
       if (idx === 0) s += 4; else if (idx === 1) s += 1;
     }
     return s;
+  }
+  // مطابقة مرنة (OR) لما لا يجد له البحث الصارم نتيجة: «نتائج قريبة» مرتّبة بالأقرب
+  function relaxed(products, q) {
+    var Q = qw(q); if (!Q.length) return [];
+    return products.map(function (p) {
+      var hit = 0, s = 0;
+      Q.forEach(function (w) { var x = wbest(p, w); if (x) { hit++; s += x; } });
+      return [p, hit, s];
+    }).filter(function (r) { return r[1] > 0; })
+      .sort(function (a, b) { return b[1] - a[1] || b[2] - a[2] || (b[0].n || 0) - (a[0].n || 0); })
+      .map(function (r) { return r[0]; });
   }
 
   // «هل تقصد؟» — تصحيح الكلمة إلى أقرب كلمة موجودة فعلًا في الكتالوج
@@ -188,5 +257,5 @@
     return safe;
   }
 
-  window.ALJSearch = { norm: norm, tok: tok, qw: qw, index: index, score: score, dym: dym, highlight: highlight, lev: lev };
+  window.ALJSearch = { norm: norm, tok: tok, qw: qw, index: index, score: score, relaxed: relaxed, expand: expand, dym: dym, highlight: highlight, lev: lev };
 })();

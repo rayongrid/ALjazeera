@@ -82,16 +82,14 @@ if (DOWN) {
   for (const f of htmls) {
     let t = fs.readFileSync(f, "utf8");
     if (BASE) t = t.replace(/(\s(?:href|src|action|content|poster)=")\/(?!\/)/g, "$1" + BASE + "/");
-    t = t.replace(/(\/assets\/(?:js|css)\/[\w.-]+\.(?:js|css))\?v=[\w.-]+/g, "$1?v=" + REV);
     t = t.replace(/<head>/, "<head>\n" + inject);
     write(f, t);
   }
   console.log(`✔ ${htmls.length} صفحة${BASE ? " — المسار الفرعي: " + BASE : " — مسار جذري"} — نسخة الملفات: ${REV}`);
 }
 
-// Service Worker: نسخة جديدة لكل بناء
-const swp = path.join(ROOT, "sw.js");
-if (fs.existsSync(swp)) write(swp, fs.readFileSync(swp, "utf8").replace(/__REV__|alj-[0-9a-f]{12}/, (m) => (m === "__REV__" ? REV : "alj-" + REV)));
+// الأصول والـ Service Worker: نفس ترقيم البناء (بصمة محتوى الملفات) — لا نكتب نسخة بيانات هنا
+require("./lib/stamp").stampAll();
 
 if (process.env.ALJ_CLEAN === "1") {
   for (const f of ["scripts", "tests", "supabase", ".github", ".telegram", "package.json", "package-lock.json", "README.md", "ENV_SETUP.md", "CHANGELOG.md", "DEPLOY_VARIABLES.md", "deploy-variables.example.json", "data/env.example.json"]) fs.rmSync(path.join(ROOT, f), { recursive: true, force: true });

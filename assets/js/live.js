@@ -91,12 +91,14 @@
   }
 
   /* ---------- التحديث الفوري ---------- */
-  var rev = '', busy = false, tm = 0, bannerEl = null;
-  function interval() { var s = +(cfg().live && cfg().live.intervalSec) || 40; return Math.max(15, Math.min(300, s)) * 1000; }
+  var rev = '', busy = false, tm = 0, bannerEl = null, etag = '';
+  // فحص أخف: الفاصل الافتراضي دقيقتان (بدل 40 ثانية) وبحد أدنى دقيقة
+  function interval() { var s = +(cfg().live && cfg().live.intervalSec) || 120; return Math.max(60, Math.min(600, s)) * 1000; }
   function gj(p, t) { return window.ALJ_getJson(p, t); }
   function applyAll(st) {
     if (busy) return; busy = true;
-    Promise.all([gj('/data/config.json', 2), gj('/data/products.json', 2), gj('/data/notifications.json', 1).catch(function () { return { enabled: false, items: [] }; })]).then(function (r) {
+    if (window.ALJ_CAT_RESET) window.ALJ_CAT_RESET(); // حمولات التصنيفات تُعاد قراءتها بعد التحديث
+    Promise.all([gj('/data/config.json', 2), gj('/data/index.json', 2), gj('/data/notifications.json', 1).catch(function () { return { enabled: false, items: [] }; })]).then(function (r) {
       var before = known || [];
       window.ALJ_NOTES = r[2]; window.ALJ_REV = r[1] && r[1].rev || (st && st.rev) || rev;
       rev = window.ALJ_REV;
@@ -107,9 +109,19 @@
       cookieBanner();
     }).catch(function () { /* نحاول في الدورة التالية */ }).then(function () { busy = false; });
   }
+  // فحص status.json بطلب شرطي (If-None-Match): استجابة 304 بلا جسم عندما لا يتغير شيء
   function check() {
     if (document.hidden || busy) return;
-    window.ALJ_getJson('/data/status.json', 1).then(function (st) {
+    var opt = { cache: 'no-store' };
+    if (etag) opt.headers = { 'If-None-Match': etag };
+    fetch(B + '/data/status.json', opt).then(function (r) {
+      if (r.status === 304) return null; // لا تغيير
+      var e = r.headers.get('ETag'); if (e) etag = e;
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (txt) {
+      if (txt == null) return;
+      var st; try { st = JSON.parse(txt); } catch (e) { return; }
       if (!st || !st.rev) return;
       if (!rev) { rev = st.rev; return; }
       if (st.rev !== rev || (st.down && !(cfg().maintenance || {}).siteDown)) applyAll(st);

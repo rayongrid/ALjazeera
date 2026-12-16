@@ -31,7 +31,25 @@
   window.ALJ_NOTES_READY = getJson('/data/notifications.json', 1)
     .catch(function () { return { enabled: false, items: [] }; })
     .then(function (n) { window.ALJ_NOTES = n || { enabled: false, items: [] }; return window.ALJ_NOTES; });
-  window.ALJ_DATA_READY = getJson('/data/products.json')
+  // الفهرس الخفيف فقط (بحث + بطاقات). تفاصيل المنتج (وصف/مواصفات/صور) تُحمَّل من data/cat/<slug>.json عند فتح صفحته.
+  // ملفات الكتالوج: بلا كسر كاش (?_=) حتى تعمل إعادة المراجعة الشرطية (ETag → 304) بدل تحميل الجسم كل مرة
+  function getJsonCached(path) {
+    return fetch(B + path, { cache: 'default' }).then(function (r) {
+      if (!r.ok) { var e = new Error('HTTP ' + r.status + ' ' + path); e.final = true; throw e; }
+      return r.json();
+    });
+  }
+  window.ALJ_DATA_READY = getJsonCached('/data/index.json')
     .then(function (d) { window.ALJ_DATA = d; window.ALJ_REV = d && d.rev || ''; return d; });
+  var catCache = {};
+  window.ALJ_CAT_READY = function (slug) {
+    if (!slug) return Promise.reject(new Error('no category'));
+    if (!catCache[slug]) {
+      catCache[slug] = getJsonCached('/data/cat/' + encodeURIComponent(slug) + '.json').then(function (j) { return j || { products: [] }; });
+      catCache[slug].catch(function () { delete catCache[slug]; });
+    }
+    return catCache[slug];
+  };
+  window.ALJ_CAT_RESET = function () { catCache = {}; };
   window.ALJ_DATA_READY.catch(function () { /* يُعالَج في app.js */ });
 })();

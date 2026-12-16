@@ -12,8 +12,17 @@ http.createServer((req, res) => {
   let f = path.normalize(path.join(ROOT, p));
   if (!f.startsWith(ROOT)) { res.writeHead(403); return res.end("forbidden"); }
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, "index.html");
-  if (!fs.existsSync(f) || !fs.statSync(f).isFile()) { f = path.join(ROOT, "index.html"); res.statusCode = path.extname(p) ? 404 : 200; }
-  if (res.statusCode === 404) { res.end("not found"); return; }
+  if (!fs.existsSync(f) || !fs.statSync(f).isFile()) {
+    // مثل الاستضافة الحقيقية (not_found_handling: 404-page): مسار غير معروف = 404.html بحالة 404
+    if (path.extname(p)) { res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }); return res.end("not found"); }
+    f = path.join(ROOT, "404.html");
+    if (!fs.existsSync(f)) { res.writeHead(404); return res.end("not found"); }
+    res.statusCode = 404;
+  }
+  const st = fs.statSync(f);
+  const etag = 'W/"' + st.size.toString(16) + "-" + Math.round(st.mtimeMs).toString(16) + '"';
+  res.setHeader("ETag", etag);
+  if (req.headers["if-none-match"] === etag) { res.statusCode = 304; return res.end(); }
   res.setHeader("Content-Type", T[path.extname(f).toLowerCase()] || "application/octet-stream");
   fs.createReadStream(f).pipe(res);
 }).listen(port, () => console.log("▶ http://localhost:" + port));

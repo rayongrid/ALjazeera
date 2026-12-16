@@ -11,7 +11,7 @@
  *                        priceText, whatsapp, inStock, stock, keywords, order, hidden }
  *       1.jpg 2.jpg …  (الأولى = الصورة الرئيسية، أي صيغة وأي عدد)
  */
-const { fs, path, ROOT, IMG_EXT, readJson, listDirs } = require("./lib/common");
+const { fs, path, ROOT, IMG_EXT, readJson, listDirs, numPrice } = require("./lib/common");
 
 const crypto = require("crypto");
 const PRODUCTS_DIR = path.join(ROOT, "products");
@@ -30,11 +30,8 @@ function findAllImages(dir) {
   return main ? [main, ...files.filter((f) => f !== main)] : files;
 }
 
-const num = (v) => {
-  if (v === null || v === undefined || v === "") return null;
-  const n = Number(v);
-  return Number.isFinite(n) && n >= 0 ? n : null;
-};
+// قراءة السعر بأشكاله الشائعة (من lib/common حتى يستخدمها الفحص أيضًا)
+const num = numPrice;
 
 function build() {
   if (!fs.existsSync(PRODUCTS_DIR)) {
@@ -43,10 +40,17 @@ function build() {
   }
 
   const categories = [];
+  const skippedCats = [];
   let hiddenProducts = 0;
 
   for (const catSlug of listDirs(PRODUCTS_DIR)) {
     const catDir = path.join(PRODUCTS_DIR, catSlug);
+    // تصنيف بلا category.json: لا نستخدم اسم المجلد الإنجليزي كاسم معروض — نتخطاه بصوت عالٍ (وcheck.js يوقفه كخطأ)
+    if (!fs.existsSync(path.join(catDir, "category.json"))) {
+      console.warn(`\u26a0 تصنيف متجاهَل: ${catSlug}/ بلا category.json — أضف category.json أو احذف المجلد (لن يظهر في المتجر)`);
+      skippedCats.push(catSlug);
+      continue;
+    }
     const meta = {
       name: catSlug, order: 999, icon: "ti-category", color: "#2F6FDB", tint: "#E8F0FB",
       keywords: "", whatsapp: null, hidden: false,
@@ -137,11 +141,53 @@ function build() {
   fs.writeFileSync(path.join(ROOT, "data", "status.json.tmp"), JSON.stringify(status), "utf8");
   fs.renameSync(path.join(ROOT, "data", "status.json.tmp"), path.join(ROOT, "data", "status.json"));
 
-  fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
   // كتابة ذرّية (ملف مؤقت ثم إعادة تسمية) حتى لا يقرأ أي قارئ (المعاينة/المتصفح) ملفًا نصف مكتوب
-  fs.writeFileSync(OUT_FILE + ".tmp", JSON.stringify({ rev, generatedAt: new Date().toISOString(), categories, products: all }, null, 2), "utf8");
-  fs.renameSync(OUT_FILE + ".tmp", OUT_FILE);
+  const writeJson = (file, obj) => {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file + ".tmp", JSON.stringify(obj), "utf8");
+    fs.renameSync(file + ".tmp", file);
+  };
+  const now = new Date().toISOString();
+
+  // 1) الكتالوج الكامل (لسكربتات البناء/المزامنة فقط — المتصفح لا يحمّله)
+  fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
+  writeJson(OUT_FILE, { rev, generatedAt: now, categories, products: all });
+
+  // 2) فهرس خفيف للبحث والبطاقات: كل ما تحتاجه أي صفحة لتعرض منتجًا بلا تفاصيله الثقيلة
+  const lightProduct = (p) => ({
+    id: p.id, slug: p.slug, category: p.category, categoryName: p.categoryName,
+    name: p.name, brand: p.brand, price: p.price, oldPrice: p.oldPrice, currency: p.currency,
+    badge: p.badge, priceMode: p.priceMode, priceText: p.priceText,
+    whatsapp: p.whatsapp, categoryWhatsapp: p.categoryWhatsapp,
+    inStock: p.inStock, stock: p.stock, fulfillment: p.fulfillment,
+    keywords: p.keywords, legacyId: p.legacyId, image: p.image, order: p.order, updatedAt: p.updatedAt,
+    // كلمات المواصفات تُضاف كنص بحث فقط (بدون تفاصيل) حتى لا تقل نتائج البحث عن السابق
+    search: (p.specs || []).map((s) => s.label + " " + s.value).join(" "),
+  });
+  const index = {
+    rev, generatedAt: now,
+    categories: categories.map((c) => ({
+      slug: c.slug, name: c.name, order: c.order, icon: c.icon, iconImage: c.iconImage,
+      color: c.color, tint: c.tint, keywords: c.keywords, whatsapp: c.whatsapp, count: c.products.length,
+    })),
+    products: all.map(lightProduct),
+  };
+  writeJson(path.join(ROOT, "data", "index.json"), index);
+
+  // 3) حمولة لكل تصنيف: التفاصيل الكاملة (وصف/مواصفات/صور/تنسيق) تُحمَّل عند فتح صفحة منتج فقط
+  const CAT_DIR = path.join(ROOT, "data", "cat");
+  fs.rmSync(CAT_DIR, { recursive: true, force: true });
+  for (const c of categories) {
+    writeJson(path.join(CAT_DIR, c.slug + ".json"), {
+      rev, generatedAt: now,
+      category: { slug: c.slug, name: c.name, order: c.order, icon: c.icon, iconImage: c.iconImage, color: c.color, tint: c.tint, keywords: c.keywords, whatsapp: c.whatsapp },
+      products: c.products,
+    });
+  }
+
+  const kb = (f) => (fs.statSync(f).size / 1024).toFixed(0) + "KB";
   console.log(`✔ data/products.json — ${all.length} منتج في ${categories.length} تصنيف` + (hiddenProducts ? ` (${hiddenProducts} مخفي)` : ""));
+  console.log(`✔ data/index.json — ${kb(path.join(ROOT, "data", "index.json"))} (بدل ${kb(OUT_FILE)}) + ${categories.length} حمولة تصنيف في data/cat/` + (skippedCats.length ? ` — تجاهلنا: ${skippedCats.join(", ")}` : ""));
 }
 
 build();

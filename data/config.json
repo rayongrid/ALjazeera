@@ -8,12 +8,7 @@
   "address": "",
   "mapLink": "",
   "socials": {
-    "whatsapp": "https://wa.me/201060200718",
-    "telegram": "",
-    "facebook": "",
-    "instagram": "",
-    "tiktok": "",
-    "email": ""
+    "whatsapp": "https://wa.me/201060200718"
   },
   "hours": {
     "_ملاحظة": "تتحكم ساعات العمل في شارة (مفتوح الآن / مغلق الآن). open/close بصيغة HH:MM، وإن كانت close أصغر من open فالمعنى بعد منتصف الليل (مثل 11:00 ← 01:00). days: أيام العمل (0=الأحد ... 6=السبت). اتركها فارغة لتعني كل الأيام.",
@@ -163,6 +158,7 @@
     "enabled": true
   },
   "live": {
-    "intervalSec": 40
+    "_ملاحظة": "كل كم ثانية يفحص المتصفح data/status.json (بطلب شرطي ETag). الحد الأدنى دقيقة، والافتراضي دقيقتان.",
+    "intervalSec": 120
   }
 }

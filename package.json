@@ -4,7 +4,7 @@
   "private": true,
   "description": "متجر ALjazeera — إكسسوارات كمبيوتر ولابتوب وصيانة",
   "scripts": {
-    "build": "node scripts/generate-env.js && node scripts/build-index.js && node scripts/build-pages.js && node scripts/check.js",
+    "build": "node scripts/generate-env.js && node scripts/build-index.js && node scripts/build-pages.js && node scripts/stamp.js && node scripts/check.js",
     "check": "node scripts/check.js",
     "reorganize-images": "node scripts/reorganize-images.js",
     "webp": "node scripts/convert-webp.js",
@@ -16,7 +16,8 @@
     "telegram": "node scripts/telegram-notify.js",
     "test": "node tests/e2e.test.js",
     "build:prod": "node scripts/optimize-images.js && npm run build && node scripts/finalize.js",
-    "optimize": "node scripts/optimize-images.js"
+    "optimize": "node scripts/optimize-images.js",
+    "stamp": "node scripts/stamp.js"
   },
   "dependencies": {},
   "devDependencies": {

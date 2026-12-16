@@ -2,9 +2,9 @@
 // القاعدة: لا يُخزَّن أي شيء قابل للتغيّر (المنتجات، الإعدادات، الإشعارات، الصفحات، الصور).
 // ما يُخزَّن فقط: ملفات الواجهة الثابتة المُرقَّمة بنسخة (?v=…) لأنها لا تتغير أبدًا بالاسم نفسه.
 // عند انقطاع الإنترنت تظهر صفحة offline.html بدل خطأ المتصفح.
-const VER = "alj-__REV__";
+const VER = "alj-0eb825ba9a2d";
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
-const OFFLINE = BASE + "/offline.html";
+const OFFLINE = BASE + "/offline/";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VER).then((c) => c.add(new Request(OFFLINE, { cache: "reload" }))).catch(() => { }).then(() => self.skipWaiting()));

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // فحص سلامة المشروع قبل النشر: بيانات المنتجات، الصور، الإعدادات، والصفحات المولّدة.
 // أي خطأ (✖) يوقف البناء برمز خروج 1، أما التحذيرات (⚠) فتُعرض فقط.
-const { fs, path, ROOT, readJson, listDirs, IMG_EXT } = require("./lib/common");
+const { fs, path, ROOT, readJson, listDirs, IMG_EXT, numPrice } = require("./lib/common");
 let errors = 0, warns = 0;
 const err = (m) => { errors++; console.error("✖ " + m); };
 const warn = (m) => { warns++; console.warn("⚠ " + m); };
@@ -72,7 +72,7 @@ let n = 0;
 for (const cat of listDirs(dir)) {
   if (!/^[a-z0-9][a-z0-9_-]*$/i.test(cat)) err(`اسم تصنيف غير صالح للرابط: ${cat}`);
   const cj = path.join(dir, cat, "category.json");
-  if (!fs.existsSync(cj)) warn(`${cat}: لا يوجد category.json`);
+  if (!fs.existsSync(cj)) err(`${cat}: مجلد تصنيف بلا category.json — أضف category.json أو احذف المجلد (البناء يتخطاه ولا يظهر في المتجر)`);
   else { try { const c = readJson(cj); if (!c.name) err(`${cat}/category.json دون name`); if (c.color && !/^#[0-9a-f]{6}$/i.test(c.color)) warn(`${cat}: color ليس بصيغة HEX`); } catch (e) { err(`${cat}/category.json: ${e.message}`); } }
   for (const slug of listDirs(path.join(dir, cat))) {
     const p = path.join(dir, cat, slug), dj = path.join(p, "data.json"), id = cat + "/" + slug;
@@ -81,8 +81,8 @@ for (const cat of listDirs(dir)) {
     let d; try { d = readJson(dj); } catch (e) { err(`${id}: data.json غلط — ${e.message}`); continue; }
     n++; ids.add(id);
     if (!d.name) err(`${id}: name ناقص`);
-    if (d.price != null && d.price !== "" && !(Number(d.price) >= 0)) err(`${id}: price ليس رقمًا`);
-    if (d.oldPrice && d.price && Number(d.oldPrice) <= Number(d.price)) warn(`${id}: oldPrice ليس أكبر من price (لن يظهر خصم)`);
+    if (d.price != null && d.price !== "" && !(numPrice(d.price) >= 0)) err(`${id}: price ليس رقمًا (المقبول: 8200 أو "8,200" أو "8200 ج.م")`);
+    if (d.oldPrice && d.price && numPrice(d.oldPrice) != null && numPrice(d.price) != null && numPrice(d.oldPrice) <= numPrice(d.price)) warn(`${id}: oldPrice ليس أكبر من price (لن يظهر خصم)`);
     if (d.price == null && !(d.priceMode || []).some((m) => m === "text" || m === "whatsapp")) warn(`${id}: لا يوجد سعر — سيظهر «استفسر عن السعر»`);
     if ((d.priceMode || []).includes("text") && !d.priceText) warn(`${id}: priceMode يحوي text لكن priceText فارغ`);
     const imgs = fs.readdirSync(p).filter((f) => IMG_EXT.includes(path.extname(f).toLowerCase()));
@@ -100,7 +100,42 @@ else {
   d.products.forEach((p) => { if (!fs.existsSync(path.join(ROOT, "product", p.id, "index.html"))) err(`صفحة المنتج ناقصة: product/${p.id}/ — شغّل npm run build`); });
   d.categories.forEach((c) => { if (!fs.existsSync(path.join(ROOT, "store", c.slug, "index.html"))) err(`صفحة التصنيف ناقصة: store/${c.slug}/`); });
 }
+// الفهرس الخفيف + حمولات التصنيفات (تقسيم data/products.json)
+const idxFile = path.join(ROOT, "data", "index.json");
+if (!fs.existsSync(idxFile)) err("data/index.json غير موجود — شغّل npm run build");
+else if (fs.existsSync(pj)) {
+  const idx = readJson(idxFile), full = readJson(pj);
+  if (!Array.isArray(idx.products) || idx.products.length !== full.products.length) err(`data/index.json يحوي ${(idx.products || []).length} منتجًا بدل ${full.products.length}`);
+  if (!Array.isArray(idx.categories) || idx.categories.length !== full.categories.length) err("data/index.json: عدد التصنيفات لا يطابق data/products.json");
+  if (idx.rev !== full.rev) err("data/index.json وdata/products.json بنسختين مختلفتين — أعد البناء");
+  full.categories.forEach((c) => {
+    const cf = path.join(ROOT, "data", "cat", c.slug + ".json");
+    if (!fs.existsSync(cf)) return err(`حمولة التصنيف ناقصة: data/cat/${c.slug}.json`);
+    const pl = readJson(cf);
+    if (!Array.isArray(pl.products) || pl.products.length !== c.products.length) err(`data/cat/${c.slug}.json: ${(pl.products || []).length} منتجًا بدل ${c.products.length}`);
+    (pl.products || []).forEach((p) => { if (!Array.isArray(p.images) || !p.specs) err(`data/cat/${c.slug}.json: تفاصيل ناقصة للمنتج ${p.id}`); });
+  });
+}
+if (!fs.existsSync(path.join(ROOT, "offline", "index.html"))) err("offline/index.html غير موجود — صفحة «لا يوجد اتصال» لن تعمل (شغّل npm run build)");
+
+// كل صفحة مخدومة: عنوان h1 واحد، ووصف حقيقي لا يساوي العنوان، وعنوان بطول معقول
+const H1_CHECK = [path.join(ROOT, "index.html"), path.join(ROOT, "404.html")]
+  .concat(["store", "service", "about", "terms", "cart", "favorites", "orders"].map((d) => path.join(ROOT, d, "index.html")));
+if (fs.existsSync(path.join(ROOT, "store"))) listDirs(path.join(ROOT, "store")).forEach((d) => H1_CHECK.push(path.join(ROOT, "store", d, "index.html")));
+if (fs.existsSync(path.join(ROOT, "product"))) listDirs(path.join(ROOT, "product")).forEach((c) => listDirs(path.join(ROOT, "product", c)).forEach((s) => H1_CHECK.push(path.join(ROOT, "product", c, s, "index.html"))));
+let h1Bad = 0, descBad = 0, titleBad = 0;
+H1_CHECK.forEach((f) => {
+  if (!fs.existsSync(f)) return;
+  const html = fs.readFileSync(f, "utf8");
+  const h1 = (html.match(/<h1[\s>]/g) || []).length;
+  if (h1 !== 1 && h1Bad++ < 3) err(`${path.relative(ROOT, f)}: عدد عناوين h1 = ${h1} (المطلوب 1)`);
+  const tm = /<title>([\s\S]*?)<\/title>/.exec(html), dm = /<meta name="description" content="([^"]*)"/.exec(html);
+  if (!dm || !dm[1].trim()) { if (descBad++ < 3) err(`${path.relative(ROOT, f)}: لا يوجد meta description`); }
+  else if (tm && dm[1].trim() === tm[1].trim()) { if (descBad++ < 3) err(`${path.relative(ROOT, f)}: الوصف مساوي للعنوان`); }
+  if (tm && tm[1].length > 75) { if (titleBad++ < 3) err(`${path.relative(ROOT, f)}: العنوان ${tm[1].length} حرفًا (الحد 75)`); }
+});
+
 ["index.html", "404.html", "robots.txt", "manifest.json", "sw.js", "assets/css/style.css", "assets/js/app.js", "assets/js/cart.js", "assets/js/extras.js", "assets/js/layout.js", "assets/js/config.js", "assets/js/search.js", "assets/js/live.js", "data/status.json", "offline.html"].forEach((f) => { if (!fs.existsSync(path.join(ROOT, f))) err("ملف ناقص: " + f); });
 
-console.log(errors ? `\n✖ فشل الفحص: ${errors} خطأ، ${warns} تحذير` : `\n✔ الفحص تمام — ${n} منتج${warns ? "، " + warns + " تحذير" : ""}`);
+console.log(errors ? `\n✖ فشل الفحص: ${errors} خطأ، ${warns} تحذير` : `\n✔ الفحص تمام — ${n} منتج، ${H1_CHECK.length} صفحة بعنوان h1 واحد ووصف مستقل${warns ? "، " + warns + " تحذير" : ""}`);
 process.exit(errors ? 1 : 0);

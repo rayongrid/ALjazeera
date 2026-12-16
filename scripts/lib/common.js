@@ -42,4 +42,25 @@ function listDirs(dir) {
   return fs.readdirSync(dir).filter((f) => fs.statSync(path.join(dir, f)).isDirectory());
 }
 
-module.exports = { fs, path, ROOT, IMG_EXT, readJson, esc, encodePath, truncate, siteUrl, listDirs };
+// سعر بأشكاله الشائعة → رقم: 8200 / "8,200" / "8،200" / "8200 ج.م" / "٨٢٠٠ جنيه" / "EGP 8,200"
+const AR_DIGITS = /[\u0660-\u0669\u06F0-\u06F9]/g;
+function toAsciiDigits(s) {
+  return String(s).replace(AR_DIGITS, (d) => {
+    const c = d.charCodeAt(0);
+    return String(c >= 0x06F0 ? c - 0x06F0 : c - 0x0660);
+  });
+}
+function numPrice(v) {
+  if (v === null || v === undefined || v === "") return null;
+  if (typeof v === "number") return Number.isFinite(v) && v >= 0 ? v : null;
+  let s = toAsciiDigits(String(v)).trim();
+  if (!s) return null;
+  s = s.replace(/ج\.?\s?م|جنيه(?:ات)?|egp|le\b|l\.e\b|ريال|درهم|دولار|\$|€/gi, " ");
+  s = s.replace(/[,،\u066C\u202F\u00A0\s]/g, "");
+  s = s.replace(/[^0-9.]/g, "");
+  if (!s || s === ".") return null;
+  const n = Number(s);
+  return Number.isFinite(n) && n >= 0 ? n : null;
+}
+
+module.exports = { fs, path, ROOT, IMG_EXT, readJson, esc, encodePath, truncate, siteUrl, listDirs, numPrice, toAsciiDigits };

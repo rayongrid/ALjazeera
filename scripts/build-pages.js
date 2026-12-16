@@ -112,6 +112,18 @@ function metaBlock({ title, desc, url, image, type }) {
   ].join("\n");
 }
 
+// سقف معقول لعنوان الصفحة (اسم منتج طويل كان يصنع عنوانًا بـ354 حرفًا)
+const TITLE_MAX = 60;
+function titleCap(s) { return truncate(String(s || ""), TITLE_MAX); }
+
+// عنوان الصفحة الواحد (h1): عنصر العنوان الخاص بالعرض النشط فقط يصبح h1، والبقية عناصر غير عنوانية.
+// عناصر العناوين في الشل مكتوبة <div data-vh="…"> ونرقّي واحدًا منها فقط في كل صفحة مخدومة.
+function applyHeadings(html, view) {
+  // idempotent: يرقّي/يُنزل أي عنصر موسوم data-vh (سواء كان div أو h1 من بناء سابق)
+  return html.replace(/<(h1|div)([^>]*\sdata-vh="([a-z]+)"[^>]*)>([^<>]*)<\/\1>/g, (m, tag, attrs, v, text) =>
+    v === view ? `<h1${attrs}>${text}</h1>` : `<div${attrs}>${text}</div>`);
+}
+
 function render(route) {
   const meta = metaBlock(route);
   const ld = (route.ld || []).map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`).join("\n");
@@ -120,6 +132,11 @@ function render(route) {
     .replace(/<!--LD:START-->[\s\S]*?<!--LD:END-->/, () => `<!--LD:START-->\n${ld}\n<!--LD:END-->`);
   if (route.noscript) {
     html = html.replace(/<!--SEO:START-->[\s\S]*?<!--SEO:END-->/, () => `<!--SEO:START--><noscript>${route.noscript}</noscript><!--SEO:END-->`);
+  }
+  // عنوان واحد لكل صفحة + عنوان منتج ثابت داخل الحاوية (يستبدله المتصفح بنسخته عند التشغيل)
+  html = applyHeadings(html, route.view || "home");
+  if (route.productH1) {
+    html = html.replace('<div class="pdi" id="pdi"></div>', `<div class="pdi" id="pdi"><h1 class="pdn">${esc(route.productH1)}</h1></div>`);
   }
   return html;
 }
@@ -142,24 +159,24 @@ const cfgDate = day(fs.statSync(path.join(ROOT, "data", "config.json")).mtime);
 const add = (loc, pri, extra, freq, last) => sitemapUrls.push({ loc, pri, extra: extra || "", freq: freq || "weekly", last: last || CATALOG_DATE });
 
 // الرئيسية = index.html نفسه، مع تحديث وسوم meta فيه
-const homeRoute = { title: `${NAME} | ${TAGLINE}`, desc: `متجر ${NAME}: ${TAGLINE}. اطلب عبر واتساب بدون تسجيل.`, url: abs("/"), image: abs("/assets/img/og-image.jpg"), ld: homeLd() };
+const homeRoute = { view: "home", title: titleCap(`${NAME} | ${TAGLINE}`), desc: `متجر ${NAME}: ${TAGLINE}. اطلب عبر واتساب بدون تسجيل.`, url: abs("/"), image: abs("/assets/img/og-image.jpg"), ld: homeLd() };
 fs.writeFileSync(SHELL_FILE + ".tmp", render(homeRoute), "utf8");
 fs.renameSync(SHELL_FILE + ".tmp", SHELL_FILE);
-shell = fs.readFileSync(SHELL_FILE, "utf8");
+// لا نعيد قراءة الشل من القرص بعد كتابة الرئيسية: نبقى على النسخة الأصلية (بعلاماتها) حتى لا تتسرّب ترقية h1 من صفحة لأخرى
 add(abs("/"), "1.0", "", "daily");
 
 const pages = [
-  { path: "store", title: `المتجر | ${NAME}`, desc: `تصفح كل منتجات ${NAME}: ماوس، كيبورد، شواحن، سماعات، حقائب، تخزين وقطع غيار أصلية.`, pri: "0.9" },
-  { path: "service", title: `صيانة الأجهزة | ${NAME}`, desc: `صيانة كمبيوتر ولابتوب: صف المشكلة وأرسلها عبر واتساب ونرد عليك بالتشخيص والتقدير.`, pri: "0.8" },
-  { path: "about", title: `من نحن | ${NAME}`, desc: `تعرّف على ${NAME} — ${TAGLINE}.`, pri: "0.5" },
-  { path: "terms", title: `الشروط والأحكام | ${NAME}`, desc: `الشروط والأحكام وسياسة الضمان والاستبدال والخصوصية في ${NAME}.`, pri: "0.3" },
-  { path: "cart", title: `سلة المشتريات | ${NAME}`, desc: `راجع سلتك وأرسل طلبك عبر واتساب.`, pri: null },
-  { path: "favorites", title: `المفضلة | ${NAME}`, desc: `المنتجات التي أضفتها إلى المفضلة.`, pri: null },
-  { path: "orders", title: `طلباتي | ${NAME}`, desc: `تابع الطلبات التي أرسلتها من هذا الجهاز.`, pri: null },
+  { path: "store", view: "store", title: `المتجر | ${NAME}`, desc: `تصفح كل منتجات ${NAME}: ماوس، كيبورد، شواحن، سماعات، حقائب، تخزين وقطع غيار أصلية. اطلب عبر واتساب بدون تسجيل.`, pri: "0.9" },
+  { path: "service", view: "service", title: `صيانة الأجهزة | ${NAME}`, desc: `صيانة كمبيوتر ولابتوب: صف المشكلة وأرسلها عبر واتساب ونرد عليك بالتشخيص والتقدير قبل أي إصلاح.`, pri: "0.8" },
+  { path: "about", view: "about", title: `من نحن | ${NAME}`, desc: `${NAME} متجر إكسسوارات كمبيوتر ولابتوب أصلية في مصر، مع خدمة صيانة وطلب سهل عبر واتساب بدون تسجيل.`, pri: "0.5" },
+  { path: "terms", view: "terms", title: `الشروط والأحكام | ${NAME}`, desc: `الشروط والأحكام وسياسة الضمان والاستبدال والاسترجاع والخصوصية عند الطلب من ${NAME}.`, pri: "0.3" },
+  { path: "cart", view: "cart", title: `سلة المشتريات | ${NAME}`, desc: `راجع المنتجات في سلتك، واختر التوصيل أو الاستلام من المحل، وأرسل طلبك عبر واتساب في خطوة واحدة.`, pri: null },
+  { path: "favorites", view: "cart", title: `المفضلة | ${NAME}`, desc: `المنتجات التي أضفتها إلى المفضلة على هذا الجهاز، جاهزة للإضافة إلى السلة أو الطلب عبر واتساب.`, pri: null },
+  { path: "orders", view: "orders", title: `طلباتي | ${NAME}`, desc: `تابع الطلبات التي أرسلتها من هذا الجهاز: المنتجات والإجمالي وحالة الطلب.`, pri: null },
 ];
 for (const pg of pages) {
   const url = abs("/" + pg.path + "/");
-  write(pg.path + "/index.html", render({ title: pg.title, desc: pg.desc, url, image: abs("/assets/img/og-image.jpg") }));
+  write(pg.path + "/index.html", render({ view: pg.view, title: titleCap(pg.title), desc: pg.desc, url, image: abs("/assets/img/og-image.jpg") }));
   if (pg.pri) add(url, pg.pri, "", pg.path === "store" ? "daily" : "monthly", pg.path === "store" ? CATALOG_DATE : cfgDate);
 }
 
@@ -167,8 +184,8 @@ let productCount = 0;
 for (const cat of data.categories) {
   const url = abs("/store/" + cat.slug + "/");
   write(`store/${cat.slug}/index.html`, render({
-    title: `${cat.name} | ${NAME}`,
-    desc: `تسوّق ${cat.name} أصلية من ${NAME} — ${cat.products.length} منتج. اطلب عبر واتساب.`,
+    view: "store", title: titleCap(`${cat.name} | ${NAME}`),
+    desc: truncate(`تسوّق ${cat.name} من ${NAME} — ${cat.products.length} منتجًا بأسعار معلنة، مع توصيل أو استلام من المحل والطلب عبر واتساب.`, 200),
     url, image: abs("/assets/img/og-image.jpg"), ld: categoryLd(cat),
   }));
   add(url, "0.8", "", "weekly", newest(cat.products.map((x) => x.updatedAt || "")));
@@ -179,17 +196,34 @@ for (const cat of data.categories) {
     const desc = truncate(`${p.name}${p.brand ? " من " + p.brand : ""}${priceTxt}. ${p.inStock ? "متوفر" : "غير متوفر حاليًا"} — اطلب الآن عبر واتساب من ${NAME}.`, 200);
     const specsHtml = p.specs.length
       ? "<ul>" + p.specs.map((s) => `<li>${esc(s.label)}: ${esc(s.value)}</li>`).join("") + "</ul>" : "";
-    const noscript = `<div class="nsj"><h1>${esc(p.name)}</h1>${p.brand ? `<p>الماركة: ${esc(p.brand)}</p>` : ""}${p.price ? `<p>السعر: ${esc(money(p.price, p.currency))}</p>` : ""}<p>${esc(truncate(p.description, 300))}</p>${specsHtml}${WA ? `<p><a href="https://wa.me/${WA}?text=${encodeURIComponent("أرغب في طلب: " + p.name + "\n" + purl)}">اطلب عبر واتساب</a></p>` : ""}</div>`;
+    const noscript = `<div class="nsj"><p class="nsjt"><b>${esc(p.name)}</b></p>${p.brand ? `<p>الماركة: ${esc(p.brand)}</p>` : ""}${p.price ? `<p>السعر: ${esc(money(p.price, p.currency))}</p>` : ""}<p>${esc(truncate(p.description, 300))}</p>${specsHtml}${(p.whatsapp || cat.whatsapp || WA) ? `<p><a href="https://wa.me/${String(p.whatsapp || cat.whatsapp || WA).replace(/\D/g, "")}?text=${encodeURIComponent("أرغب في طلب: " + p.name + "\n" + purl)}">اطلب عبر واتساب</a></p>` : ""}</div>`;
     write(`product/${p.id}/index.html`, render({
-      title: `${p.name} | ${NAME}`, desc, url: purl, image: ogImage(p), type: "product", ld: productLd(p, cat), noscript,
+      view: "product", productH1: p.name, title: titleCap(`${p.name} | ${NAME}`), desc, url: purl, image: ogImage(p), type: "product", ld: productLd(p, cat), noscript,
     }));
+    // روابط قديمة بصيغة /product/<legacyId>-<slug>/ — صفحة صغيرة تحوّل للرابط الحالي بدل 404
+    if (p.legacyId) {
+      const legacyPath = `product/${p.legacyId}-${p.slug}`;
+      if (legacyPath !== `product/${p.id}`) {
+        write(`${legacyPath}/index.html`, `<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><link rel="canonical" href="${esc(purl)}"><meta http-equiv="refresh" content="0;url=${esc(purl)}">
+<title>${esc(truncate(p.name, 50))}</title></head>
+<body><p>هذا المنتج انتقل إلى رابط جديد: <a href="${esc(purl)}">${esc(p.name)}</a></p>
+<script>location.replace(${JSON.stringify(purl).replace(/</g, "\\u003c")})</script></body></html>`);
+      }
+    }
     add(purl, "0.7", p.images.filter((i) => !/\.svg$/i.test(i)).slice(0, 5).map((i) => `<image:image><image:loc>${esc(abs("/" + encodePath(i)))}</image:loc><image:title>${esc(p.name)}</image:title></image:image>`).join(""), "weekly", day(p.updatedAt));
     productCount++;
   }
 }
 
 // 404: نفس القالب (يعرض JavaScript صفحة «غير موجود» ويعيد للرئيسية)
-write("404.html", render({ title: `الصفحة غير موجودة | ${NAME}`, desc: "الصفحة المطلوبة غير موجودة.", url: abs("/"), image: abs("/assets/img/og-image.jpg") }).replace("<head>", '<head>\n<meta name="robots" content="noindex">'));
+write("404.html", render({ view: "nf", title: `الصفحة غير موجودة | ${NAME}`, desc: "الصفحة المطلوبة غير موجودة. تصفح المتجر أو ابحث عن المنتج الذي تريده.", url: abs("/"), image: abs("/assets/img/og-image.jpg") }).replace("<head>", '<head>\n<meta name="robots" content="noindex">'));
+
+// صفحة «لا يوجد اتصال»: الاستضافة تحوّل /offline.html إلى /offline، فنولّد /offline/index.html
+// ليكون المسار الذي يخزّنه الـ Service Worker موجودًا فعلًا بدل أن يعيد توجيه.
+const OFFLINE_SRC = path.join(ROOT, "offline.html");
+if (fs.existsSync(OFFLINE_SRC)) write("offline/index.html", fs.readFileSync(OFFLINE_SRC, "utf8"));
 
 // خريطة الموقع يجب أن تحوي روابط مطلقة (https://…): إن لم يُحدَّد الرابط الأساسي نتخطاها بدل توليد ملف خاطئ
 if (BASE_OK) {
